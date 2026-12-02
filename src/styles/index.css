@@ -1,0 +1,141 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Semantic Color System */
+  --color-background: #fffdf5;
+  --color-surface: #ffffff;
+  --color-surface-alt: #f0f2e8;
+  --color-surface-tint: #dfe7d1;
+  --color-surface-highlight: #c7d581;
+
+  --color-text: #1a1a1a;
+  --color-text-secondary: #343434;
+  --color-muted: #4d4d4d;
+
+  --color-accent: #3d4721;
+  --color-accent-hover: #2d3518;
+  --color-accent-soft: #687b28;
+  --color-on-accent: #ffffff;
+
+  --color-border: #dfe7d1;
+  --color-border-strong: #687b28;
+  --color-focus: #3d4721;
+  --color-overlay: rgb(26 26 26 / 45%);
+  --color-success: #28613c;
+  --color-error: #a32323;
+
+  --shadow-card: 0 12px 32px rgb(26 26 26 / 8%);
+
+  /* Typography */
+  --font-body: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-display: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-brand: 'Fraunces', Georgia, serif;
+
+  /* Radii & Motion */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-xl: 24px;
+  --radius-pill: 9999px;
+  --radius-morph: 60px;
+
+  --transition-base: 300ms cubic-bezier(0.25, 0.1, 0.25, 1);
+  --transition-slow: 400ms cubic-bezier(0.25, 0.1, 0.25, 1);
+}
+
+html {
+  scroll-behavior: auto;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--color-text);
+  background-color: var(--color-background);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 3px;
+}
+
+/* Soft organic serif wordmark matching live brand logo */
+.brand-wordmark {
+  font-family: var(--font-brand);
+  font-variation-settings: 'SOFT' 100, 'WONK' 1;
+}
+
+/* PillButton dual-arrow hover choreography */
+.pill-btn-arrow--enter {
+  transform: translateX(-24px);
+  transition: transform 180ms linear;
+}
+
+.pill-btn-arrow--idle {
+  transform: translateX(0);
+  transition: transform 180ms linear;
+}
+
+.pill-btn:hover .pill-btn-arrow--enter,
+.pill-btn:focus-visible .pill-btn-arrow--enter {
+  transform: translateX(0);
+}
+
+.pill-btn:hover .pill-btn-arrow--idle,
+.pill-btn:focus-visible .pill-btn-arrow--idle {
+  transform: translateX(24px);
+}
+
+/* Responsive Experience carousel offset */
+.experiences-track {
+  transform: translateX(calc(var(--exp-slide-index, 0) * (-23% - 20px)));
+}
+
+@media only screen and (max-width: 1023px) {
+  .experiences-track {
+    transform: translateX(calc(var(--exp-slide-index, 0) * (-50% - 10px)));
+  }
+}
+
+@media only screen and (max-width: 639px) {
+  .experiences-track {
+    transform: translateX(calc(var(--exp-slide-index, 0) * (-100% - 20px)));
+  }
+}
+
+/* Responsive Destinations carousel offset */
+.destinations-track {
+  transform: translateX(calc(var(--dest-slide-index, 0) * -420px));
+}
+
+@media only screen and (max-width: 1023px) {
+  .destinations-track {
+    transform: translateX(calc(var(--dest-slide-index, 0) * -320px));
+  }
+}
+
+@media only screen and (max-width: 639px) {
+  .destinations-track {
+    transform: translateX(calc(var(--dest-slide-index, 0) * -270px));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

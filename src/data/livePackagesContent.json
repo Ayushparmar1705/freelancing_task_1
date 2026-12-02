@@ -1,0 +1,884 @@
+{
+  "kyoto-a-tranquil-escape": {
+    "experiences": [
+      "Cultural",
+      "Adventures"
+    ],
+    "overview": "Kyoto, a city rich in history, offers a perfect mix of ancient temples, peaceful gardens, and lively culture. This 7-day journey is crafted for families and cultural enthusiasts, providing a unique experience. From the serene Arashiyama Bamboo Grove to the lively streets of Gion, each day reveals a new aspect of this captivating city.",
+    "itinerary": [
+      {
+        "day": "Day 1",
+        "title": "Arriving in Kyoto",
+        "description": "Land at Kansai International Airport, enjoy a private transfer to your accommodation, and indulge in a traditional kaiseki dinner."
+      },
+      {
+        "day": "Day 2",
+        "title": "Cultural Heritage Exploration",
+        "description": "Visit Kinkaku-ji (Golden Pavilion), Fushimi Inari Shrine, and stroll through the historic Higashiyama district."
+      },
+      {
+        "day": "Day 3",
+        "title": "Nature & Adventure Day",
+        "description": "Hike the beautiful trails of Kurama and Kibune, then unwind in a soothing onsen."
+      },
+      {
+        "day": "Day 4",
+        "title": "Excursion to Nara",
+        "description": "Explore Nara Park to see the friendly deer and visit the impressive Todai-ji Temple."
+      },
+      {
+        "day": "Day 5",
+        "title": "Wellness & Relaxation Day",
+        "description": "Treat yourself to a refreshing spa session followed by a peaceful walk along the Philosopher's Path."
+      },
+      {
+        "day": "Day 6",
+        "title": "Leisure Day + Shopping in Gion",
+        "description": "Spend the day discovering local boutiques, tea houses, and experiencing Kyoto's vibrant nightlife."
+      },
+      {
+        "day": "Day 7",
+        "title": "Departure",
+        "description": "Enjoy breakfast at your hotel, transfer to the airport, and say goodbye to Kyoto."
+      }
+    ],
+    "included": [
+      "6 Nights at a 4★ Luxury Resort",
+      "Daily Breakfast + 2 Romantic Dinners",
+      "Private Airport Transfers",
+      "Guided Mountain Tours",
+      "Entrance Fees to Attractions"
+    ],
+    "notIncluded": [
+      "International Flights",
+      "Travel Insurance",
+      "Personal Expenses (shopping, extra meals)"
+    ],
+    "highlights": [
+      "Optional Sunrise Experience at Arashiyama",
+      "Evening Views from Kiyomizu-dera",
+      "Cultural Experiences in the Gion District",
+      "Traditional Japanese Tea Ceremony",
+      "Discovering Kyoto's Historic Temples and Gardens"
+    ]
+  },
+  "phuket-a-serene-beach-getaway": {
+    "experiences": [
+      "Cultural",
+      "Adventures"
+    ],
+    "overview": "Phuket, a tropical paradise, is the ideal spot for couples seeking romance. This 7-day itinerary is designed for newlyweds or anyone wanting to create unforgettable memories. From the serene beaches of Kata Noi to the vibrant nightlife of Patong, each day unveils a new experience in this enchanting destination.",
+    "itinerary": [
+      {
+        "day": "Day 1",
+        "title": "Arrival in Phuket",
+        "description": "Arrive at Phuket International Airport, enjoy a private transfer to your beach resort, and savor a romantic dinner by the sea."
+      },
+      {
+        "day": "Day 2",
+        "title": "Beach and Culture Exploration",
+        "description": "Visit the Big Buddha, explore the charming streets of Old Phuket Town, and unwind on the beautiful Karon Beach."
+      },
+      {
+        "day": "Day 3",
+        "title": "Island Adventure Day",
+        "description": "Take a boat trip to the stunning Phi Phi Islands and enjoy snorkeling in crystal-clear waters."
+      },
+      {
+        "day": "Day 4",
+        "title": "Excursion to Phang Nga Bay",
+        "description": "Explore the breathtaking Phang Nga Bay, visit James Bond Island, and kayak through the limestone caves."
+      },
+      {
+        "day": "Day 5",
+        "title": "Wellness & Relaxation Day",
+        "description": "Indulge in a couple's spa day followed by a sunset stroll along the beach."
+      },
+      {
+        "day": "Day 6",
+        "title": "Leisure Day + Shopping in Patong",
+        "description": "Spend the day exploring local markets, enjoying beachside cafes, and experiencing Phuket's vibrant nightlife."
+      },
+      {
+        "day": "Day 7",
+        "title": "Departure",
+        "description": "Enjoy breakfast at your resort, transfer to the airport, and bid farewell to beautiful Phuket."
+      }
+    ],
+    "included": [
+      "6 Nights at a 4★ Luxury Resort",
+      "Daily Breakfast + 2 Romantic Dinners",
+      "Private Airport Transfers",
+      "Guided Mountain Tours",
+      "Entrance Fees to Attractions"
+    ],
+    "notIncluded": [
+      "International Flights",
+      "Travel Insurance",
+      "Personal Expenses (shopping, extra meals)"
+    ],
+    "highlights": [
+      "Optional Sunrise at Big Buddha",
+      "Evening Views at Patong Beach",
+      "Cultural Experiences in Old Phuket Town",
+      "Traditional Thai Cooking Class",
+      "Exploring Phuket's Historic Temples and Markets"
+    ]
+  },
+  "bali-island-escape": {
+    "experiences": [
+      "Cultural",
+      "Adventures"
+    ],
+    "overview": "Bali, known as the Island of the Gods, is a paradise of stunning beaches, lush rice terraces, and spiritual charm. This 7-day journey combines relaxation, adventure, and cultural exploration—perfect for couples, families, or anyone looking for a tropical escape. From the laid-back surf towns of Seminyak to the spiritual heart of Ubud, every day brings a new discovery.",
+    "itinerary": [
+      {
+        "day": "Day 1",
+        "title": "Arrival in Bali",
+        "description": "Land in Denpasar, private transfer to your resort, and enjoy a Balinese dinner by the beach."
+      },
+      {
+        "day": "Day 2",
+        "title": "Ubud Culture & Rice Terrace Tour",
+        "description": "Visit the Tegallalang Rice Terraces, Monkey Forest, and iconic temples like Goa Gajah."
+      },
+      {
+        "day": "Day 3",
+        "title": "Adventure & Water Sports",
+        "description": "Hike the scenic trails of Tianmen Mountain and enjoy the panoramic views from the glass skywalk."
+      },
+      {
+        "day": "Day 4",
+        "title": "Island Hopping to Nusa Penned",
+        "description": "Full-day excursion with crystal clear waters, snorkeling, and iconic photo spots like Kelingking Beach."
+      },
+      {
+        "day": "Day 5",
+        "title": "Spa & Wellness Retreat",
+        "description": "Traditional Balinese spa treatment followed by a sunset at Tanah Lot Temple."
+      },
+      {
+        "day": "Day 6",
+        "title": "Free Day + Shopping in Seminyak",
+        "description": "Leisure day to explore markets, cafes, and nightlife at your own pace."
+      },
+      {
+        "day": "Day 7",
+        "title": "Departure",
+        "description": "Breakfast at the resort, airport transfer, and farewell to Bali."
+      }
+    ],
+    "included": [
+      "6 Nights at a 4★ Luxury Resort",
+      "Daily Breakfast + 2 Special Dinners",
+      "Private Airport Transfers",
+      "Guided Mountain Tours",
+      "Entrance Fees to Attractions"
+    ],
+    "notIncluded": [
+      "International Flights",
+      "Travel Insurance",
+      "Personal Expenses (shopping, extra meals)"
+    ],
+    "highlights": [
+      "Sunrise at Mount Batur (optional add-on)",
+      "Sunset at Tanah Lot Temple",
+      "Snorkeling in crystal waters of Nusa Penned",
+      "Traditional Balinese Spa Experience",
+      "Ubud’s cultural heart: temples & rice terraces"
+    ]
+  },
+  "zhangjiajie-a-majestic-getaway": {
+    "experiences": [
+      "Cultural",
+      "Adventures"
+    ],
+    "overview": "Zhangjiajie, a breathtaking region in China, is renowned for its towering sandstone pillars, diverse wildlife, and stunning landscapes. This 7-day journey is perfect for adventurers, families, or anyone eager to explore the wonders of nature. From the majestic Tianmen Mountain to the vibrant wildlife in the Zhangjiajie National Forest Park, each day reveals a new adventure.",
+    "itinerary": [
+      {
+        "day": "Day 1",
+        "title": "Arrival in Zhangjiajie",
+        "description": "Arrive at Zhangjiajie Airport, enjoy a private transfer to your hotel, and relish a traditional Tujia dinner."
+      },
+      {
+        "day": "Day 2",
+        "title": "Wildlife Exploration Day",
+        "description": "Visit the enchanting Zhangjiajie National Forest Park, explore its unique rock formations, and observe the local wildlife."
+      },
+      {
+        "day": "Day 3",
+        "title": "Mountain Adventure Day",
+        "description": "Hike the scenic trails of Tianmen Mountain and enjoy the panoramic views from the glass skywalk."
+      },
+      {
+        "day": "Day 4",
+        "title": "Excursion to Fenghuang Ancient Town",
+        "description": "Discover the historic Fenghuang Ancient Town, stroll along its riverside, and soak in the local culture."
+      },
+      {
+        "day": "Day 5",
+        "title": "Wellness & Relaxation Day",
+        "description": "Indulge in a relaxing spa treatment followed by a peaceful walk through the lush forests of Zhangjiajie."
+      },
+      {
+        "day": "Day 6",
+        "title": "Leisure Day + Shopping in Zhangjiajie City",
+        "description": "Spend the day exploring local shops, cafes, and experiencing the vibrant atmosphere of Zhangjiajie."
+      },
+      {
+        "day": "Day 7",
+        "title": "Departure",
+        "description": "Enjoy breakfast at your hotel, transfer to the airport, and say goodbye to Zhangjiajie."
+      }
+    ],
+    "included": [
+      "6 Nights at a 4★ Luxury Resort",
+      "Daily Breakfast + 2 Special Dinners",
+      "Private Airport Transfers",
+      "Guided Mountain Tours",
+      "Entrance Fees to Attractions"
+    ],
+    "notIncluded": [
+      "International Flights",
+      "Travel Insurance",
+      "Personal Expenses (shopping, extra meals)"
+    ],
+    "highlights": [
+      "Optional Sunrise at Tianmen Mountain",
+      "Evening Views in Zhangjiajie City",
+      "Wildlife Encounters in Zhangjiajie",
+      "Traditional Tujia Cooking Class",
+      "Exploring Zhangjiajie's Natural Wonders and Markets"
+    ]
+  },
+  "barcelona-a-cultural-haven": {
+    "experiences": [
+      "Cultural",
+      "Adventures"
+    ],
+    "overview": "Barcelona, a vibrant city rich in history, offers a stunning mix of artistic architecture, beautiful beaches, and lively traditions. This 7-day journey is perfect for couples, families, or anyone looking for an unforgettable experience. From the serene shores of Barceloneta Beach to the bustling streets of the Gothic Quarter, each day reveals a new aspect of this captivating city.",
+    "itinerary": [
+      {
+        "day": "Day 1",
+        "title": "Arrival in Barcelona",
+        "description": "Arrive at Barcelona Airport, enjoy a private transfer to your hotel, and indulge in a traditional Catalan dinner."
+      },
+      {
+        "day": "Day 2",
+        "title": "Cultural Heritage Discovery",
+        "description": "Visit the iconic Sagrada Familia, explore the historic Gothic Quarter, and stroll through the vibrant La Boqueria market."
+      },
+      {
+        "day": "Day 3",
+        "title": "Nature & Adventure Day",
+        "description": "Hike the scenic trails of Montjuïc and unwind on the sandy beaches of Barceloneta."
+      },
+      {
+        "day": "Day 4",
+        "title": "Excursion to Sitges",
+        "description": "Explore the charming coastal town of Sitges, known for its beautiful beaches and vibrant arts scene."
+      },
+      {
+        "day": "Day 5",
+        "title": "Wellness & Relaxation Day",
+        "description": "Pamper yourself with a rejuvenating spa treatment followed by a sunset walk along the beach."
+      },
+      {
+        "day": "Day 6",
+        "title": "Leisure Day + Shopping in El Born",
+        "description": "Spend the day exploring unique boutiques, cozy cafes, and experiencing Barcelona's lively nightlife."
+      },
+      {
+        "day": "Day 7",
+        "title": "Departure",
+        "description": "Enjoy breakfast at your hotel, transfer to the airport, and say goodbye to Barcelona."
+      }
+    ],
+    "included": [
+      "6 Nights at a 4★ Luxury Resort",
+      "Daily Breakfast + 2 Gourmet Dinners",
+      "Private Shuttle Transfers",
+      "Guided Tours for Families",
+      "Entrance Fees to Attractions"
+    ],
+    "notIncluded": [
+      "International Flights",
+      "Travel Insurance",
+      "Personal Expenses (shopping, extra meals)"
+    ],
+    "highlights": [
+      "Optional Sunrise at Montjuïc",
+      "Evening Views at Barceloneta Beach",
+      "Cultural Experiences in Barcelona",
+      "Traditional Catalan Cooking Class",
+      "Exploring Barcelona's Historic Sites and Markets"
+    ]
+  },
+  "interlaken-a-mountain-paradise": {
+    "experiences": [
+      "Cultural",
+      "Adventures"
+    ],
+    "overview": "Interlaken, nestled between the majestic Eiger and Jungfrau mountains, offers an exhilarating mix of outdoor adventures and stunning landscapes. This 7-day journey is perfect for thrill-seekers, families, or anyone looking for an unforgettable alpine experience. From the serene shores of Lake Thun to the adrenaline-pumping activities in the mountains, each day reveals a new adventure in this breathtaking destination.",
+    "itinerary": [
+      {
+        "day": "Day 1",
+        "title": "Arrival in Interlaken",
+        "description": "Arrive at Interlaken Airport, enjoy a private transfer to your hotel, and savor a traditional Swiss dinner."
+      },
+      {
+        "day": "Day 2",
+        "title": "Mountain Adventure Day",
+        "description": "Explore the stunning Harder Kulm viewpoint, hike the scenic trails, and enjoy the vibrant local markets."
+      },
+      {
+        "day": "Day 3",
+        "title": "Nature & Adventure Day",
+        "description": "Trek the breathtaking paths of the Eiger and unwind in a natural hot spring."
+      },
+      {
+        "day": "Day 4",
+        "title": "Excursion to Lauterbrunnen",
+        "description": "Discover the picturesque village of Lauterbrunnen, visit the stunning Trümmelbach Falls, and soak in the local scenery."
+      },
+      {
+        "day": "Day 5",
+        "title": "Wellness & Relaxation Day",
+        "description": "Indulge in a rejuvenating spa experience followed by a sunset walk along Lake Brienz."
+      },
+      {
+        "day": "Day 6",
+        "title": "Leisure Day + Shopping in Interlaken",
+        "description": "Spend the day exploring charming boutiques, cafes, and experiencing Interlaken's vibrant nightlife."
+      },
+      {
+        "day": "Day 7",
+        "title": "Departure",
+        "description": "Enjoy breakfast at your hotel, transfer to the airport, and bid farewell to Interlaken."
+      }
+    ],
+    "included": [
+      "6 Nights at a 4★ Luxury Resort",
+      "Daily Breakfast + 2 Special Dinners",
+      "Private Airport Transfers",
+      "Guided Mountain Tours",
+      "Entrance Fees to Attractions"
+    ],
+    "notIncluded": [
+      "International Flights",
+      "Travel Insurance",
+      "Personal Expenses (shopping, extra meals)"
+    ],
+    "highlights": [
+      "Optional Sunrise at Harder Kulm",
+      "Evening Views at Lake Thun",
+      "Cultural Experiences in Interlaken",
+      "Traditional Catalan Cooking Class",
+      "Exploring Interlaken's Historic Sites and Markets"
+    ]
+  },
+  "venice-a-luxurious-honeymoon-escape": {
+    "experiences": [
+      "Cultural",
+      "Adventures"
+    ],
+    "overview": "Venice, a city of romance and elegance, offers a stunning blend of historic canals, exquisite architecture, and enchanting traditions. This 7-day honeymoon is designed for couples seeking unforgettable moments. From the serene gondola rides on the Grand Canal to the vibrant atmosphere of St. Mark's Square, each day unveils a new facet of this magical city.",
+    "itinerary": [
+      {
+        "day": "Day 1",
+        "title": "Arrival in Venice",
+        "description": "Arrive at Venice Marco Polo Airport, enjoy a private water taxi transfer to your luxury hotel, and savor a romantic dinner overlooking the Grand Canal."
+      },
+      {
+        "day": "Day 2",
+        "title": "Exploring Venetian Heritage",
+        "description": "Visit the iconic St. Mark's Basilica, wander through the historic Doge's Palace, and stroll hand-in-hand along the picturesque Rialto Bridge."
+      },
+      {
+        "day": "Day 3",
+        "title": "Nature & Adventure Day",
+        "description": "Take a romantic boat trip to the nearby islands of Murano and Burano, known for their glassmaking and colorful houses."
+      },
+      {
+        "day": "Day 4",
+        "title": "Excursion to the Venetian Lagoon",
+        "description": "Explore the serene beauty of the Venetian Lagoon, visit the charming island of Torcello, and enjoy a picnic by the water."
+      },
+      {
+        "day": "Day 5",
+        "title": "Wellness & Relaxation Day",
+        "description": "Indulge in a luxurious spa day at your hotel, followed by a romantic sunset gondola ride."
+      },
+      {
+        "day": "Day 6",
+        "title": "Leisure Day + Shopping in Interlaken",
+        "description": "Spend the day exploring high-end boutiques, quaint cafes, and experiencing Venice's vibrant nightlife."
+      },
+      {
+        "day": "Day 7",
+        "title": "Departure",
+        "description": "Enjoy a leisurely breakfast at your hotel, transfer to the airport, and bid farewell to the enchanting city of Venice."
+      }
+    ],
+    "included": [
+      "6 Nights at a 4★ Luxury Resort",
+      "Daily Breakfast + 2 Special Dinners",
+      "Private Airport Transfers",
+      "Guided Mountain Tours",
+      "Entrance Fees to Attractions"
+    ],
+    "notIncluded": [
+      "International Flights",
+      "Travel Insurance",
+      "Personal Expenses (shopping, extra meals)"
+    ],
+    "highlights": [
+      "Optional Sunrise at Harder Kulm",
+      "Evening Views at Lake Thun",
+      "Cultural Experiences in Interlaken",
+      "Traditional Catalan Cooking Class",
+      "Exploring Interlaken's Historic Sites and Markets"
+    ]
+  },
+  "paris-a-luxurious-cultural-retreat": {
+    "experiences": [
+      "Cultural",
+      "Adventures"
+    ],
+    "overview": "Paris, a city steeped in history, offers an exquisite blend of elegant architecture, world-class museums, and rich culture. This 7-day itinerary is designed for couples, families, or anyone seeking an unforgettable experience. From the serene Seine River to the bustling streets of Montmartre, each day uncovers a new facet of this enchanting city.",
+    "itinerary": [
+      {
+        "day": "Day 1",
+        "title": "Arrival in Paris",
+        "description": "Arrive at Charles de Gaulle Airport, enjoy a private transfer to your luxurious hotel, and savor a classic French dinner."
+      },
+      {
+        "day": "Day 2",
+        "title": "Cultural Heritage Tour",
+        "description": "Explore the magnificent Louvre Museum, the iconic Eiffel Tower, and the charming streets of Le Marais."
+      },
+      {
+        "day": "Day 3",
+        "title": "Nature & Adventure Day",
+        "description": "Stroll through the beautiful Luxembourg Gardens, followed by a scenic boat ride on the Seine."
+      },
+      {
+        "day": "Day 4",
+        "title": "Day Trip to Versailles",
+        "description": "Discover the opulent Palace of Versailles and its stunning gardens."
+      },
+      {
+        "day": "Day 5",
+        "title": "Wellness & Relaxation Day",
+        "description": "Indulge in a rejuvenating spa experience followed by a leisurely evening walk along the Seine."
+      },
+      {
+        "day": "Day 6",
+        "title": "Leisure Day + Shopping in Interlaken",
+        "description": "Spend the day exploring chic boutiques, enjoying cafés, and experiencing Paris's vibrant nightlife."
+      },
+      {
+        "day": "Day 7",
+        "title": "Departure",
+        "description": "Enjoy breakfast at your hotel, transfer to the airport, and bid farewell to Paris."
+      }
+    ],
+    "included": [
+      "6 Nights at a 4★ Luxury Resort",
+      "Daily Breakfast + 2 Special Dinners",
+      "Private Airport Transfers",
+      "Guided Mountain Tours",
+      "Entrance Fees to Attractions"
+    ],
+    "notIncluded": [
+      "International Flights",
+      "Travel Insurance",
+      "Personal Expenses (shopping, extra meals)"
+    ],
+    "highlights": [
+      "Optional Sunrise at the Seine",
+      "Evening Views from Montmartre",
+      "Cultural Experiences in Le Marais",
+      "Traditional French Cooking Class",
+      "Exploring Paris's Historic Sites and Cafés"
+    ]
+  },
+  "rio-de-janeiro-a-cultural-paradise": {
+    "experiences": [
+      "Cultural",
+      "Adventures"
+    ],
+    "overview": "Rio de Janeiro, a vibrant city brimming with culture, boasts a stunning blend of artistic landmarks, breathtaking beaches, and lively traditions. This 7-day adventure is ideal for couples, families, or anyone seeking an unforgettable getaway. From the tranquil sands of Copacabana Beach to the lively streets of Santa Teresa, each day unveils a new facet of this enchanting city.",
+    "itinerary": [
+      {
+        "day": "Day 1",
+        "title": "Arrival in Rio de Janeiro",
+        "description": "Arrive at Rio de Janeiro Airport, enjoy a private transfer to your hotel, and savor a traditional Brazilian dinner."
+      },
+      {
+        "day": "Day 2",
+        "title": "Cultural Heritage Exploration",
+        "description": "Visit the iconic Christ the Redeemer statue, wander through the historic streets of Lapa, and explore the vibrant Feira de São Cristóvão market."
+      },
+      {
+        "day": "Day 3",
+        "title": "Nature & Adventure Day",
+        "description": "Hike the scenic trails of Tijuca National Park and relax on the sun-kissed beaches of Ipanema."
+      },
+      {
+        "day": "Day 4",
+        "title": "Excursion to Búzios",
+        "description": "Discover the charming coastal town of Búzios, famous for its stunning beaches and vibrant nightlife."
+      },
+      {
+        "day": "Day 5",
+        "title": "Wellness & Relaxation Day",
+        "description": "Treat yourself to a soothing spa treatment followed by a sunset stroll along the beach."
+      },
+      {
+        "day": "Day 6",
+        "title": "Leisure Day + Shopping in Cairo",
+        "description": "Spend the day exploring unique shops, cozy cafes, and experiencing Rio's vibrant nightlife."
+      },
+      {
+        "day": "Day 7",
+        "title": "Departure",
+        "description": "Enjoy breakfast at your hotel, transfer to the airport, and bid farewell to Rio de Janeiro."
+      }
+    ],
+    "included": [
+      "6 Nights at a 4★ Luxury Resort",
+      "Daily Breakfast + 2 Gourmet Dinners",
+      "Private Airport Transfers",
+      "Guided Cultural Tours",
+      "Entrance Fees to Attractions"
+    ],
+    "notIncluded": [
+      "International Flights",
+      "Travel Insurance",
+      "Personal Expenses (shopping, extra meals)"
+    ],
+    "highlights": [
+      "Optional Sunrise at Christ the Redeemer",
+      "Evening Views at Copacabana Beach",
+      "Cultural Experiences in Rio de Janeiro",
+      "Traditional Brazilian Cooking Class",
+      "Exploring Rio's Historic Sites and Markets"
+    ]
+  },
+  "banff-a-mountain-wonderland": {
+    "experiences": [
+      "Cultural",
+      "Adventures"
+    ],
+    "overview": "Nestled in the heart of the Canadian Rockies, Banff offers a thrilling blend of wildlife encounters and breathtaking mountain vistas. This 7-day adventure is ideal for nature lovers, families, or anyone seeking an unforgettable alpine getaway. From the tranquil shores of Lake Louise to the exhilarating wildlife experiences in the mountains, each day unveils a new discovery in this stunning destination.",
+    "itinerary": [
+      {
+        "day": "Day 1",
+        "title": "Arrival in Banff",
+        "description": "Arrive at Banff Airport, enjoy a private transfer to your lodge, and indulge in a classic Canadian dinner."
+      },
+      {
+        "day": "Day 2",
+        "title": "Mountain Wildlife Day",
+        "description": "Visit the breathtaking Sulphur Mountain viewpoint, hike scenic trails, and explore the lively local markets."
+      },
+      {
+        "day": "Day 3",
+        "title": "Nature & Wildlife Day",
+        "description": "Hike the stunning paths of the Bow Valley and relax in a natural hot spring."
+      },
+      {
+        "day": "Day 4",
+        "title": "Excursion to Jasper National Park",
+        "description": "Explore the picturesque landscapes of Jasper, visit the breathtaking Athabasca Falls, and soak in the local wildlife."
+      },
+      {
+        "day": "Day 5",
+        "title": "Wellness & Relaxation Day",
+        "description": "Enjoy a rejuvenating spa experience followed by a sunset stroll along the shores of Lake Minnewanka."
+      },
+      {
+        "day": "Day 6",
+        "title": "Leisure Day + Shopping in Cairo",
+        "description": "Spend the day exploring charming shops, cafes, and experiencing Banff's vibrant nightlife."
+      },
+      {
+        "day": "Day 7",
+        "title": "Departure",
+        "description": "Savor breakfast at your lodge, transfer to the airport, and say goodbye to Banff."
+      }
+    ],
+    "included": [
+      "6 Nights at a 4★ Luxury Resort",
+      "Daily Breakfast + 2 Gourmet Dinners",
+      "Private Airport Transfers",
+      "Guided Cultural Tours",
+      "Entrance Fees to Attractions"
+    ],
+    "notIncluded": [
+      "International Flights",
+      "Travel Insurance",
+      "Personal Expenses (shopping, extra meals)"
+    ],
+    "highlights": [
+      "Optional Sunrise at Sulphur Mountain",
+      "Evening Views at Lake Louise",
+      "Cultural Experiences in Banff",
+      "Traditional Canadian Cooking Class",
+      "Exploring Banff's Historic Sites and Markets"
+    ]
+  },
+  "cancun-an-adventurous-family-getaway": {
+    "experiences": [
+      "Cultural",
+      "Adventures"
+    ],
+    "overview": "Cancún, a vibrant destination filled with adventure and excitement, offers a perfect mix of stunning beaches, thrilling activities, and rich culture. This 7-day family getaway is crafted for those seeking unforgettable experiences together. From snorkeling in crystal-clear waters to exploring ancient ruins, each day reveals a new adventure in this tropical paradise.",
+    "itinerary": [
+      {
+        "day": "Day 1",
+        "title": "Arrival in Cancún",
+        "description": "Arrive at Cancún International Airport, enjoy a private shuttle to your family-friendly resort, and unwind with a beachside dinner."
+      },
+      {
+        "day": "Day 2",
+        "title": "Exploring Mayan Heritage",
+        "description": "Visit the ancient ruins of Tulum, explore the stunning cenotes, and enjoy a family picnic with breathtaking views."
+      },
+      {
+        "day": "Day 3",
+        "title": "Nature & Adventure Day",
+        "description": "Take a thrilling zip-line adventure through the jungle and enjoy a day of swimming in natural pools."
+      },
+      {
+        "day": "Day 4",
+        "title": "Excursion to Isla Mujeres",
+        "description": "Explore the beautiful Isla Mujeres, snorkel with colorful marine life, and relax on the stunning beaches."
+      },
+      {
+        "day": "Day 5",
+        "title": "Water Sports & Relaxation Day",
+        "description": "Enjoy a day filled with water sports like kayaking and paddleboarding, followed by a relaxing afternoon at the resort."
+      },
+      {
+        "day": "Day 6",
+        "title": "Leisure Day + Shopping in Cancún",
+        "description": "Spend the day exploring local markets, enjoying delicious street food, and soaking in the vibrant atmosphere."
+      },
+      {
+        "day": "Day 7",
+        "title": "Departure",
+        "description": "Savor a leisurely breakfast at your resort, transfer to the airport, and say goodbye to the beautiful Cancún."
+      }
+    ],
+    "included": [
+      "6 Nights at a Family-Friendly Resort",
+      "Daily Breakfast + 2 Gourmet Dinners",
+      "Private Shuttle Transfers",
+      "Guided Tours for Families",
+      "Entrance Fees to Attractions"
+    ],
+    "notIncluded": [
+      "International Flights",
+      "Travel Insurance",
+      "Personal Expenses (shopping, extra meals)"
+    ],
+    "highlights": [
+      "Optional Snorkeling Adventure",
+      "Evening Beach Bonfire",
+      "Cultural Experiences in Cancún",
+      "Traditional Mexican Cooking Class",
+      "Exploring Cancún's Beaches and Markets"
+    ]
+  },
+  "maui-a-tropical-wildlife-escape": {
+    "experiences": [
+      "Cultural",
+      "Adventures"
+    ],
+    "overview": "Maui, a paradise of stunning beaches and vibrant wildlife, offers an unforgettable 7-day itinerary perfect for couples, families, or anyone eager for adventure. From the tranquil shores of Kaanapali to the lush landscapes of Haleakalā, each day reveals a new wonder of this tropical haven.",
+    "itinerary": [
+      {
+        "day": "Day 1",
+        "title": "Arrival in Maui",
+        "description": "Arrive at Kahului Airport, enjoy a private transfer to your beachfront resort, and indulge in a delightful Hawaiian dinner."
+      },
+      {
+        "day": "Day 2",
+        "title": "Wildlife Exploration Day",
+        "description": "Discover the rich marine life while snorkeling at Molokini Crater and explore the lush rainforests of Iao Valley."
+      },
+      {
+        "day": "Day 3",
+        "title": "Beach & Adventure Day",
+        "description": "Relax on the stunning beaches of Wailea, followed by a thrilling zipline adventure through the treetops."
+      },
+      {
+        "day": "Day 4",
+        "title": "Day Trip to Hana",
+        "description": "Experience the breathtaking Road to Hana, with stops at waterfalls and black sand beaches."
+      },
+      {
+        "day": "Day 5",
+        "title": "Wellness & Relaxation Day",
+        "description": "Enjoy a rejuvenating spa day followed by a sunset stroll along the beach."
+      },
+      {
+        "day": "Day 6",
+        "title": "Leisure Day + Shopping in Lahaina",
+        "description": "Spend the day exploring local shops, savoring fresh seafood, and enjoying the vibrant atmosphere of Lahaina."
+      },
+      {
+        "day": "Day 7",
+        "title": "Departure",
+        "description": "Enjoy breakfast at your resort, transfer to the airport, and say goodbye to the beauty of Maui."
+      }
+    ],
+    "included": [
+      "6 Nights at a 5★ Beachfront Resort",
+      "Daily Breakfast + 2 Gourmet Dinners",
+      "Private Shuttle Transfers",
+      "Guided Tours for Families",
+      "Entrance Fees to Attractions"
+    ],
+    "notIncluded": [
+      "International Flights",
+      "Travel Insurance",
+      "Personal Expenses (shopping, extra meals)"
+    ],
+    "highlights": [
+      "Optional Sunrise at Haleakalā",
+      "Whale Watching Tours in Season",
+      "Cultural Experiences in Lahaina",
+      "Traditional Hawaiian Luau",
+      "Exploring Maui's Scenic Wonders"
+    ]
+  },
+  "marrakech-a-cultural-oasis": {
+    "experiences": [
+      "Cultural",
+      "Adventures"
+    ],
+    "overview": "Marrakech, a vibrant city steeped in history, offers a captivating blend of stunning architecture, lush gardens, and rich traditions. This 7-day journey is ideal for couples seeking a romantic escape or anyone eager to explore the enchanting culture of Morocco. From the tranquil Majorelle Garden to the bustling souks of the Medina, each day unveils a new facet of this mesmerizing city.",
+    "itinerary": [
+      {
+        "day": "Day 1",
+        "title": "Arrival in Marrakech",
+        "description": "Arrive at Marrakech Airport, enjoy a private transfer to your luxurious riad, and savor a traditional Moroccan dinner."
+      },
+      {
+        "day": "Day 2",
+        "title": "Cultural Heritage Exploration",
+        "description": "Visit the majestic Koutoubia Mosque, wander through the historic Medina, and experience the vibrant atmosphere of Jemaa el-Fnaa square."
+      },
+      {
+        "day": "Day 3",
+        "title": "Nature & Adventure Day",
+        "description": "Explore the scenic Atlas Mountains and unwind in the serene surroundings of a traditional Berber village."
+      },
+      {
+        "day": "Day 4",
+        "title": "Excursion to Essaouira",
+        "description": "Discover the charming coastal town of Essaouira, famous for its stunning beaches and vibrant arts scene."
+      },
+      {
+        "day": "Day 5",
+        "title": "Wellness & Relaxation Day",
+        "description": "Indulge in a rejuvenating hammam experience followed by a romantic stroll through the enchanting gardens."
+      },
+      {
+        "day": "Day 6",
+        "title": "Leisure Day + Shopping in the Souks",
+        "description": "Spend the day exploring unique artisan shops, savoring local delicacies, and experiencing Marrakech's vibrant nightlife."
+      },
+      {
+        "day": "Day 7",
+        "title": "Departure",
+        "description": "Enjoy breakfast at your riad, transfer to the airport, and bid farewell to the enchanting city of Marrakech."
+      }
+    ],
+    "included": [
+      "6 Nights at a 4★ Luxury Riad",
+      "Daily Breakfast + 2 Special Dinners",
+      "Private Airport Transfers",
+      "Guided Cultural Tours",
+      "Entrance Fees to Attractions"
+    ],
+    "notIncluded": [
+      "International Flights",
+      "Travel Insurance",
+      "Personal Expenses (shopping, extra meals)"
+    ],
+    "highlights": [
+      "Optional Sunrise Hot Air Balloon Ride",
+      "Evening Views at the Koutoubia Mosque",
+      "Cultural Experiences in Marrakech",
+      "Traditional Moroccan Cooking Class",
+      "Exploring Marrakech's Historic Sites and Markets"
+    ]
+  },
+  "cape-town-a-luxurious-wildlife-escape": {
+    "experiences": [
+      "Cultural",
+      "Adventures"
+    ],
+    "overview": "Cape Town, a city of stunning landscapes and rich wildlife, offers a perfect blend of luxury and adventure. This 7-day getaway is crafted for couples seeking unforgettable experiences. From thrilling safaris in the nearby reserves to the breathtaking views from Table Mountain, each day reveals a new aspect of this vibrant city.",
+    "itinerary": [
+      {
+        "day": "Day 1",
+        "title": "Arrival in Cape Town",
+        "description": "Arrive at Cape Town International Airport, enjoy a private transfer to your luxury hotel, and indulge in a romantic dinner with views of the ocean."
+      },
+      {
+        "day": "Day 2",
+        "title": "Exploring Cape Town's Wildlife",
+        "description": "Visit the renowned Cape of Good Hope, explore the stunning beaches, and take a scenic drive along the coastline."
+      },
+      {
+        "day": "Day 3",
+        "title": "Safari Adventure Day",
+        "description": "Embark on a thrilling safari to a nearby game reserve, where you can spot the Big Five and enjoy a gourmet picnic in the wild."
+      },
+      {
+        "day": "Day 4",
+        "title": "Excursion to the Winelands",
+        "description": "Explore the beautiful vineyards of Stellenbosch, enjoy wine tastings, and savor a delightful lunch surrounded by nature."
+      },
+      {
+        "day": "Day 5",
+        "title": "Wellness & Relaxation Day",
+        "description": "Treat yourself to a luxurious spa day at your hotel, followed by a sunset cruise along the coast."
+      },
+      {
+        "day": "Day 6",
+        "title": "Leisure Day + Cultural Experiences",
+        "description": "Spend the day exploring local markets, boutique shops, and experiencing Cape Town's vibrant nightlife."
+      },
+      {
+        "day": "Day 7",
+        "title": "Departure",
+        "description": "Enjoy a leisurely breakfast at your hotel, transfer to the airport, and say goodbye to the enchanting city of Cape Town."
+      }
+    ],
+    "included": [
+      "6 Nights at a 5★ Luxury Hotel",
+      "Daily Breakfast + 2 Gourmet Dinners",
+      "Private Transfers",
+      "Guided Wildlife Tours for Couples",
+      "Entrance Fees to Attractions"
+    ],
+    "notIncluded": [
+      "International Flights",
+      "Travel Insurance",
+      "Personal Expenses (shopping, extra meals)"
+    ],
+    "highlights": [
+      "Optional Sunset Safari",
+      "Evening Views from Table Mountain",
+      "Cultural Experiences in the Heart of Cape Town",
+      "Traditional South African Cooking Class",
+      "Exploring Cape Town's Markets and Beaches"
+    ]
+  }
+}
