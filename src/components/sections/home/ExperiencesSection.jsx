@@ -1,16 +1,4 @@
-import { useState } from 'react';
-import {
-  ChevronLeft,
-  ChevronRight,
-  Compass,
-  Gem,
-  Heart,
-  Landmark,
-  Mountain,
-  PawPrint,
-  Umbrella,
-  Users,
-} from 'lucide-react';
+import { useEffect, useRef, useState } from 'react';
 import Container from '../../ui/Container';
 import ExperienceCard from '../../ui/ExperienceCard';
 import PillButton from '../../ui/PillButton';
@@ -19,17 +7,48 @@ const TOTAL_EXPERIENCES = 8;
 
 /**
  * Home section showcasing 8 curated travel experience categories inside a sage-tinted carousel card.
+ * The track offset is measured in pixels so it stays exact across the 220 / 280 / 23% card widths.
  */
 export default function ExperiencesSection() {
   const [slideIndex, setSlideIndex] = useState(0);
-  const maxDesktopIndex = TOTAL_EXPERIENCES - 4;
+  const [maxIndex, setMaxIndex] = useState(TOTAL_EXPERIENCES - 4);
+  const [shift, setShift] = useState(0);
+  const viewportRef = useRef(null);
+  const trackRef = useRef(null);
+
+  useEffect(() => {
+    const measure = () => {
+      const viewport = viewportRef.current;
+      const track = trackRef.current;
+      if (!viewport || !track || !track.firstElementChild) return;
+
+      const cardWidth = track.firstElementChild.offsetWidth;
+      const gap = parseFloat(window.getComputedStyle(track).columnGap) || 0;
+      const visibleCards = Math.max(
+        1,
+        Math.round((viewport.clientWidth + gap) / (cardWidth + gap))
+      );
+      const nextMaxIndex = Math.max(0, TOTAL_EXPERIENCES - visibleCards);
+      const contentWidth = TOTAL_EXPERIENCES * cardWidth + (TOTAL_EXPERIENCES - 1) * gap;
+      const endShift = Math.min(0, viewport.clientWidth - contentWidth);
+      const index = Math.min(slideIndex, nextMaxIndex);
+
+      setMaxIndex(nextMaxIndex);
+      if (index !== slideIndex) setSlideIndex(index);
+      setShift(index >= nextMaxIndex ? endShift : -index * (cardWidth + gap));
+    };
+
+    measure();
+    window.addEventListener('resize', measure);
+    return () => window.removeEventListener('resize', measure);
+  }, [slideIndex]);
 
   const handlePrev = () => {
-    setSlideIndex((prev) => (prev <= 0 ? maxDesktopIndex : prev - 1));
+    setSlideIndex((prev) => (prev <= 0 ? maxIndex : prev - 1));
   };
 
   const handleNext = () => {
-    setSlideIndex((prev) => (prev >= maxDesktopIndex ? 0 : prev + 1));
+    setSlideIndex((prev) => (prev >= maxIndex ? 0 : prev + 1));
   };
 
   return (
@@ -67,16 +86,27 @@ export default function ExperiencesSection() {
             aria-roledescription="carousel"
             aria-label="Travel experiences"
           >
-            <div className="w-full overflow-hidden">
+            <div ref={viewportRef} className="w-full overflow-hidden">
               <div
+                ref={trackRef}
                 className="experiences-track flex gap-[20px] transition-transform duration-[400ms] ease-[cubic-bezier(0.25,0.1,0.25,1)]"
-                data-at-end={slideIndex === maxDesktopIndex ? 'true' : 'false'}
-                style={{ '--exp-slide-index': slideIndex }}
+                data-at-end={slideIndex === maxIndex ? 'true' : 'false'}
+                style={{ '--exp-shift': `${shift}px` }}
               >
                 <ExperienceCard
                   href="/find-trips/wildlife"
-                  className="min-w-0 shrink-0 grow-0 basis-full min-[576px]:basis-[calc((100%-20px)/2)] min-[992px]:basis-[23%]"
-                  icon={<PawPrint className="h-[64px] w-[64px] min-[576px]:h-[100px] min-[576px]:w-[100px]" strokeWidth={1.5} />}
+                  className="min-w-0 shrink-0 grow-0 basis-[220px] min-[576px]:basis-[280px] min-[992px]:basis-[23%]"
+                  icon={
+                    <img
+                      className="block h-full w-full object-contain"
+                      src="/images/icons/wildlife.webp"
+                      alt=""
+                      width="100"
+                      height="100"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  }
                 >
                   <h3
                     className="m-0 text-[20px] font-medium leading-[1.2em] tracking-[0px] text-[#343434] min-[576px]:text-[24px] min-[992px]:text-[28px]"
@@ -88,8 +118,18 @@ export default function ExperiencesSection() {
 
                 <ExperienceCard
                   href="/find-trips/mountain"
-                  className="min-w-0 shrink-0 grow-0 basis-full min-[576px]:basis-[calc((100%-20px)/2)] min-[992px]:basis-[23%]"
-                  icon={<Mountain className="h-[64px] w-[64px] min-[576px]:h-[100px] min-[576px]:w-[100px]" strokeWidth={1.5} />}
+                  className="min-w-0 shrink-0 grow-0 basis-[220px] min-[576px]:basis-[280px] min-[992px]:basis-[23%]"
+                  icon={
+                    <img
+                      className="block h-full w-full object-contain"
+                      src="/images/icons/mountain.webp"
+                      alt=""
+                      width="100"
+                      height="100"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  }
                 >
                   <h3
                     className="m-0 text-[20px] font-medium leading-[1.2em] tracking-[0px] text-[#343434] min-[576px]:text-[24px] min-[992px]:text-[28px]"
@@ -101,8 +141,18 @@ export default function ExperiencesSection() {
 
                 <ExperienceCard
                   href="/find-trips/cultural"
-                  className="min-w-0 shrink-0 grow-0 basis-full min-[576px]:basis-[calc((100%-20px)/2)] min-[992px]:basis-[23%]"
-                  icon={<Landmark className="h-[64px] w-[64px] min-[576px]:h-[100px] min-[576px]:w-[100px]" strokeWidth={1.5} />}
+                  className="min-w-0 shrink-0 grow-0 basis-[220px] min-[576px]:basis-[280px] min-[992px]:basis-[23%]"
+                  icon={
+                    <img
+                      className="block h-full w-full object-contain"
+                      src="/images/icons/cultural.webp"
+                      alt=""
+                      width="100"
+                      height="100"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  }
                 >
                   <h3
                     className="m-0 text-[20px] font-medium leading-[1.2em] tracking-[0px] text-[#343434] min-[576px]:text-[24px] min-[992px]:text-[28px]"
@@ -114,8 +164,18 @@ export default function ExperiencesSection() {
 
                 <ExperienceCard
                   href="/find-trips/family"
-                  className="min-w-0 shrink-0 grow-0 basis-full min-[576px]:basis-[calc((100%-20px)/2)] min-[992px]:basis-[23%]"
-                  icon={<Users className="h-[64px] w-[64px] min-[576px]:h-[100px] min-[576px]:w-[100px]" strokeWidth={1.5} />}
+                  className="min-w-0 shrink-0 grow-0 basis-[220px] min-[576px]:basis-[280px] min-[992px]:basis-[23%]"
+                  icon={
+                    <img
+                      className="block h-full w-full object-contain"
+                      src="/images/icons/family.webp"
+                      alt=""
+                      width="100"
+                      height="100"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  }
                 >
                   <h3
                     className="m-0 text-[20px] font-medium leading-[1.2em] tracking-[0px] text-[#343434] min-[576px]:text-[24px] min-[992px]:text-[28px]"
@@ -127,8 +187,18 @@ export default function ExperiencesSection() {
 
                 <ExperienceCard
                   href="/find-trips/luxury"
-                  className="min-w-0 shrink-0 grow-0 basis-full min-[576px]:basis-[calc((100%-20px)/2)] min-[992px]:basis-[23%]"
-                  icon={<Gem className="h-[64px] w-[64px] min-[576px]:h-[100px] min-[576px]:w-[100px]" strokeWidth={1.5} />}
+                  className="min-w-0 shrink-0 grow-0 basis-[220px] min-[576px]:basis-[280px] min-[992px]:basis-[23%]"
+                  icon={
+                    <img
+                      className="block h-full w-full object-contain"
+                      src="/images/icons/luxury.webp"
+                      alt=""
+                      width="100"
+                      height="100"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  }
                 >
                   <h3
                     className="m-0 text-[20px] font-medium leading-[1.2em] tracking-[0px] text-[#343434] min-[576px]:text-[24px] min-[992px]:text-[28px]"
@@ -140,8 +210,18 @@ export default function ExperiencesSection() {
 
                 <ExperienceCard
                   href="/find-trips/honeymoon"
-                  className="min-w-0 shrink-0 grow-0 basis-full min-[576px]:basis-[calc((100%-20px)/2)] min-[992px]:basis-[23%]"
-                  icon={<Heart className="h-[64px] w-[64px] min-[576px]:h-[100px] min-[576px]:w-[100px]" strokeWidth={1.5} />}
+                  className="min-w-0 shrink-0 grow-0 basis-[220px] min-[576px]:basis-[280px] min-[992px]:basis-[23%]"
+                  icon={
+                    <img
+                      className="block h-full w-full object-contain"
+                      src="/images/icons/honeymoon.webp"
+                      alt=""
+                      width="100"
+                      height="100"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  }
                 >
                   <h3
                     className="m-0 text-[20px] font-medium leading-[1.2em] tracking-[0px] text-[#343434] min-[576px]:text-[24px] min-[992px]:text-[28px]"
@@ -153,8 +233,18 @@ export default function ExperiencesSection() {
 
                 <ExperienceCard
                   href="/find-trips/beach"
-                  className="min-w-0 shrink-0 grow-0 basis-full min-[576px]:basis-[calc((100%-20px)/2)] min-[992px]:basis-[23%]"
-                  icon={<Umbrella className="h-[64px] w-[64px] min-[576px]:h-[100px] min-[576px]:w-[100px]" strokeWidth={1.5} />}
+                  className="min-w-0 shrink-0 grow-0 basis-[220px] min-[576px]:basis-[280px] min-[992px]:basis-[23%]"
+                  icon={
+                    <img
+                      className="block h-full w-full object-contain"
+                      src="/images/icons/beach.webp"
+                      alt=""
+                      width="100"
+                      height="100"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  }
                 >
                   <h3
                     className="m-0 text-[20px] font-medium leading-[1.2em] tracking-[0px] text-[#343434] min-[576px]:text-[24px] min-[992px]:text-[28px]"
@@ -166,8 +256,18 @@ export default function ExperiencesSection() {
 
                 <ExperienceCard
                   href="/find-trips/adventure"
-                  className="min-w-0 shrink-0 grow-0 basis-full min-[576px]:basis-[calc((100%-20px)/2)] min-[992px]:basis-[23%]"
-                  icon={<Compass className="h-[64px] w-[64px] min-[576px]:h-[100px] min-[576px]:w-[100px]" strokeWidth={1.5} />}
+                  className="min-w-0 shrink-0 grow-0 basis-[220px] min-[576px]:basis-[280px] min-[992px]:basis-[23%]"
+                  icon={
+                    <img
+                      className="block h-full w-full object-contain"
+                      src="/images/icons/adventure.webp"
+                      alt=""
+                      width="100"
+                      height="100"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  }
                 >
                   <h3
                     className="m-0 text-[20px] font-medium leading-[1.2em] tracking-[0px] text-[#343434] min-[576px]:text-[24px] min-[992px]:text-[28px]"
@@ -186,7 +286,23 @@ export default function ExperiencesSection() {
                 aria-label="Previous experience"
                 onClick={handlePrev}
               >
-                <ChevronLeft className="h-[22px] w-[22px]" strokeWidth={2.25} aria-hidden="true" />
+                <svg
+                  width="56"
+                  height="56"
+                  viewBox="0 0 56 56"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                  className="h-full w-full"
+                  aria-hidden="true"
+                >
+                  <path
+                    stroke="currentColor"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    strokeWidth="2"
+                    d="m30 36-8-8 8-8"
+                  />
+                </svg>
               </button>
               <button
                 type="button"
@@ -194,7 +310,23 @@ export default function ExperiencesSection() {
                 aria-label="Next experience"
                 onClick={handleNext}
               >
-                <ChevronRight className="h-[22px] w-[22px]" strokeWidth={2.25} aria-hidden="true" />
+                <svg
+                  width="56"
+                  height="56"
+                  viewBox="0 0 56 56"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                  className="h-full w-full"
+                  aria-hidden="true"
+                >
+                  <path
+                    stroke="currentColor"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    strokeWidth="2"
+                    d="m26 20 8 8-8 8"
+                  />
+                </svg>
               </button>
             </div>
           </div>

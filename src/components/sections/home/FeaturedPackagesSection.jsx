@@ -48,7 +48,7 @@ export default function FeaturedPackagesSection() {
             }
             title={
               <h3
-                className="m-0 text-[20px] font-medium leading-[1.28] text-ink-secondary sm:text-[24px] lg:text-[28px]"
+                className="m-0 text-[20px] font-medium leading-[1.28] text-ink-secondary min-[576px]:text-[24px] min-[992px]:text-[28px]"
                 data-editable="home-package-1-title"
               >
                 Kyoto – A Tranquil Escape
@@ -58,17 +58,17 @@ export default function FeaturedPackagesSection() {
             duration={<span data-editable="home-package-1-duration">7 Day 6 Night</span>}
             priceBlock={
               <div>
-                <p className="m-0 text-[12px] leading-[1.5] text-[#676767] lg:text-[14px] lg:leading-[22px]" data-editable="home-package-1-price-prefix">
+                <p className="m-0 text-[12px] leading-[1.5] text-[#676767] min-[992px]:text-[14px] min-[992px]:leading-[22px]" data-editable="home-package-1-price-prefix">
                   Start from
                 </p>
                 <div className="flex items-end gap-[4px]">
                   <p
-                    className="m-0 text-[16px] font-bold leading-[1.1] text-ink-secondary sm:text-[17px] lg:text-[18px]"
+                    className="m-0 text-[16px] font-bold leading-[1.1] text-ink-secondary min-[576px]:text-[17px] min-[992px]:text-[18px]"
                     data-editable="home-package-1-price"
                   >
                     $799
                   </p>
-                  <p className="mb-[4px] mt-0 text-[10px] leading-[1.2] text-[#808080] lg:text-[12px]" data-editable="home-package-1-price-unit">
+                  <p className="mb-[4px] mt-0 text-[10px] leading-[1.2] text-[#808080] min-[992px]:text-[12px]" data-editable="home-package-1-price-unit">
                     Per Person
                   </p>
                 </div>
@@ -94,7 +94,7 @@ export default function FeaturedPackagesSection() {
             }
             title={
               <h3
-                className="m-0 text-[20px] font-medium leading-[1.28] text-ink-secondary sm:text-[24px] lg:text-[28px]"
+                className="m-0 text-[20px] font-medium leading-[1.28] text-ink-secondary min-[576px]:text-[24px] min-[992px]:text-[28px]"
                 data-editable="home-package-2-title"
               >
                 Phuket – A Serene Beach Getaway
@@ -104,17 +104,17 @@ export default function FeaturedPackagesSection() {
             duration={<span data-editable="home-package-2-duration">7 Day 6 Night</span>}
             priceBlock={
               <div>
-                <p className="m-0 text-[12px] leading-[1.5] text-[#676767] lg:text-[14px] lg:leading-[22px]" data-editable="home-package-2-price-prefix">
+                <p className="m-0 text-[12px] leading-[1.5] text-[#676767] min-[992px]:text-[14px] min-[992px]:leading-[22px]" data-editable="home-package-2-price-prefix">
                   Start from
                 </p>
                 <div className="flex items-end gap-[4px]">
                   <p
-                    className="m-0 text-[16px] font-bold leading-[1.1] text-ink-secondary sm:text-[17px] lg:text-[18px]"
+                    className="m-0 text-[16px] font-bold leading-[1.1] text-ink-secondary min-[576px]:text-[17px] min-[992px]:text-[18px]"
                     data-editable="home-package-2-price"
                   >
                     $1199
                   </p>
-                  <p className="mb-[4px] mt-0 text-[10px] leading-[1.2] text-[#808080] lg:text-[12px]" data-editable="home-package-2-price-unit">
+                  <p className="mb-[4px] mt-0 text-[10px] leading-[1.2] text-[#808080] min-[992px]:text-[12px]" data-editable="home-package-2-price-unit">
                     Per Person
                   </p>
                 </div>
@@ -140,7 +140,7 @@ export default function FeaturedPackagesSection() {
             }
             title={
               <h3
-                className="m-0 text-[20px] font-medium leading-[1.28] text-ink-secondary sm:text-[24px] lg:text-[28px]"
+                className="m-0 text-[20px] font-medium leading-[1.28] text-ink-secondary min-[576px]:text-[24px] min-[992px]:text-[28px]"
                 data-editable="home-package-3-title"
               >
                 Bali – Island Escape
@@ -150,17 +150,17 @@ export default function FeaturedPackagesSection() {
             duration={<span data-editable="home-package-3-duration">7 Day 6 Night</span>}
             priceBlock={
               <div>
-                <p className="m-0 text-[12px] leading-[1.5] text-[#676767] lg:text-[14px] lg:leading-[22px]" data-editable="home-package-3-price-prefix">
+                <p className="m-0 text-[12px] leading-[1.5] text-[#676767] min-[992px]:text-[14px] min-[992px]:leading-[22px]" data-editable="home-package-3-price-prefix">
                   Start from
                 </p>
                 <div className="flex items-end gap-[4px]">
                   <p
-                    className="m-0 text-[16px] font-bold leading-[1.1] text-ink-secondary sm:text-[17px] lg:text-[18px]"
+                    className="m-0 text-[16px] font-bold leading-[1.1] text-ink-secondary min-[576px]:text-[17px] min-[992px]:text-[18px]"
                     data-editable="home-package-3-price"
                   >
                     $899
                   </p>
-                  <p className="mb-[4px] mt-0 text-[10px] leading-[1.2] text-[#808080] lg:text-[12px]" data-editable="home-package-3-price-unit">
+                  <p className="mb-[4px] mt-0 text-[10px] leading-[1.2] text-[#808080] min-[992px]:text-[12px]" data-editable="home-package-3-price-unit">
                     Per Person
                   </p>
                 </div>
@@ -186,7 +186,7 @@ export default function FeaturedPackagesSection() {
             }
             title={
               <h3
-                className="m-0 text-[20px] font-medium leading-[1.28] text-ink-secondary sm:text-[24px] lg:text-[28px]"
+                className="m-0 text-[20px] font-medium leading-[1.28] text-ink-secondary min-[576px]:text-[24px] min-[992px]:text-[28px]"
                 data-editable="home-package-4-title"
               >
                 Zhangjiajie – A Majestic Getaway
@@ -196,17 +196,17 @@ export default function FeaturedPackagesSection() {
             duration={<span data-editable="home-package-4-duration">7 Day 6 Night</span>}
             priceBlock={
               <div>
-                <p className="m-0 text-[12px] leading-[1.5] text-[#676767] lg:text-[14px] lg:leading-[22px]" data-editable="home-package-4-price-prefix">
+                <p className="m-0 text-[12px] leading-[1.5] text-[#676767] min-[992px]:text-[14px] min-[992px]:leading-[22px]" data-editable="home-package-4-price-prefix">
                   Start from
                 </p>
                 <div className="flex items-end gap-[4px]">
                   <p
-                    className="m-0 text-[16px] font-bold leading-[1.1] text-ink-secondary sm:text-[17px] lg:text-[18px]"
+                    className="m-0 text-[16px] font-bold leading-[1.1] text-ink-secondary min-[576px]:text-[17px] min-[992px]:text-[18px]"
                     data-editable="home-package-4-price"
                   >
                     $1549
                   </p>
-                  <p className="mb-[4px] mt-0 text-[10px] leading-[1.2] text-[#808080] lg:text-[12px]" data-editable="home-package-4-price-unit">
+                  <p className="mb-[4px] mt-0 text-[10px] leading-[1.2] text-[#808080] min-[992px]:text-[12px]" data-editable="home-package-4-price-unit">
                     Per Person
                   </p>
                 </div>

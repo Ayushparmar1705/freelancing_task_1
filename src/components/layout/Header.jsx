@@ -1,7 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { AnimatePresence, motion } from 'framer-motion';
-import { Menu, X } from 'lucide-react';
 import Container from '../ui/Container';
 import PillButton from '../ui/PillButton';
 import BrandLogo from '../ui/BrandLogo';
@@ -60,7 +59,7 @@ export default function Header() {
 
   const navLinkClass = (href) => {
     const base =
-      'inline-block rounded-full px-[12px] py-[4px] m-0 text-[14px] font-normal leading-[1.5em] text-muted no-underline transition-[background-color,border-radius,color] duration-[400ms] sm:text-[15px] lg:text-[16px] hover:bg-background hover:text-ink focus-visible:bg-background focus-visible:text-ink';
+      'inline-block rounded-full px-[12px] py-[4px] m-0 text-[14px] font-normal leading-[1.5em] text-muted no-underline transition-[background-color,border-radius,color] duration-[400ms] min-[576px]:text-[15px] min-[992px]:text-[16px] hover:bg-background hover:text-ink focus-visible:bg-background focus-visible:text-ink';
     return activeHref === href ? `${base} bg-background` : `${base} bg-transparent`;
   };
 
@@ -72,7 +71,7 @@ export default function Header() {
   return (
     <header className="fixed inset-x-0 top-0 z-[99] w-full" data-section-id="shared-header">
       <Container>
-        <div className="relative mx-auto my-[12px] flex w-auto max-w-[1360px] items-center justify-between rounded-sm bg-surface-alt py-[12px] pl-[20px] pr-[12px] sm:my-[16px] sm:py-[16px] sm:pl-[28px] sm:pr-[16px]">
+        <div className="relative mx-auto my-[12px] flex w-auto max-w-[1360px] items-center justify-between rounded-sm bg-surface-alt py-[12px] pl-[20px] pr-[12px] min-[576px]:my-[16px] min-[576px]:py-[16px] min-[576px]:pl-[28px] min-[576px]:pr-[16px]">
           <Link
             to="/"
             className="inline-flex h-[24px] shrink-0 items-center text-accent no-underline"
@@ -82,7 +81,7 @@ export default function Header() {
             <BrandLogo editableId="shared-header-brand-name" />
           </Link>
 
-          <nav className="hidden lg:block" aria-label="Primary navigation">
+          <nav className="hidden min-[992px]:block" aria-label="Primary navigation">
             <ul className="m-0 flex list-none items-center gap-x-0 gap-y-[20px] p-0">
               <li>
                 <Link
@@ -142,23 +141,55 @@ export default function Header() {
           </nav>
 
           <div className="flex items-center gap-[12px]">
-            <PillButton href="/packages" className="hidden lg:inline-flex">
+            <PillButton href="/packages" className="hidden min-[992px]:inline-flex">
               <span data-editable="shared-header-cta-label">Plan Your Trip</span>
             </PillButton>
 
             <button
               ref={toggleBtnRef}
               type="button"
-              className="inline-flex h-[40px] w-[40px] items-center justify-center rounded-full border-0 bg-accent p-[8px] text-background lg:hidden"
+              className="inline-flex h-[40px] w-[40px] items-center justify-center rounded-full border-0 bg-accent p-[8px] text-background min-[992px]:hidden"
               aria-expanded={menuOpen}
               aria-controls="mobile-navigation-drawer"
               aria-label={menuOpen ? 'Close navigation menu' : 'Open navigation menu'}
               onClick={() => setMenuOpen((prev) => !prev)}
             >
               {menuOpen ? (
-                <X className="h-[20px] w-[20px]" aria-hidden="true" />
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                  className="h-[20px] w-[20px]"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M6 18L18 6M6 6L18 18"
+                    stroke="currentColor"
+                    strokeWidth="1.5"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                  />
+                </svg>
               ) : (
-                <Menu className="h-[20px] w-[20px]" aria-hidden="true" />
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                  className="h-[20px] w-[20px]"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M3.75 6.75H20.25M3.75 12H20.25M3.75 17.25H20.25"
+                    stroke="currentColor"
+                    strokeWidth="1.5"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                  />
+                </svg>
               )}
             </button>
           </div>
@@ -173,7 +204,7 @@ export default function Header() {
                 animate={{ opacity: 1, y: 0 }}
                 exit={{ opacity: 0, y: -8 }}
                 transition={{ duration: 0.22 }}
-                className="absolute inset-x-0 top-full mt-[10px] flex h-[436px] flex-col items-center justify-center gap-y-[24px] rounded-sm bg-surface-alt px-[20px] py-[24px] lg:hidden"
+                className="absolute inset-x-0 top-full mt-[10px] flex h-[436px] flex-col items-center justify-center gap-y-[24px] rounded-sm bg-surface-alt px-[20px] py-[24px] min-[992px]:hidden"
               >
                 <ul className="m-0 flex list-none flex-col items-center gap-y-[24px] p-0">
                   <li>

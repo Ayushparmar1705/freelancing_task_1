@@ -26,12 +26,12 @@ export default function PackageCard({ href, image, title, location, duration, pr
           />
         ))}
       <div className="aspect-[3/2] w-full overflow-hidden rounded-t-xl bg-surface-alt">{image}</div>
-      <div className="flex flex-1 rounded-b-xl bg-surface-tint p-[12px] sm:p-[16px]">
+      <div className="flex flex-1 rounded-b-xl bg-surface-tint p-[12px] min-[576px]:p-[16px]">
         <div className="flex w-full flex-col justify-between rounded-md bg-background px-[24px] py-[28px]">
           <div>
             {title}
             <div className="my-[20px] flex items-center justify-between gap-[16px] border-y border-border py-[20px]">
-              <div className="inline-flex items-center gap-[4px] text-[14px] font-medium leading-[1.5] text-muted sm:text-[15px] lg:text-[16px]">
+              <div className="inline-flex items-center gap-[4px] text-[14px] font-medium leading-[1.5] text-muted min-[576px]:text-[15px] min-[992px]:text-[16px]">
                 <svg
                   className="h-[20px] w-[20px] shrink-0 text-muted"
                   viewBox="0 0 20 20"
@@ -48,12 +48,12 @@ export default function PackageCard({ href, image, title, location, duration, pr
                 </svg>
                 {location}
               </div>
-              <div className="text-[14px] font-medium leading-[1.5] text-[#676767] sm:text-[15px] lg:text-[16px]">
+              <div className="text-[14px] font-medium leading-[1.5] text-[#676767] min-[576px]:text-[15px] min-[992px]:text-[16px]">
                 {duration}
               </div>
             </div>
           </div>
-          <div className="flex flex-col items-start justify-between gap-y-[24px] sm:flex-row sm:items-center sm:gap-[16px]">
+          <div className="flex flex-col items-start justify-between gap-y-[24px] min-[576px]:flex-row min-[576px]:items-center min-[576px]:gap-[16px]">
             {priceBlock}
             <div className="relative z-20">{cta}</div>
           </div>

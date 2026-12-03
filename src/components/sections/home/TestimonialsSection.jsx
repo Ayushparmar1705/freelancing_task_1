@@ -96,7 +96,7 @@ export default function TestimonialsSection() {
               }
               name={
                 <h3
-                  className="m-0 text-[16px] font-medium leading-[1.3] text-surface-alt sm:text-[17px] lg:text-[18px]"
+                  className="m-0 text-[16px] font-medium leading-[1.3] text-surface-alt min-[576px]:text-[17px] min-[992px]:text-[18px]"
                   data-editable="home-testimonial-1-name"
                 >
                   Sarah Thompson
@@ -104,14 +104,14 @@ export default function TestimonialsSection() {
               }
               location={
                 <p
-                  className="m-0 text-[10px] leading-[1.1] text-[#b3b3b3] lg:text-[12px]"
+                  className="m-0 text-[12px] leading-[1.1] text-[#b3b3b3]"
                   data-editable="home-testimonial-1-location"
                 >
                   UAE
                 </p>
               }
             />
-            <div className="reveal-card aspect-[4/5] w-full overflow-hidden rounded-lg bg-surface-alt lg:max-h-[550px] lg:max-w-[440px]">
+            <div className="reveal-card aspect-[4/5] w-full overflow-hidden rounded-lg bg-surface-alt min-[992px]:max-h-[550px] min-[992px]:max-w-[440px]">
               <img
                 data-editable="home-testimonial-1-photo"
                 className="block h-full w-full object-cover"
@@ -123,7 +123,7 @@ export default function TestimonialsSection() {
             </div>
           </div>
 
-          <div className="flex flex-col items-start gap-y-[20px] lg:flex-col-reverse">
+          <div className="flex flex-col items-start gap-y-[20px] min-[992px]:flex-col-reverse">
             <TestimonialCard
               quote={
                 <p
@@ -145,7 +145,7 @@ export default function TestimonialsSection() {
               }
               name={
                 <h3
-                  className="m-0 text-[16px] font-medium leading-[1.3] text-surface-alt sm:text-[17px] lg:text-[18px]"
+                  className="m-0 text-[16px] font-medium leading-[1.3] text-surface-alt min-[576px]:text-[17px] min-[992px]:text-[18px]"
                   data-editable="home-testimonial-2-name"
                 >
                   Jennifer Jolly
@@ -153,14 +153,14 @@ export default function TestimonialsSection() {
               }
               location={
                 <p
-                  className="m-0 text-[10px] leading-[1.1] text-[#b3b3b3] lg:text-[12px]"
+                  className="m-0 text-[12px] leading-[1.1] text-[#b3b3b3]"
                   data-editable="home-testimonial-2-location"
                 >
                   UAE
                 </p>
               }
             />
-            <div className="reveal-card aspect-[4/5] w-full overflow-hidden rounded-lg bg-surface-alt lg:max-h-[550px] lg:max-w-[440px]">
+            <div className="reveal-card aspect-[4/5] w-full overflow-hidden rounded-lg bg-surface-alt min-[992px]:max-h-[550px] min-[992px]:max-w-[440px]">
               <img
                 data-editable="home-testimonial-2-photo"
                 className="block h-full w-full object-cover"
@@ -194,7 +194,7 @@ export default function TestimonialsSection() {
               }
               name={
                 <h3
-                  className="m-0 text-[16px] font-medium leading-[1.3] text-surface-alt sm:text-[17px] lg:text-[18px]"
+                  className="m-0 text-[16px] font-medium leading-[1.3] text-surface-alt min-[576px]:text-[17px] min-[992px]:text-[18px]"
                   data-editable="home-testimonial-3-name"
                 >
                   Anna Frank
@@ -202,14 +202,14 @@ export default function TestimonialsSection() {
               }
               location={
                 <p
-                  className="m-0 text-[10px] leading-[1.1] text-[#b3b3b3] lg:text-[12px]"
+                  className="m-0 text-[12px] leading-[1.1] text-[#b3b3b3]"
                   data-editable="home-testimonial-3-location"
                 >
                   UAE
                 </p>
               }
             />
-            <div className="reveal-card aspect-[4/5] w-full overflow-hidden rounded-lg bg-surface-alt lg:max-h-[550px] lg:max-w-[440px]">
+            <div className="reveal-card aspect-[4/5] w-full overflow-hidden rounded-lg bg-surface-alt min-[992px]:max-h-[550px] min-[992px]:max-w-[440px]">
               <img
                 data-editable="home-testimonial-3-photo"
                 className="block h-full w-full object-cover"

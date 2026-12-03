@@ -1,5 +1,4 @@
 import { useEffect, useState } from 'react';
-import { ArrowRight } from 'lucide-react';
 import Container from '../../ui/Container';
 import PillButton from '../../ui/PillButton';
 
@@ -74,10 +73,26 @@ export default function HeroSection() {
               >
                 <span data-editable="home-hero-ocean-label">Explore Ocean Packages</span>
                 <span
-                  className="inline-flex h-[24px] w-[24px] shrink-0 items-center justify-center rounded-full bg-accent text-surface-alt"
+                  className="inline-flex h-[24px] w-[24px] shrink-0 items-center justify-center rounded-full"
                   aria-hidden="true"
                 >
-                  <ArrowRight className="h-[13px] w-[13px]" strokeWidth={1.75} />
+                  <svg
+                    width="24"
+                    height="24"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    xmlns="http://www.w3.org/2000/svg"
+                    className="h-[24px] w-[24px]"
+                  >
+                    <rect width="24" height="24" fill="#3D4721" rx="12" />
+                    <path
+                      stroke="#F0F2E8"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      strokeWidth=".9"
+                      d="M12.833 8 17 12m0 0-4.167 4M17 12H7"
+                    />
+                  </svg>
                 </span>
               </a>
             </div>
@@ -89,7 +104,7 @@ export default function HeroSection() {
             onMouseLeave={() => setIsPaused(false)}
           >
             <div
-              className="relative h-[360px] w-full overflow-hidden rounded-[20px] bg-surface-alt min-[576px]:h-[520px] min-[992px]:h-auto min-[992px]:aspect-[1180/1536]"
+              className="relative aspect-[1180/1536] w-full overflow-hidden rounded-[20px] bg-surface-alt"
               role="region"
               aria-roledescription="carousel"
               aria-label="Featured travel destinations"

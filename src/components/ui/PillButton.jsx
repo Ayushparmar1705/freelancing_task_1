@@ -27,7 +27,7 @@ function PillArrowSvg({ className }) {
 }
 
 export default function PillButton({ href, children, className = '', onClick }) {
-  const classes = `pill-btn inline-flex shrink-0 items-center gap-[12px] rounded-full border-0 bg-accent py-[8px] pl-[24px] pr-[8px] text-[15px] font-normal leading-[1.2em] text-on-accent no-underline transition-colors duration-300 hover:bg-accent-hover hover:text-on-accent focus-visible:bg-accent-hover focus-visible:text-on-accent sm:text-[17px] lg:text-[18px] lg:leading-[1.44em] ${className}`.trim();
+  const classes = `pill-btn inline-flex shrink-0 items-center gap-[12px] rounded-full border-0 bg-accent py-[8px] pl-[24px] pr-[8px] text-[16px] font-normal leading-[1.2em] text-on-accent no-underline transition-colors duration-300 hover:bg-accent-hover hover:text-on-accent focus-visible:bg-accent-hover focus-visible:text-on-accent min-[576px]:text-[17px] min-[992px]:text-[18px] min-[992px]:leading-[1.44em] ${className}`.trim();
 
   const inner = (
     <>

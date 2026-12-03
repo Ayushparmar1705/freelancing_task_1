@@ -93,10 +93,10 @@ export default function TermsOfServiceSection() {
       id="section"
       data-page-id="terms-and-conditions"
       data-section-id="terms-content"
-      className="bg-[#FFFDF5] pb-[48px] pt-[130px] min-[576px]:pb-[64px] min-[576px]:pt-[140px] min-[992px]:pb-[80px] min-[992px]:pt-[178px]"
+      className="bg-transparent pb-[48px] pt-[130px] min-[576px]:pb-[64px] min-[576px]:pt-[140px] min-[992px]:pb-[80px] min-[992px]:pt-[178px]"
     >
       <Container>
-        <div className="mx-auto mb-[40px] flex w-full max-w-[580px] flex-col items-center justify-center gap-y-[16px] text-center min-[576px]:mb-[48px] min-[992px]:mb-[64px]">
+        <div className="mx-auto mb-[64px] flex w-full max-w-[580px] flex-col items-center justify-center gap-y-[16px] text-center">
           <h1
             className="m-0 font-sans text-[40px] font-medium leading-[1.16em] tracking-[0px] text-[#1A1A1A] min-[576px]:text-[48px] min-[992px]:text-[56px] min-[992px]:leading-[1.14em]"
             data-editable="terms-title"
@@ -120,23 +120,24 @@ export default function TermsOfServiceSection() {
 
         <div className="mx-auto flex w-full max-w-[1180px] flex-col items-start gap-y-[40px] rounded-[8px] border border-[#E6E6E6] p-[24px] min-[576px]:rounded-[20px] min-[576px]:p-[64px] min-[992px]:p-[80px]">
           {TERMS_SECTIONS.map(({ key, title, items }) => (
-            <div key={key} className="reveal-card m-0 flex flex-col items-start gap-y-[12px]">
+            <div
+              key={key}
+              className={`reveal-card m-0 flex flex-col items-start gap-y-[12px]${
+                key === 'cancellations' ? ' min-[992px]:mb-[40px]' : ''
+              }`}
+            >
               <h3
                 className="m-0 font-sans text-[20px] font-medium leading-[1.28em] tracking-[0px] text-[#1A1A1A] min-[576px]:text-[24px] min-[992px]:text-[28px]"
                 data-editable={`terms-${key}-title`}
               >
                 {title}
               </h3>
-              <ul className="mb-0 ml-0 mr-0 mt-[12px] flex list-none flex-col items-start gap-y-[6px] p-0 pl-[2px]">
+              <ul className="terms-list mb-0 ml-[20px] mr-0 mt-[12px] flex list-outside list-disc flex-col items-start gap-y-[6px] p-0 text-[16px] leading-[24px] text-[#4D4D4D]">
                 {items.map((item, idx) => (
                   <li
                     key={`${key}-${idx}`}
-                    className="m-0 flex items-start gap-[10px] font-sans text-[14px] font-normal leading-[1.5em] text-[#4D4D4D] min-[576px]:text-[15px] min-[992px]:text-[16px]"
+                    className="m-0 font-sans text-[14px] font-normal leading-[1.5em] text-[#4D4D4D] min-[576px]:text-[15px] min-[992px]:text-[16px]"
                   >
-                    <span
-                      aria-hidden="true"
-                      className="mt-[8px] h-[5px] w-[5px] shrink-0 rounded-full bg-[#4D4D4D] min-[992px]:mt-[9px]"
-                    />
                     <span data-editable={`terms-${key}-item-${idx + 1}`}>{item}</span>
                   </li>
                 ))}

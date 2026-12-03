@@ -1,5 +1,4 @@
-import { useState } from 'react';
-import { ChevronLeft, ChevronRight } from 'lucide-react';
+import { useEffect, useRef, useState } from 'react';
 import Container from '../../ui/Container';
 import DestinationCard from '../../ui/DestinationCard';
 import PillButton from '../../ui/PillButton';
@@ -11,7 +10,37 @@ const TOTAL_DESTINATIONS = 10;
  */
 export default function DestinationsSection() {
   const [slideIndex, setSlideIndex] = useState(0);
-  const maxIndex = TOTAL_DESTINATIONS - 3;
+  const [maxIndex, setMaxIndex] = useState(TOTAL_DESTINATIONS - 3);
+  const [shift, setShift] = useState(0);
+  const viewportRef = useRef(null);
+  const trackRef = useRef(null);
+
+  useEffect(() => {
+    const measure = () => {
+      const viewport = viewportRef.current;
+      const track = trackRef.current;
+      if (!viewport || !track || !track.firstElementChild) return;
+
+      const cardWidth = track.firstElementChild.offsetWidth;
+      const gap = parseFloat(window.getComputedStyle(track).columnGap) || 0;
+      const visibleCards = Math.max(
+        1,
+        Math.round((viewport.clientWidth + gap) / (cardWidth + gap))
+      );
+      const nextMaxIndex = Math.max(0, TOTAL_DESTINATIONS - visibleCards);
+      const contentWidth = TOTAL_DESTINATIONS * cardWidth + (TOTAL_DESTINATIONS - 1) * gap;
+      const endShift = Math.min(0, viewport.clientWidth - contentWidth);
+      const index = Math.min(slideIndex, nextMaxIndex);
+
+      setMaxIndex(nextMaxIndex);
+      if (index !== slideIndex) setSlideIndex(index);
+      setShift(index >= nextMaxIndex ? endShift : -index * (cardWidth + gap));
+    };
+
+    measure();
+    window.addEventListener('resize', measure);
+    return () => window.removeEventListener('resize', measure);
+  }, [slideIndex]);
 
   const handlePrev = () => {
     setSlideIndex((prev) => (prev <= 0 ? maxIndex : prev - 1));
@@ -24,7 +53,7 @@ export default function DestinationsSection() {
   return (
     <section
       id="destinations"
-      className="reveal-section overflow-x-clip pb-[104px] pt-[48px] min-[576px]:pb-[120px] min-[576px]:pt-[64px] min-[992px]:pb-[168px] min-[992px]:pt-[80px]"
+      className="reveal-section overflow-x-clip pb-[48px] pt-[48px] min-[576px]:pb-[168px] min-[576px]:pt-[80px]"
       data-page-id="home"
       data-section-id="home-destinations"
     >
@@ -57,10 +86,11 @@ export default function DestinationsSection() {
           aria-roledescription="carousel"
           aria-label="Popular destinations"
         >
-          <div className="w-full overflow-hidden">
+          <div ref={viewportRef} className="w-full overflow-hidden">
             <div
+              ref={trackRef}
               className="destinations-track flex gap-[20px] transition-transform duration-[400ms] ease-[cubic-bezier(0.25,0.1,0.25,1)]"
-              style={{ '--dest-slide-index': slideIndex }}
+              style={{ '--dest-shift': `${shift}px` }}
             >
           <DestinationCard
             href="/destination/japan"
@@ -76,7 +106,7 @@ export default function DestinationsSection() {
             }
             title={
               <h3
-                className="m-0 text-[16px] font-bold leading-[1.1] text-ink-secondary sm:text-[17px] lg:text-[18px]"
+                className="m-0 text-[16px] font-bold leading-[1.1] text-ink-secondary min-[576px]:text-[17px] min-[992px]:text-[18px]"
                 data-editable="home-destination-1-name"
               >
                 Japan
@@ -98,7 +128,7 @@ export default function DestinationsSection() {
             }
             title={
               <h3
-                className="m-0 text-[16px] font-bold leading-[1.1] text-ink-secondary sm:text-[17px] lg:text-[18px]"
+                className="m-0 text-[16px] font-bold leading-[1.1] text-ink-secondary min-[576px]:text-[17px] min-[992px]:text-[18px]"
                 data-editable="home-destination-2-name"
               >
                 Greece
@@ -120,7 +150,7 @@ export default function DestinationsSection() {
             }
             title={
               <h3
-                className="m-0 text-[16px] font-bold leading-[1.1] text-ink-secondary sm:text-[17px] lg:text-[18px]"
+                className="m-0 text-[16px] font-bold leading-[1.1] text-ink-secondary min-[576px]:text-[17px] min-[992px]:text-[18px]"
                 data-editable="home-destination-3-name"
               >
                 Indonesia
@@ -142,7 +172,7 @@ export default function DestinationsSection() {
             }
             title={
               <h3
-                className="m-0 text-[16px] font-bold leading-[1.1] text-ink-secondary sm:text-[17px] lg:text-[18px]"
+                className="m-0 text-[16px] font-bold leading-[1.1] text-ink-secondary min-[576px]:text-[17px] min-[992px]:text-[18px]"
                 data-editable="home-destination-4-name"
               >
                 Canada
@@ -164,7 +194,7 @@ export default function DestinationsSection() {
             }
             title={
               <h3
-                className="m-0 text-[16px] font-bold leading-[1.1] text-ink-secondary sm:text-[17px] lg:text-[18px]"
+                className="m-0 text-[16px] font-bold leading-[1.1] text-ink-secondary min-[576px]:text-[17px] min-[992px]:text-[18px]"
                 data-editable="home-destination-5-name"
               >
                 Spain
@@ -186,7 +216,7 @@ export default function DestinationsSection() {
             }
             title={
               <h3
-                className="m-0 text-[16px] font-bold leading-[1.1] text-ink-secondary sm:text-[17px] lg:text-[18px]"
+                className="m-0 text-[16px] font-bold leading-[1.1] text-ink-secondary min-[576px]:text-[17px] min-[992px]:text-[18px]"
                 data-editable="home-destination-6-name"
               >
                 Switzerland
@@ -208,7 +238,7 @@ export default function DestinationsSection() {
             }
             title={
               <h3
-                className="m-0 text-[16px] font-bold leading-[1.1] text-ink-secondary sm:text-[17px] lg:text-[18px]"
+                className="m-0 text-[16px] font-bold leading-[1.1] text-ink-secondary min-[576px]:text-[17px] min-[992px]:text-[18px]"
                 data-editable="home-destination-7-name"
               >
                 Italy
@@ -230,7 +260,7 @@ export default function DestinationsSection() {
             }
             title={
               <h3
-                className="m-0 text-[16px] font-bold leading-[1.1] text-ink-secondary sm:text-[17px] lg:text-[18px]"
+                className="m-0 text-[16px] font-bold leading-[1.1] text-ink-secondary min-[576px]:text-[17px] min-[992px]:text-[18px]"
                 data-editable="home-destination-8-name"
               >
                 France
@@ -252,7 +282,7 @@ export default function DestinationsSection() {
             }
             title={
               <h3
-                className="m-0 text-[16px] font-bold leading-[1.1] text-ink-secondary sm:text-[17px] lg:text-[18px]"
+                className="m-0 text-[16px] font-bold leading-[1.1] text-ink-secondary min-[576px]:text-[17px] min-[992px]:text-[18px]"
                 data-editable="home-destination-9-name"
               >
                 Thailand
@@ -274,7 +304,7 @@ export default function DestinationsSection() {
             }
             title={
               <h3
-                className="m-0 text-[16px] font-bold leading-[1.1] text-ink-secondary sm:text-[17px] lg:text-[18px]"
+                className="m-0 text-[16px] font-bold leading-[1.1] text-ink-secondary min-[576px]:text-[17px] min-[992px]:text-[18px]"
                 data-editable="home-destination-10-name"
               >
                 Norway
@@ -286,19 +316,51 @@ export default function DestinationsSection() {
 
           <button
             type="button"
-            className="absolute bottom-[-56px] right-[52px] inline-flex h-[40px] w-[40px] cursor-pointer items-center justify-center rounded-full border-0 bg-surface-alt text-accent transition-colors duration-300 hover:bg-accent hover:text-on-accent focus-visible:bg-accent focus-visible:text-on-accent lg:bottom-[-84px] lg:right-[70px] lg:h-[56px] lg:w-[56px]"
+            className="absolute bottom-[-56px] right-[52px] inline-flex h-[40px] w-[40px] cursor-pointer items-center justify-center rounded-full border-0 bg-surface-alt text-accent transition-colors duration-300 hover:bg-accent hover:text-on-accent focus-visible:bg-accent focus-visible:text-on-accent min-[992px]:bottom-[-84px] min-[992px]:right-[70px] min-[992px]:h-[56px] min-[992px]:w-[56px]"
             aria-label="Previous destination"
             onClick={handlePrev}
           >
-            <ChevronLeft className="h-[20px] w-[20px] lg:h-[24px] lg:w-[24px]" strokeWidth={2} aria-hidden="true" />
+            <svg
+              width="56"
+              height="56"
+              viewBox="0 0 56 56"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              className="h-full w-full"
+              aria-hidden="true"
+            >
+              <path
+                stroke="currentColor"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                strokeWidth="2"
+                d="m30 36-8-8 8-8"
+              />
+            </svg>
           </button>
           <button
             type="button"
-            className="absolute bottom-[-56px] right-0 inline-flex h-[40px] w-[40px] cursor-pointer items-center justify-center rounded-full border-0 bg-surface-alt text-accent transition-colors duration-300 hover:bg-accent hover:text-on-accent focus-visible:bg-accent focus-visible:text-on-accent lg:bottom-[-84px] lg:h-[56px] lg:w-[56px]"
+            className="absolute bottom-[-56px] right-0 inline-flex h-[40px] w-[40px] cursor-pointer items-center justify-center rounded-full border-0 bg-surface-alt text-accent transition-colors duration-300 hover:bg-accent hover:text-on-accent focus-visible:bg-accent focus-visible:text-on-accent min-[992px]:bottom-[-84px] min-[992px]:h-[56px] min-[992px]:w-[56px]"
             aria-label="Next destination"
             onClick={handleNext}
           >
-            <ChevronRight className="h-[20px] w-[20px] lg:h-[24px] lg:w-[24px]" strokeWidth={2} aria-hidden="true" />
+            <svg
+              width="56"
+              height="56"
+              viewBox="0 0 56 56"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              className="h-full w-full"
+              aria-hidden="true"
+            >
+              <path
+                stroke="currentColor"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                strokeWidth="2"
+                d="m26 20 8 8-8 8"
+              />
+            </svg>
           </button>
         </div>
       </Container>
