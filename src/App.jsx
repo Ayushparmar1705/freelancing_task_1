@@ -9,8 +9,8 @@ import BlogsPage from './pages/BlogsPage';
 import BlogDetailPage from './pages/BlogDetailPage';
 import ContactPage from './pages/ContactPage';
 import ExperienceDetailPage from './pages/ExperienceDetailPage';
-import TermsPage from './pages/TermsPage';
 import PrivacyPolicyPage from './pages/PrivacyPolicyPage';
+import TermsOfServicePage from './pages/TermsOfServicePage';
 
 /**
  * Root application component with React Router composition.
@@ -34,10 +34,11 @@ export default function App() {
         <Route path="/contact" element={<ContactPage />} />
         <Route path="/contact/" element={<ContactPage />} />
         <Route path="/find-trips/:slug" element={<ExperienceDetailPage />} />
-        <Route path="/terms-and-conditions" element={<TermsPage />} />
-        <Route path="/terms-and-conditions/" element={<TermsPage />} />
         <Route path="/privacy-policy" element={<PrivacyPolicyPage />} />
         <Route path="/privacy-policy/" element={<PrivacyPolicyPage />} />
+        <Route path="/terms-and-conditions" element={<TermsOfServicePage />} />
+        <Route path="/terms-and-conditions/" element={<TermsOfServicePage />} />
+        <Route path="/terms-of-service" element={<TermsOfServicePage />} />
         <Route path="*" element={<HomePage />} />
       </Routes>
     </BrowserRouter>

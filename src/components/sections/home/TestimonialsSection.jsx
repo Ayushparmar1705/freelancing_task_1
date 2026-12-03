@@ -27,7 +27,7 @@ function StarRating() {
  */
 function TestimonialCard({ quote, avatar, name, location }) {
   return (
-    <article className="reveal-card flex w-full flex-col items-start gap-y-[20px] rounded-[20px] bg-accent p-[24px] sm:p-[32px]">
+    <article className="reveal-card flex w-full flex-col items-start gap-y-[20px] rounded-[20px] bg-accent p-[24px] min-[576px]:p-[32px]">
       <div className="flex w-full items-start justify-between gap-[12px]">
         <div className="flex items-center gap-[8px]">
           {avatar}
@@ -51,21 +51,21 @@ export default function TestimonialsSection() {
   return (
     <section
       id="testimonials"
-      className="reveal-section py-[48px] sm:py-[64px] lg:py-[80px]"
+      className="reveal-section py-[48px] min-[576px]:py-[64px] min-[992px]:py-[80px]"
       data-page-id="home"
       data-section-id="home-testimonials"
     >
       <Container>
-        <div className="mb-[40px] flex flex-col items-center justify-center text-center sm:mb-[48px] lg:mb-[64px]">
+        <div className="mb-[40px] flex flex-col items-center justify-center text-center min-[576px]:mb-[48px] min-[992px]:mb-[64px]">
           <div>
             <h2
-              className="m-0 font-display text-[40px] font-medium leading-[1.14] tracking-[0px] text-ink sm:text-[48px] lg:text-[56px]"
+              className="m-0 font-display text-[40px] font-medium leading-[1.14] tracking-[0px] text-ink min-[576px]:text-[48px] min-[992px]:text-[56px]"
               data-editable="home-testimonials-title"
             >
               What Our Travelers Say
             </h2>
             <p
-              className="mb-0 mt-[8px] text-[14px] font-normal leading-[1.5] text-muted sm:mt-[12px] sm:text-[15px] lg:mt-[16px] lg:text-[16px]"
+              className="mb-0 mt-[8px] text-[16px] font-normal leading-[24px] text-muted min-[576px]:mt-[12px] min-[992px]:mt-[16px]"
               data-editable="home-testimonials-subtitle"
             >
               Handpicked tours and escapes loved by our travelers.
@@ -73,12 +73,12 @@ export default function TestimonialsSection() {
           </div>
         </div>
 
-        <div className="grid grid-cols-1 gap-[20px] lg:grid-cols-3">
+        <div className="grid grid-cols-1 gap-[20px] min-[992px]:grid-cols-3">
           <div className="flex flex-col items-start gap-y-[20px]">
             <TestimonialCard
               quote={
                 <p
-                  className="m-0 text-[15px] leading-[1.5] text-[#e6e6e6] lg:text-[16px]"
+                  className="m-0 text-[15px] leading-[1.5] text-[#e6e6e6] min-[576px]:text-[16px]"
                   data-editable="home-testimonial-1-quote"
                 >
                   &ldquo;Our honeymoon in Bali was absolutely perfect. Everything from the flights to the hotel transfers was taken care of, so we could simply relax and enjoy every moment.&rdquo;
@@ -127,7 +127,7 @@ export default function TestimonialsSection() {
             <TestimonialCard
               quote={
                 <p
-                  className="m-0 text-[15px] leading-[1.5] text-[#e6e6e6] lg:text-[16px]"
+                  className="m-0 text-[15px] leading-[1.5] text-[#e6e6e6] min-[576px]:text-[16px]"
                   data-editable="home-testimonial-2-quote"
                 >
                   &ldquo;Our Greece trip was unforgettable. From breathtaking views to local experiences, every detail was thoughtfully arranged. We felt safe, cared for, and truly immersed in the culture.&rdquo;
@@ -176,7 +176,7 @@ export default function TestimonialsSection() {
             <TestimonialCard
               quote={
                 <p
-                  className="m-0 text-[15px] leading-[1.5] text-[#e6e6e6] lg:text-[16px]"
+                  className="m-0 text-[15px] leading-[1.5] text-[#e6e6e6] min-[576px]:text-[16px]"
                   data-editable="home-testimonial-3-quote"
                 >
                   &ldquo;The trip was so well organized that we didn&rsquo;t have to stress about anything. From airport pickup to local activities, everything flowed smoothly and felt effortless.&rdquo;

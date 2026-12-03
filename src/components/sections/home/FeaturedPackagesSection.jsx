@@ -9,21 +9,21 @@ export default function FeaturedPackagesSection() {
   return (
     <section
       id="packages"
-      className="reveal-section py-[48px] sm:py-[64px] lg:py-[80px]"
+      className="reveal-section py-[48px] min-[576px]:py-[64px] min-[992px]:py-[80px]"
       data-page-id="home"
       data-section-id="home-packages"
     >
       <Container>
-        <div className="mb-[40px] flex flex-col items-center justify-center gap-y-[20px] text-center sm:mb-[48px] lg:mb-[64px] lg:flex-row lg:items-end lg:justify-between lg:text-left">
+        <div className="mb-[40px] flex flex-col items-center justify-center gap-y-[20px] text-center min-[576px]:mb-[48px] min-[992px]:mb-[64px] min-[992px]:flex-row min-[992px]:items-end min-[992px]:justify-between min-[992px]:text-left">
           <div className="max-w-[600px]">
             <h2
-              className="m-0 font-display text-[40px] font-medium leading-[1.14] tracking-[0px] text-ink sm:text-[48px] sm:leading-[1.16] lg:text-[56px] lg:leading-[1.14]"
+              className="m-0 font-display text-[40px] font-medium leading-[1.14] tracking-[0px] text-ink min-[576px]:text-[48px] min-[576px]:leading-[1.16] min-[992px]:text-[56px] min-[992px]:leading-[1.14]"
               data-editable="home-packages-title"
             >
               Featured Packages
             </h2>
             <p
-              className="mb-0 mt-[8px] text-[14px] font-normal leading-[1.5em] text-[#4D4D4D] sm:mt-[12px] sm:text-[15px] lg:mt-[16px] lg:text-[16px]"
+              className="mb-0 mt-[8px] text-[16px] font-normal leading-[24px] text-[#4D4D4D] min-[576px]:mt-[12px] min-[992px]:mt-[16px]"
               data-editable="home-packages-subtitle"
             >
               Handpicked tours and escapes loved by our travelers.
@@ -34,7 +34,7 @@ export default function FeaturedPackagesSection() {
           </PillButton>
         </div>
 
-        <div className="grid grid-cols-1 gap-[20px] lg:grid-cols-2">
+        <div className="grid grid-cols-1 gap-[20px] min-[992px]:grid-cols-2">
           <PackageCard
             image={
               <img
@@ -42,8 +42,8 @@ export default function FeaturedPackagesSection() {
                 className="block h-full w-full object-cover transition-transform duration-[400ms] group-hover:scale-[1.04]"
                 src="/images/pkg-kyoto.jpg"
                 alt="Historic wooden pagoda and autumn maples in Kyoto"
-              loading="lazy"
-              decoding="async"
+                loading="lazy"
+                decoding="async"
               />
             }
             title={
@@ -88,8 +88,8 @@ export default function FeaturedPackagesSection() {
                 className="block h-full w-full object-cover transition-transform duration-[400ms] group-hover:scale-[1.04]"
                 src="/images/pkg-phuket-beach.jpg"
                 alt="Tropical beach in Phuket with turquoise Andaman water and longtail boat"
-              loading="lazy"
-              decoding="async"
+                loading="lazy"
+                decoding="async"
               />
             }
             title={
@@ -134,8 +134,8 @@ export default function FeaturedPackagesSection() {
                 className="block h-full w-full object-cover transition-transform duration-[400ms] group-hover:scale-[1.04]"
                 src="/images/pkg-bali.jpg"
                 alt="Emerald terraced hills and tropical palms in Bali"
-              loading="lazy"
-              decoding="async"
+                loading="lazy"
+                decoding="async"
               />
             }
             title={
@@ -180,8 +180,8 @@ export default function FeaturedPackagesSection() {
                 className="block h-full w-full object-cover transition-transform duration-[400ms] group-hover:scale-[1.04]"
                 src="/images/pkg-banff.jpg"
                 alt="Zhangjiajie misty sandstone peaks and lush valley"
-              loading="lazy"
-              decoding="async"
+                loading="lazy"
+                decoding="async"
               />
             }
             title={

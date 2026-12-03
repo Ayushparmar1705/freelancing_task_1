@@ -6,12 +6,12 @@ import { Link } from 'react-router-dom';
 export default function DestinationCard({ href, image, title }) {
   const isInternalRoute = typeof href === 'string' && href.startsWith('/');
   const className =
-    'reveal-card group relative block h-[375px] w-[250px] shrink-0 overflow-hidden rounded-lg bg-surface-alt no-underline sm:h-[450px] sm:w-[300px] lg:h-[600px] lg:w-[400px]';
+    'reveal-card group relative block h-[375px] w-[250px] shrink-0 overflow-hidden rounded-[20px] bg-surface-alt no-underline min-[576px]:h-[450px] min-[576px]:w-[300px] min-[992px]:h-[600px] min-[992px]:w-[400px]';
 
   const content = (
     <>
       {image}
-      <div className="absolute inset-x-[8px] bottom-[8px] flex items-center justify-between gap-[10px] rounded-md bg-background px-[20px] py-[16px] sm:p-[20px]">
+      <div className="absolute inset-x-[8px] bottom-[8px] flex items-center justify-between gap-[10px] rounded-[12px] bg-background px-[20px] py-[16px] min-[576px]:p-[20px]">
         {title}
         <span
           className="inline-flex h-[24px] w-[24px] shrink-0 items-center justify-center rounded-full bg-accent text-surface-alt"

@@ -35,21 +35,21 @@ export default function ExperiencesSection() {
   return (
     <section
       id="experiences"
-      className="reveal-section py-[48px] sm:py-[64px] lg:py-[80px]"
+      className="reveal-section py-[48px] min-[576px]:py-[64px] min-[992px]:py-[80px]"
       data-page-id="home"
       data-section-id="home-experiences"
     >
       <Container>
-        <div className="rounded-[20px] bg-surface-tint px-[16px] pb-[100px] pt-[64px] sm:px-[40px] sm:pb-[150px]">
-          <div className="mb-[40px] flex flex-col items-center justify-center text-center sm:mb-[48px] lg:mb-[64px]">
+        <div className="rounded-[20px] bg-surface-tint px-[16px] pb-[100px] pt-[64px] min-[576px]:px-[40px] min-[576px]:pb-[150px]">
+          <div className="mb-[40px] flex flex-col items-center justify-center text-center min-[576px]:mb-[48px] min-[992px]:mb-[64px]">
             <h2
-              className="m-0 font-display text-[40px] font-medium leading-[1.14em] tracking-[0px] text-[#1A1A1A] sm:text-[48px] sm:leading-[1.16em] lg:text-[56px] lg:leading-[1.14em]"
+              className="m-0 font-display text-[40px] font-medium leading-[1.14em] tracking-[0px] text-[#1A1A1A] min-[576px]:text-[48px] min-[576px]:leading-[1.16em] min-[992px]:text-[56px] min-[992px]:leading-[1.14em]"
               data-editable="home-experiences-title"
             >
               Find Trips by Experience
             </h2>
             <p
-              className="mb-0 mt-[8px] text-[14px] font-normal leading-[1.5em] text-[#4D4D4D] sm:mt-[12px] sm:text-[15px] lg:mt-[16px] lg:text-[16px]"
+              className="mb-0 mt-[8px] text-[16px] font-normal leading-[24px] text-[#4D4D4D] min-[576px]:mt-[12px] min-[992px]:mt-[16px]"
               data-editable="home-experiences-subtitle"
             >
               Handpicked tours and escapes loved by our travelers.
@@ -70,15 +70,16 @@ export default function ExperiencesSection() {
             <div className="w-full overflow-hidden">
               <div
                 className="experiences-track flex gap-[20px] transition-transform duration-[400ms] ease-[cubic-bezier(0.25,0.1,0.25,1)]"
+                data-at-end={slideIndex === maxDesktopIndex ? 'true' : 'false'}
                 style={{ '--exp-slide-index': slideIndex }}
               >
                 <ExperienceCard
                   href="/find-trips/wildlife"
-                  className="min-w-0 shrink-0 grow-0 basis-full sm:basis-[calc((100%-20px)/2)] lg:basis-[23%]"
-                  icon={<PawPrint className="h-[64px] w-[64px] sm:h-[100px] sm:w-[100px]" strokeWidth={1.5} />}
+                  className="min-w-0 shrink-0 grow-0 basis-full min-[576px]:basis-[calc((100%-20px)/2)] min-[992px]:basis-[23%]"
+                  icon={<PawPrint className="h-[64px] w-[64px] min-[576px]:h-[100px] min-[576px]:w-[100px]" strokeWidth={1.5} />}
                 >
                   <h3
-                    className="m-0 text-[20px] font-medium leading-[1.2em] tracking-[0px] text-[#343434] sm:text-[24px] lg:text-[28px]"
+                    className="m-0 text-[20px] font-medium leading-[1.2em] tracking-[0px] text-[#343434] min-[576px]:text-[24px] min-[992px]:text-[28px]"
                     data-editable="home-experience-1-title"
                   >
                     Wildlife
@@ -87,11 +88,11 @@ export default function ExperiencesSection() {
 
                 <ExperienceCard
                   href="/find-trips/mountain"
-                  className="min-w-0 shrink-0 grow-0 basis-full sm:basis-[calc((100%-20px)/2)] lg:basis-[23%]"
-                  icon={<Mountain className="h-[64px] w-[64px] sm:h-[100px] sm:w-[100px]" strokeWidth={1.5} />}
+                  className="min-w-0 shrink-0 grow-0 basis-full min-[576px]:basis-[calc((100%-20px)/2)] min-[992px]:basis-[23%]"
+                  icon={<Mountain className="h-[64px] w-[64px] min-[576px]:h-[100px] min-[576px]:w-[100px]" strokeWidth={1.5} />}
                 >
                   <h3
-                    className="m-0 text-[20px] font-medium leading-[1.2em] tracking-[0px] text-[#343434] sm:text-[24px] lg:text-[28px]"
+                    className="m-0 text-[20px] font-medium leading-[1.2em] tracking-[0px] text-[#343434] min-[576px]:text-[24px] min-[992px]:text-[28px]"
                     data-editable="home-experience-2-title"
                   >
                     Mountain
@@ -100,11 +101,11 @@ export default function ExperiencesSection() {
 
                 <ExperienceCard
                   href="/find-trips/cultural"
-                  className="min-w-0 shrink-0 grow-0 basis-full sm:basis-[calc((100%-20px)/2)] lg:basis-[23%]"
-                  icon={<Landmark className="h-[64px] w-[64px] sm:h-[100px] sm:w-[100px]" strokeWidth={1.5} />}
+                  className="min-w-0 shrink-0 grow-0 basis-full min-[576px]:basis-[calc((100%-20px)/2)] min-[992px]:basis-[23%]"
+                  icon={<Landmark className="h-[64px] w-[64px] min-[576px]:h-[100px] min-[576px]:w-[100px]" strokeWidth={1.5} />}
                 >
                   <h3
-                    className="m-0 text-[20px] font-medium leading-[1.2em] tracking-[0px] text-[#343434] sm:text-[24px] lg:text-[28px]"
+                    className="m-0 text-[20px] font-medium leading-[1.2em] tracking-[0px] text-[#343434] min-[576px]:text-[24px] min-[992px]:text-[28px]"
                     data-editable="home-experience-3-title"
                   >
                     Cultural
@@ -113,11 +114,11 @@ export default function ExperiencesSection() {
 
                 <ExperienceCard
                   href="/find-trips/family"
-                  className="min-w-0 shrink-0 grow-0 basis-full sm:basis-[calc((100%-20px)/2)] lg:basis-[23%]"
-                  icon={<Users className="h-[64px] w-[64px] sm:h-[100px] sm:w-[100px]" strokeWidth={1.5} />}
+                  className="min-w-0 shrink-0 grow-0 basis-full min-[576px]:basis-[calc((100%-20px)/2)] min-[992px]:basis-[23%]"
+                  icon={<Users className="h-[64px] w-[64px] min-[576px]:h-[100px] min-[576px]:w-[100px]" strokeWidth={1.5} />}
                 >
                   <h3
-                    className="m-0 text-[20px] font-medium leading-[1.2em] tracking-[0px] text-[#343434] sm:text-[24px] lg:text-[28px]"
+                    className="m-0 text-[20px] font-medium leading-[1.2em] tracking-[0px] text-[#343434] min-[576px]:text-[24px] min-[992px]:text-[28px]"
                     data-editable="home-experience-4-title"
                   >
                     Family
@@ -126,11 +127,11 @@ export default function ExperiencesSection() {
 
                 <ExperienceCard
                   href="/find-trips/luxury"
-                  className="min-w-0 shrink-0 grow-0 basis-full sm:basis-[calc((100%-20px)/2)] lg:basis-[23%]"
-                  icon={<Gem className="h-[64px] w-[64px] sm:h-[100px] sm:w-[100px]" strokeWidth={1.5} />}
+                  className="min-w-0 shrink-0 grow-0 basis-full min-[576px]:basis-[calc((100%-20px)/2)] min-[992px]:basis-[23%]"
+                  icon={<Gem className="h-[64px] w-[64px] min-[576px]:h-[100px] min-[576px]:w-[100px]" strokeWidth={1.5} />}
                 >
                   <h3
-                    className="m-0 text-[20px] font-medium leading-[1.2em] tracking-[0px] text-[#343434] sm:text-[24px] lg:text-[28px]"
+                    className="m-0 text-[20px] font-medium leading-[1.2em] tracking-[0px] text-[#343434] min-[576px]:text-[24px] min-[992px]:text-[28px]"
                     data-editable="home-experience-5-title"
                   >
                     Luxury
@@ -139,11 +140,11 @@ export default function ExperiencesSection() {
 
                 <ExperienceCard
                   href="/find-trips/honeymoon"
-                  className="min-w-0 shrink-0 grow-0 basis-full sm:basis-[calc((100%-20px)/2)] lg:basis-[23%]"
-                  icon={<Heart className="h-[64px] w-[64px] sm:h-[100px] sm:w-[100px]" strokeWidth={1.5} />}
+                  className="min-w-0 shrink-0 grow-0 basis-full min-[576px]:basis-[calc((100%-20px)/2)] min-[992px]:basis-[23%]"
+                  icon={<Heart className="h-[64px] w-[64px] min-[576px]:h-[100px] min-[576px]:w-[100px]" strokeWidth={1.5} />}
                 >
                   <h3
-                    className="m-0 text-[20px] font-medium leading-[1.2em] tracking-[0px] text-[#343434] sm:text-[24px] lg:text-[28px]"
+                    className="m-0 text-[20px] font-medium leading-[1.2em] tracking-[0px] text-[#343434] min-[576px]:text-[24px] min-[992px]:text-[28px]"
                     data-editable="home-experience-6-title"
                   >
                     Honeymoon
@@ -152,11 +153,11 @@ export default function ExperiencesSection() {
 
                 <ExperienceCard
                   href="/find-trips/beach"
-                  className="min-w-0 shrink-0 grow-0 basis-full sm:basis-[calc((100%-20px)/2)] lg:basis-[23%]"
-                  icon={<Umbrella className="h-[64px] w-[64px] sm:h-[100px] sm:w-[100px]" strokeWidth={1.5} />}
+                  className="min-w-0 shrink-0 grow-0 basis-full min-[576px]:basis-[calc((100%-20px)/2)] min-[992px]:basis-[23%]"
+                  icon={<Umbrella className="h-[64px] w-[64px] min-[576px]:h-[100px] min-[576px]:w-[100px]" strokeWidth={1.5} />}
                 >
                   <h3
-                    className="m-0 text-[20px] font-medium leading-[1.2em] tracking-[0px] text-[#343434] sm:text-[24px] lg:text-[28px]"
+                    className="m-0 text-[20px] font-medium leading-[1.2em] tracking-[0px] text-[#343434] min-[576px]:text-[24px] min-[992px]:text-[28px]"
                     data-editable="home-experience-7-title"
                   >
                     Beach
@@ -165,11 +166,11 @@ export default function ExperiencesSection() {
 
                 <ExperienceCard
                   href="/find-trips/adventure"
-                  className="min-w-0 shrink-0 grow-0 basis-full sm:basis-[calc((100%-20px)/2)] lg:basis-[23%]"
-                  icon={<Compass className="h-[64px] w-[64px] sm:h-[100px] sm:w-[100px]" strokeWidth={1.5} />}
+                  className="min-w-0 shrink-0 grow-0 basis-full min-[576px]:basis-[calc((100%-20px)/2)] min-[992px]:basis-[23%]"
+                  icon={<Compass className="h-[64px] w-[64px] min-[576px]:h-[100px] min-[576px]:w-[100px]" strokeWidth={1.5} />}
                 >
                   <h3
-                    className="m-0 text-[20px] font-medium leading-[1.2em] tracking-[0px] text-[#343434] sm:text-[24px] lg:text-[28px]"
+                    className="m-0 text-[20px] font-medium leading-[1.2em] tracking-[0px] text-[#343434] min-[576px]:text-[24px] min-[992px]:text-[28px]"
                     data-editable="home-experience-8-title"
                   >
                     Adventure
@@ -178,10 +179,10 @@ export default function ExperiencesSection() {
               </div>
             </div>
 
-            <div className="absolute bottom-[-75px] left-1/2 flex -translate-x-1/2 items-center justify-center gap-[18px] sm:bottom-[-120px]">
+            <div className="absolute bottom-[-75px] left-1/2 flex -translate-x-1/2 items-center justify-center gap-[18px] min-[576px]:bottom-[-120px]">
               <button
                 type="button"
-                className="inline-flex h-[40px] w-[40px] cursor-pointer items-center justify-center rounded-full border-0 bg-surface-alt text-accent transition-colors duration-300 hover:bg-accent hover:text-on-accent focus-visible:bg-accent focus-visible:text-on-accent sm:h-[56px] sm:w-[56px]"
+                className="inline-flex h-[40px] w-[40px] cursor-pointer items-center justify-center rounded-full border-0 bg-surface-alt text-accent transition-colors duration-300 hover:bg-accent hover:text-on-accent focus-visible:bg-accent focus-visible:text-on-accent min-[576px]:h-[56px] min-[576px]:w-[56px]"
                 aria-label="Previous experience"
                 onClick={handlePrev}
               >
@@ -189,7 +190,7 @@ export default function ExperiencesSection() {
               </button>
               <button
                 type="button"
-                className="inline-flex h-[40px] w-[40px] cursor-pointer items-center justify-center rounded-full border-0 bg-surface-alt text-accent transition-colors duration-300 hover:bg-accent hover:text-on-accent focus-visible:bg-accent focus-visible:text-on-accent sm:h-[56px] sm:w-[56px]"
+                className="inline-flex h-[40px] w-[40px] cursor-pointer items-center justify-center rounded-full border-0 bg-surface-alt text-accent transition-colors duration-300 hover:bg-accent hover:text-on-accent focus-visible:bg-accent focus-visible:text-on-accent min-[576px]:h-[56px] min-[576px]:w-[56px]"
                 aria-label="Next experience"
                 onClick={handleNext}
               >

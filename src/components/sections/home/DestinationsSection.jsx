@@ -24,21 +24,21 @@ export default function DestinationsSection() {
   return (
     <section
       id="destinations"
-      className="reveal-section overflow-x-clip pb-[104px] pt-[48px] sm:pb-[120px] sm:pt-[64px] lg:pb-[168px] lg:pt-[80px]"
+      className="reveal-section overflow-x-clip pb-[104px] pt-[48px] min-[576px]:pb-[120px] min-[576px]:pt-[64px] min-[992px]:pb-[168px] min-[992px]:pt-[80px]"
       data-page-id="home"
       data-section-id="home-destinations"
     >
       <Container>
-        <div className="mb-[40px] flex flex-col items-center justify-center text-center sm:mb-[48px] lg:mb-[64px]">
+        <div className="mb-[40px] flex flex-col items-center justify-center text-center min-[576px]:mb-[48px] min-[992px]:mb-[64px]">
           <div className="max-w-[600px]">
             <h2
-              className="m-0 font-display text-[40px] font-medium leading-[1.14] tracking-[0px] text-ink sm:text-[48px] lg:text-[56px]"
+              className="m-0 font-display text-[40px] font-medium leading-[1.14] tracking-[0px] text-ink min-[576px]:text-[48px] min-[992px]:text-[56px]"
               data-editable="home-destinations-title"
             >
               Popular Destinations
             </h2>
             <p
-              className="mb-0 mt-[8px] text-[14px] font-normal leading-[1.5em] text-muted sm:mt-[12px] sm:text-[15px] lg:mt-[16px] lg:text-[16px]"
+              className="mb-0 mt-[8px] text-[16px] font-normal leading-[24px] text-muted min-[576px]:mt-[12px] min-[992px]:mt-[16px]"
               data-editable="home-destinations-subtitle"
             >
               Handpicked tours and escapes loved by our travelers.

@@ -226,12 +226,12 @@ export default function Footer({ pageId }) {
               >
                 <span data-editable="shared-footer-privacy-label">Privacy Policy</span>
               </Link>
-              <a
-                href="/terms-and-conditions/"
+              <Link
+                to="/terms-and-conditions/"
                 className="text-[14px] font-medium leading-[1.5] text-[#4D4D4D] underline"
               >
                 <span data-editable="shared-footer-terms-label">Terms of Service</span>
-              </a>
+              </Link>
             </div>
           </div>
         </div>

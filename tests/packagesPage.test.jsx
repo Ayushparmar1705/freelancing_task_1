@@ -1,5 +1,5 @@
 import '@testing-library/jest-dom';
-import { render, screen } from '@testing-library/react';
+import { fireEvent, render, screen } from '@testing-library/react';
 import App from '../src/App';
 
 beforeAll(() => {
@@ -52,5 +52,23 @@ describe('PackagesPage', () => {
     const uniqueIds = new Set(ids);
     expect(ids.length).toBeGreaterThan(40);
     expect(uniqueIds.size).toBe(ids.length);
+
+    const page2Btn = screen.getByRole('button', { name: 'Page 2' });
+    fireEvent.click(page2Btn);
+    expect(window.location.search).toBe('?page=2');
+    expect(screen.getByText('Maui – A Tropical Wildlife Escape')).toBeInTheDocument();
+    expect(screen.getByText('Marrakech – A Cultural Oasis')).toBeInTheDocument();
+
+    const page1Btn = screen.getByRole('button', { name: 'Page 1' });
+    fireEvent.click(page1Btn);
+    expect(window.location.search).toBe('');
+    expect(screen.getByText('Kyoto – A Tranquil Escape')).toBeInTheDocument();
+  });
+
+  test('renders Page 2 directly when ?page=2 is in the URL', () => {
+    window.history.pushState({}, '', '/packages?page=2');
+    render(<App />);
+    expect(screen.getByText('Maui – A Tropical Wildlife Escape')).toBeInTheDocument();
+    expect(screen.getByText('Marrakech – A Cultural Oasis')).toBeInTheDocument();
   });
 });

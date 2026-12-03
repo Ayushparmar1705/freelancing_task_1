@@ -5,7 +5,7 @@ import Container from '../../ui/Container';
  */
 function ConfidenceCard({ icon, title, description }) {
   return (
-    <article className="reveal-card flex flex-col items-start gap-y-[80px] rounded-lg bg-surface-alt p-[24px] sm:p-[40px] lg:p-[56px]">
+    <article className="reveal-card flex flex-col items-start gap-y-[80px] rounded-[20px] bg-surface-alt p-[24px] min-[576px]:p-[40px] min-[992px]:p-[56px]">
       <div className="flex h-[40px] w-[40px] items-center justify-center text-accent" aria-hidden="true">
         {icon}
       </div>
@@ -24,21 +24,21 @@ export default function ConfidenceSection() {
   return (
     <section
       id="confidence"
-      className="reveal-section py-[48px] sm:py-[64px] lg:py-[80px]"
+      className="reveal-section py-[48px] min-[576px]:py-[64px] min-[992px]:py-[80px]"
       data-page-id="home"
       data-section-id="home-confidence"
     >
       <Container>
-        <div className="mb-[40px] flex flex-col items-center justify-center text-center sm:mb-[48px] lg:mb-[64px]">
+        <div className="mb-[40px] flex flex-col items-center justify-center text-center min-[576px]:mb-[48px] min-[992px]:mb-[64px]">
           <div>
             <h2
-              className="m-0 font-display text-[40px] font-medium leading-[1.14] tracking-[0px] text-ink sm:text-[48px] lg:text-[56px]"
+              className="m-0 font-display text-[40px] font-medium leading-[1.14] tracking-[0px] text-ink min-[576px]:text-[48px] min-[992px]:text-[56px]"
               data-editable="home-confidence-title"
             >
               Travel With Confidence
             </h2>
             <p
-              className="mb-0 mt-[8px] text-[14px] font-normal leading-[1.5] text-muted sm:mt-[12px] sm:text-[15px] lg:mt-[16px] lg:text-[16px]"
+              className="mb-0 mt-[8px] text-[16px] font-normal leading-[24px] text-muted min-[576px]:mt-[12px] min-[992px]:mt-[16px]"
               data-editable="home-confidence-subtitle"
             >
               Handpicked tours and escapes loved by our travelers.
@@ -47,7 +47,7 @@ export default function ConfidenceSection() {
         </div>
 
         <div className="flex w-full flex-col gap-y-[20px]">
-          <div className="grid w-full grid-cols-1 gap-x-[20px] gap-y-[16px] lg:grid-cols-[7fr_5fr]">
+          <div className="grid w-full grid-cols-1 gap-x-[20px] gap-y-[16px] min-[992px]:grid-cols-[7fr_5fr]">
             <ConfidenceCard
               icon={
                 <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -59,7 +59,7 @@ export default function ConfidenceSection() {
               }
               title={
                 <h3
-                  className="m-0 text-[28px] font-medium leading-[1.1] text-ink sm:text-[32px] lg:text-[40px]"
+                  className="m-0 text-[28px] font-medium leading-[1.1] text-ink min-[576px]:text-[32px] min-[992px]:text-[40px]"
                   data-editable="home-confidence-1-title"
                 >
                   Handpicked Packages
@@ -67,7 +67,7 @@ export default function ConfidenceSection() {
               }
               description={
                 <p
-                  className="m-0 text-[15px] leading-[1.5] text-muted lg:text-[16px]"
+                  className="m-0 text-[15px] leading-[1.5] text-muted min-[576px]:text-[16px]"
                   data-editable="home-confidence-1-description"
                 >
                   Every tour is carefully selected to give you the best mix of comfort, adventure, and cultural experience.
@@ -88,7 +88,7 @@ export default function ConfidenceSection() {
               }
               title={
                 <h3
-                  className="m-0 text-[28px] font-medium leading-[1.1] text-ink sm:text-[32px] lg:text-[40px]"
+                  className="m-0 text-[28px] font-medium leading-[1.1] text-ink min-[576px]:text-[32px] min-[992px]:text-[40px]"
                   data-editable="home-confidence-2-title"
                 >
                   Best Price Guarantee
@@ -96,7 +96,7 @@ export default function ConfidenceSection() {
               }
               description={
                 <p
-                  className="m-0 text-[15px] leading-[1.5] text-muted lg:text-[16px]"
+                  className="m-0 text-[15px] leading-[1.5] text-muted min-[576px]:text-[16px]"
                   data-editable="home-confidence-2-description"
                 >
                   Every tour is carefully selected to give you the best mix of comfort, adventure, and cultural experience.
@@ -105,7 +105,7 @@ export default function ConfidenceSection() {
             />
           </div>
 
-          <div className="grid w-full grid-cols-1 gap-x-[20px] gap-y-[16px] lg:grid-cols-[5fr_7fr]">
+          <div className="grid w-full grid-cols-1 gap-x-[20px] gap-y-[16px] min-[992px]:grid-cols-[5fr_7fr]">
             <ConfidenceCard
               icon={
                 <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -117,7 +117,7 @@ export default function ConfidenceSection() {
               }
               title={
                 <h3
-                  className="m-0 text-[28px] font-medium leading-[1.1] text-ink sm:text-[32px] lg:text-[40px]"
+                  className="m-0 text-[28px] font-medium leading-[1.1] text-ink min-[576px]:text-[32px] min-[992px]:text-[40px]"
                   data-editable="home-confidence-3-title"
                 >
                   24/7 Travel Support
@@ -125,7 +125,7 @@ export default function ConfidenceSection() {
               }
               description={
                 <p
-                  className="m-0 text-[15px] leading-[1.5] text-muted lg:text-[16px]"
+                  className="m-0 text-[15px] leading-[1.5] text-muted min-[576px]:text-[16px]"
                   data-editable="home-confidence-3-description"
                 >
                   Round-the-clock concierge assistance ensures smooth transfers, flight updates, and peace of mind abroad.
@@ -144,7 +144,7 @@ export default function ConfidenceSection() {
               }
               title={
                 <h3
-                  className="m-0 text-[28px] font-medium leading-[1.1] text-ink sm:text-[32px] lg:text-[40px]"
+                  className="m-0 text-[28px] font-medium leading-[1.1] text-ink min-[576px]:text-[32px] min-[992px]:text-[40px]"
                   data-editable="home-confidence-4-title"
                 >
                   Flexible Booking Options
@@ -152,7 +152,7 @@ export default function ConfidenceSection() {
               }
               description={
                 <p
-                  className="m-0 text-[15px] leading-[1.5] text-muted lg:text-[16px]"
+                  className="m-0 text-[15px] leading-[1.5] text-muted min-[576px]:text-[16px]"
                   data-editable="home-confidence-4-description"
                 >
                   Adjust travel dates or customize excursions effortlessly when your plans evolve before departure.
