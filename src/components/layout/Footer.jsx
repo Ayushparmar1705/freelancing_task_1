@@ -6,7 +6,17 @@ import BrandLogo from '../ui/BrandLogo';
 /**
  * Shared site footer rendered inside a rounded highlight card.
  */
-export default function Footer() {
+export default function Footer({ pageId }) {
+  const isDarkDivider =
+    pageId === 'packages' ||
+    pageId === 'contact' ||
+    pageId === 'privacy-policy' ||
+    pageId === 'terms-and-conditions' ||
+    pageId === 'terms' ||
+    pageId?.startsWith('package-');
+  const topDividerClass = isDarkDivider
+    ? 'h-[1px] w-full shrink-0 bg-[#687B28]'
+    : 'h-0 w-full shrink-0 border-t border-[#687B28]';
 
   return (
     <footer id="footer" className="py-[48px] min-[576px]:py-[64px] min-[992px]:py-[80px]" data-section-id="shared-footer">
@@ -35,7 +45,7 @@ export default function Footer() {
           </div>
 
           <div
-            className="h-[1px] w-full shrink-0 bg-[#687B28]"
+            className={topDividerClass}
             aria-hidden="true"
           />
 
@@ -170,31 +180,31 @@ export default function Footer() {
                 <span data-editable="shared-footer-nav-home">Home</span>
               </Link>
               <Link
-                to="/experiences"
+                to="/experiences/"
                 className="text-[16px] font-medium leading-[1.5] text-[#4D4D4D] no-underline hover:underline"
               >
                 <span data-editable="shared-footer-nav-experiences">Experiences</span>
               </Link>
               <Link
-                to="/destinations"
+                to="/destinations/"
                 className="text-[16px] font-medium leading-[1.5] text-[#4D4D4D] no-underline hover:underline"
               >
                 <span data-editable="shared-footer-nav-destinations">Destinations</span>
               </Link>
               <Link
-                to="/packages"
+                to="/packages/"
                 className="text-[16px] font-medium leading-[1.5] text-[#4D4D4D] no-underline hover:underline"
               >
                 <span data-editable="shared-footer-nav-packages">Packages</span>
               </Link>
               <Link
-                to="/blogs"
+                to="/blogs/"
                 className="text-[16px] font-medium leading-[1.5] text-[#4D4D4D] no-underline hover:underline"
               >
                 <span data-editable="shared-footer-nav-blogs">Blogs</span>
               </Link>
               <Link
-                to="/contact"
+                to="/contact/"
                 className="text-[16px] font-medium leading-[1.5] text-[#4D4D4D] no-underline hover:underline"
               >
                 <span data-editable="shared-footer-nav-testimonials">Contact</span>
@@ -208,7 +218,7 @@ export default function Footer() {
             </p>
             <div className="flex items-center gap-[24px]">
               <Link
-                to="/privacy-policy"
+                to="/privacy-policy/"
                 className="text-[14px] font-medium leading-[1.5] text-[#4D4D4D] underline"
               >
                 <span data-editable="shared-footer-privacy-label">Privacy Policy</span>

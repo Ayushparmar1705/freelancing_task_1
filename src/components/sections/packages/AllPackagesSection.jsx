@@ -18,11 +18,11 @@ const ALL_PACKAGES_SLUGS = [
   'maui-a-tropical-wildlife-escape',
   'cancun-an-adventurous-family-getaway',
   'banff-a-mountain-wonderland',
-  'cairo-nile-timeless-wonders',
-  'cape-town-a-luxurious-wildlife-escape',
-  'maasai-mara-safari-expedition',
-  'marrakech-a-cultural-oasis',
   'rio-de-janeiro-a-cultural-paradise',
+  'cairo-a-cultural-adventure-awaits',
+  'cape-town-a-luxurious-wildlife-escape',
+  'masai-mara-a-wildlife-wonderland',
+  'marrakech-a-cultural-oasis',
 ];
 
 const PACKAGES_PER_PAGE = 8;
@@ -59,12 +59,12 @@ export default function AllPackagesSection() {
       id="section"
       data-page-id="packages"
       data-section-id="packages-all"
-      className="bg-[#FFFDF5] pb-[48px] pt-[130px] min-[576px]:pb-[64px] min-[576px]:pt-[140px] min-[992px]:pb-[80px] min-[992px]:pt-[178px]"
+      className="bg-transparent pb-[48px] pt-[130px] min-[576px]:pb-[64px] min-[576px]:pt-[140px] min-[992px]:pb-[80px] min-[992px]:pt-[178px]"
     >
       <Container>
         <div className="mb-[40px] flex flex-col items-center justify-center text-center min-[576px]:mb-[48px] min-[992px]:mb-[64px]">
           <h1
-            className="m-0 text-[40px] font-medium leading-[1.14em] tracking-normal text-[#1A1A1A] min-[576px]:text-[48px] min-[576px]:leading-[1.16em] min-[992px]:text-[56px] min-[992px]:leading-[1.14em]"
+            className="m-0 text-[40px] font-medium leading-[1.14em] tracking-normal text-[#1A1A1A] min-[576px]:text-[48px] min-[992px]:text-[56px]"
             data-editable="packages-hero-title"
           >
             All Travel Packages
@@ -95,7 +95,7 @@ export default function AllPackagesSection() {
                 }
                 title={
                   <h3
-                    className="m-0 text-[20px] font-medium leading-[1.28] text-ink-secondary sm:text-[24px] lg:text-[28px]"
+                    className="m-0 text-[20px] font-medium leading-[1.3em] text-ink-secondary min-[576px]:text-[22px] min-[992px]:text-[28px]"
                     data-editable={`packages-card-${cardNum}-title`}
                   >
                     {pkg.title}
@@ -114,20 +114,20 @@ export default function AllPackagesSection() {
                 priceBlock={
                   <div>
                     <p
-                      className="m-0 text-[12px] leading-[1.5] text-[#676767] lg:text-[14px] lg:leading-[22px]"
+                      className="m-0 text-[12px] leading-[1.5] text-[#676767] min-[992px]:text-[14px] min-[992px]:leading-[22px]"
                       data-editable={`packages-card-${cardNum}-price-label`}
                     >
                       Start from
                     </p>
                     <div className="flex items-end gap-[4px]">
                       <p
-                        className="m-0 text-[16px] font-bold leading-[1.1] text-ink-secondary sm:text-[17px] lg:text-[18px]"
+                        className="m-0 text-[16px] font-bold leading-[1.1] text-ink-secondary min-[576px]:text-[17px] min-[992px]:text-[18px]"
                         data-editable={`packages-card-${cardNum}-price`}
                       >
                         {pkg.price}
                       </p>
                       <p
-                        className="mb-[4px] mt-0 text-[10px] leading-[1.2] text-[#808080] lg:text-[12px]"
+                        className="mb-[4px] mt-0 text-[10px] leading-[1.2] text-[#808080] min-[992px]:text-[12px]"
                         data-editable={`packages-card-${cardNum}-per-person`}
                       >
                         Per Person
@@ -162,7 +162,7 @@ export default function AllPackagesSection() {
                   onClick={() => handlePageChange(page)}
                   aria-label={`Page ${page}`}
                   aria-current={isActive ? 'page' : undefined}
-                  className={`flex h-[32px] w-[32px] cursor-pointer items-center justify-center rounded-[8px] border-0 px-[10px] py-[4px] font-sans text-[16px] font-normal min-[576px]:h-[40px] min-[576px]:w-[40px] min-[576px]:px-[14px] min-[576px]:py-[6px] ${
+                  className={`flex h-[40px] w-[40px] cursor-pointer items-center justify-center rounded-[8px] border-0 px-[14px] py-[6px] font-sans text-[16px] font-normal ${
                     isActive
                       ? 'bg-[#687B28] text-white'
                       : 'bg-[#DFE7D1] text-[#1A1A1A] active:bg-[#F0F2E8]'

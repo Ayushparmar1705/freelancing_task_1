@@ -96,7 +96,7 @@ export default function TestimonialsSection() {
               }
               name={
                 <h3
-                  className="m-0 text-[16px] font-medium leading-[1.3] text-surface-alt min-[576px]:text-[17px] min-[992px]:text-[18px]"
+                  className="m-0 text-[16px] font-medium leading-[1.3] text-surface-alt min-[576px]:text-[18px]"
                   data-editable="home-testimonial-1-name"
                 >
                   Sarah Thompson
@@ -111,7 +111,7 @@ export default function TestimonialsSection() {
                 </p>
               }
             />
-            <div className="reveal-card aspect-[4/5] w-full overflow-hidden rounded-lg bg-surface-alt min-[992px]:max-h-[550px] min-[992px]:max-w-[440px]">
+            <div className="reveal-card aspect-[4/5] w-full overflow-hidden rounded-lg bg-surface-alt min-[576px]:max-h-[550px] min-[992px]:max-w-[440px]">
               <img
                 data-editable="home-testimonial-1-photo"
                 className="block h-full w-full object-cover"
@@ -145,7 +145,7 @@ export default function TestimonialsSection() {
               }
               name={
                 <h3
-                  className="m-0 text-[16px] font-medium leading-[1.3] text-surface-alt min-[576px]:text-[17px] min-[992px]:text-[18px]"
+                  className="m-0 text-[16px] font-medium leading-[1.3] text-surface-alt min-[576px]:text-[18px]"
                   data-editable="home-testimonial-2-name"
                 >
                   Jennifer Jolly
@@ -160,7 +160,7 @@ export default function TestimonialsSection() {
                 </p>
               }
             />
-            <div className="reveal-card aspect-[4/5] w-full overflow-hidden rounded-lg bg-surface-alt min-[992px]:max-h-[550px] min-[992px]:max-w-[440px]">
+            <div className="reveal-card aspect-[4/5] w-full overflow-hidden rounded-lg bg-surface-alt min-[576px]:max-h-[550px] min-[992px]:max-w-[440px]">
               <img
                 data-editable="home-testimonial-2-photo"
                 className="block h-full w-full object-cover"
@@ -194,7 +194,7 @@ export default function TestimonialsSection() {
               }
               name={
                 <h3
-                  className="m-0 text-[16px] font-medium leading-[1.3] text-surface-alt min-[576px]:text-[17px] min-[992px]:text-[18px]"
+                  className="m-0 text-[16px] font-medium leading-[1.3] text-surface-alt min-[576px]:text-[18px]"
                   data-editable="home-testimonial-3-name"
                 >
                   Anna Frank
@@ -209,7 +209,7 @@ export default function TestimonialsSection() {
                 </p>
               }
             />
-            <div className="reveal-card aspect-[4/5] w-full overflow-hidden rounded-lg bg-surface-alt min-[992px]:max-h-[550px] min-[992px]:max-w-[440px]">
+            <div className="reveal-card aspect-[4/5] w-full overflow-hidden rounded-lg bg-surface-alt min-[576px]:max-h-[550px] min-[992px]:max-w-[440px]">
               <img
                 data-editable="home-testimonial-3-photo"
                 className="block h-full w-full object-cover"

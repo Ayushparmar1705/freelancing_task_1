@@ -10,29 +10,11 @@ import BrandLogo from '../ui/BrandLogo';
  */
 export default function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
-  const location = useLocation();
-  const [activeHref, setActiveHref] = useState('/');
+  const { pathname } = useLocation();
+  const activeHref = pathname.toLowerCase().replace(/\/+$/, '') || '/';
   const toggleBtnRef = useRef(null);
   const firstMobileLinkRef = useRef(null);
   const wasOpenRef = useRef(false);
-
-  useEffect(() => {
-    if (location.pathname.startsWith('/experiences')) {
-      setActiveHref('/experiences');
-    } else if (location.pathname.startsWith('/destinations')) {
-      setActiveHref('/destinations');
-    } else if (location.pathname.startsWith('/packages')) {
-      setActiveHref('/packages');
-    } else if (location.pathname.startsWith('/blogs')) {
-      setActiveHref('/blogs');
-    } else if (location.pathname.startsWith('/contact')) {
-      setActiveHref('/contact');
-    } else if (location.hash) {
-      setActiveHref(location.hash);
-    } else {
-      setActiveHref('/');
-    }
-  }, [location.pathname, location.hash]);
 
   useEffect(() => {
     if (menuOpen) {
@@ -57,15 +39,12 @@ export default function Header() {
 
   const closeMenu = () => setMenuOpen(false);
 
+  const currentLink = (href) => (activeHref === href ? 'page' : undefined);
+
   const navLinkClass = (href) => {
     const base =
-      'inline-block rounded-full px-[12px] py-[4px] m-0 text-[14px] font-normal leading-[1.5em] text-muted no-underline transition-[background-color,border-radius,color] duration-[400ms] min-[576px]:text-[15px] min-[992px]:text-[16px] hover:bg-background hover:text-ink focus-visible:bg-background focus-visible:text-ink';
+      'inline-block rounded-[99px] px-[12px] py-[4px] m-0 text-[14px] font-normal leading-[1.5em] text-muted no-underline transition-[background-color,border-radius] duration-[400ms] ease-[cubic-bezier(0.25,0.1,0.25,1)] min-[576px]:text-[15px] min-[992px]:text-[16px] hover:bg-background hover:text-ink';
     return activeHref === href ? `${base} bg-background` : `${base} bg-transparent`;
-  };
-
-  const handleNavClick = (href, shouldClose = false) => {
-    setActiveHref(href);
-    if (shouldClose) closeMenu();
   };
 
   return (
@@ -76,7 +55,6 @@ export default function Header() {
             to="/"
             className="inline-flex h-[24px] shrink-0 items-center text-accent no-underline"
             aria-label="Solara Travels Home"
-            onClick={() => handleNavClick('/')}
           >
             <BrandLogo editableId="shared-header-brand-name" />
           </Link>
@@ -86,53 +64,53 @@ export default function Header() {
               <li>
                 <Link
                   to="/"
+                  aria-current={currentLink('/')}
                   className={navLinkClass('/')}
-                  onClick={() => handleNavClick('/')}
                 >
                   <span data-editable="shared-header-nav-home">Home</span>
                 </Link>
               </li>
               <li>
                 <Link
-                  to="/experiences"
+                  to="/experiences/"
+                  aria-current={currentLink('/experiences')}
                   className={navLinkClass('/experiences')}
-                  onClick={() => handleNavClick('/experiences')}
                 >
                   <span data-editable="shared-header-nav-experiences">Experiences</span>
                 </Link>
               </li>
               <li>
                 <Link
-                  to="/destinations"
+                  to="/destinations/"
+                  aria-current={currentLink('/destinations')}
                   className={navLinkClass('/destinations')}
-                  onClick={() => handleNavClick('/destinations')}
                 >
                   <span data-editable="shared-header-nav-destinations">Destinations</span>
                 </Link>
               </li>
               <li>
                 <Link
-                  to="/packages"
+                  to="/packages/"
+                  aria-current={currentLink('/packages')}
                   className={navLinkClass('/packages')}
-                  onClick={() => handleNavClick('/packages')}
                 >
                   <span data-editable="shared-header-nav-packages">Packages</span>
                 </Link>
               </li>
               <li>
                 <Link
-                  to="/blogs"
+                  to="/blogs/"
+                  aria-current={currentLink('/blogs')}
                   className={navLinkClass('/blogs')}
-                  onClick={() => handleNavClick('/blogs')}
                 >
                   <span data-editable="shared-header-nav-blog">Blog</span>
                 </Link>
               </li>
               <li>
                 <Link
-                  to="/contact"
+                  to="/contact/"
+                  aria-current={currentLink('/contact')}
                   className={navLinkClass('/contact')}
-                  onClick={() => handleNavClick('/contact')}
                 >
                   <span data-editable="shared-header-nav-contact">Contact</span>
                 </Link>
@@ -211,8 +189,9 @@ export default function Header() {
                     <Link
                       ref={firstMobileLinkRef}
                       to="/"
+                      aria-current={currentLink('/')}
                       className={navLinkClass('/')}
-                      onClick={() => handleNavClick('/', true)}
+                      onClick={closeMenu}
                     >
                       <span data-editable="shared-header-mobile-nav-home">Home</span>
                     </Link>
@@ -220,8 +199,9 @@ export default function Header() {
                   <li>
                     <Link
                       to="/experiences"
+                      aria-current={currentLink('/experiences')}
                       className={navLinkClass('/experiences')}
-                      onClick={() => handleNavClick('/experiences', true)}
+                      onClick={closeMenu}
                     >
                       <span data-editable="shared-header-mobile-nav-experiences">Experiences</span>
                     </Link>
@@ -229,8 +209,9 @@ export default function Header() {
                   <li>
                     <Link
                       to="/destinations"
+                      aria-current={currentLink('/destinations')}
                       className={navLinkClass('/destinations')}
-                      onClick={() => handleNavClick('/destinations', true)}
+                      onClick={closeMenu}
                     >
                       <span data-editable="shared-header-mobile-nav-destinations">Destinations</span>
                     </Link>
@@ -238,8 +219,9 @@ export default function Header() {
                   <li>
                     <Link
                       to="/packages"
+                      aria-current={currentLink('/packages')}
                       className={navLinkClass('/packages')}
-                      onClick={() => handleNavClick('/packages', true)}
+                      onClick={closeMenu}
                     >
                       <span data-editable="shared-header-mobile-nav-packages">Packages</span>
                     </Link>
@@ -247,8 +229,9 @@ export default function Header() {
                   <li>
                     <Link
                       to="/blogs"
+                      aria-current={currentLink('/blogs')}
                       className={navLinkClass('/blogs')}
-                      onClick={() => handleNavClick('/blogs', true)}
+                      onClick={closeMenu}
                     >
                       <span data-editable="shared-header-mobile-nav-blog">Blog</span>
                     </Link>
@@ -256,8 +239,9 @@ export default function Header() {
                   <li>
                     <Link
                       to="/contact"
+                      aria-current={currentLink('/contact')}
                       className={navLinkClass('/contact')}
-                      onClick={() => handleNavClick('/contact', true)}
+                      onClick={closeMenu}
                     >
                       <span data-editable="shared-header-mobile-nav-contact">Contact</span>
                     </Link>

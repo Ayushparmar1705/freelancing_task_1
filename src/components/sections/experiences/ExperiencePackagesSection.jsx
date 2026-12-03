@@ -1,58 +1,39 @@
-import {
-  Compass,
-  Gem,
-  Heart,
-  Landmark,
-  Mountain,
-  PawPrint,
-  Umbrella,
-  Users,
-} from 'lucide-react';
 import Container from '../../ui/Container';
 import PackageCard from '../../ui/PackageCard';
 import PillButton from '../../ui/PillButton';
-
-const EXPERIENCE_ICONS = {
-  adventure: Compass,
-  beach: Umbrella,
-  honeymoon: Heart,
-  luxury: Gem,
-  family: Users,
-  cultural: Landmark,
-  mountain: Mountain,
-  wildlife: PawPrint,
-};
 
 /**
  * Experience detail section (/find-trips/:slug) matching the live website's
  * centered icon + heading and 2-column grid of curated PackageCards.
  */
 export default function ExperiencePackagesSection({ slug, experience, packages }) {
-  const Icon = EXPERIENCE_ICONS[experience.iconKey] || Compass;
-
   return (
     <section
       id="section"
       data-page-id={`find-trips-${slug}`}
       data-section-id={`find-trips-${slug}-packages`}
-      className="bg-[#FFFDF5] pb-[48px] pt-[130px] md:pb-[64px] md:pt-[140px] lg:pb-[80px] lg:pt-[178px]"
+      className="bg-[#FFFDF5] pb-[48px] pt-[130px] min-[576px]:pb-[64px] min-[576px]:pt-[140px] min-[992px]:pb-[80px] min-[992px]:pt-[178px]"
     >
       <Container>
-        <div className="mb-[40px] flex flex-col items-center justify-center gap-[16px] text-center md:mb-[48px] lg:mb-[64px] lg:gap-[20px]">
-          <Icon
-            className="h-[64px] w-[64px] text-[#3D4721] md:h-[80px] md:w-[80px] lg:h-[100px] lg:w-[100px]"
-            strokeWidth={1.5}
-            aria-hidden="true"
+        <div className="mb-[40px] flex flex-col items-center justify-center gap-[16px] text-center min-[576px]:mb-[48px] min-[992px]:mb-[64px] min-[992px]:gap-[20px]">
+          <img
+            className="block h-[64px] w-[64px] object-contain min-[576px]:h-[80px] min-[576px]:w-[80px] min-[992px]:h-[100px] min-[992px]:w-[100px]"
+            src={`/images/icons/${experience.iconKey}.webp`}
+            alt=""
+            width="100"
+            height="100"
+            loading="lazy"
+            decoding="async"
           />
           <h1
-            className="m-0 text-[40px] font-medium leading-[1.14em] tracking-normal text-[#1A1A1A] md:text-[48px] md:leading-[1.16em] lg:text-[56px] lg:leading-[1.14em]"
+            className="m-0 text-[40px] font-medium leading-[1.14em] tracking-normal text-[#1A1A1A] min-[576px]:text-[48px] min-[576px]:leading-[1.16em] min-[992px]:text-[56px] min-[992px]:leading-[1.14em]"
             data-editable={`find-trips-${slug}-title`}
           >
             {experience.name}
           </h1>
         </div>
 
-        <div className="grid grid-cols-1 gap-[20px] lg:grid-cols-2">
+        <div className="grid grid-cols-1 gap-[20px] min-[992px]:grid-cols-2">
           {packages.map((pkg, idx) => {
             const cardNum = idx + 1;
             return (
@@ -70,7 +51,7 @@ export default function ExperiencePackagesSection({ slug, experience, packages }
                 }
                 title={
                   <h3
-                    className="m-0 text-[20px] font-medium leading-[1.28] text-ink-secondary sm:text-[24px] lg:text-[28px]"
+                    className="m-0 text-[20px] font-medium leading-[1.28] text-ink-secondary min-[576px]:text-[24px] min-[992px]:text-[28px]"
                     data-editable={`find-trips-${slug}-package-${cardNum}-title`}
                   >
                     {pkg.title}
@@ -89,20 +70,20 @@ export default function ExperiencePackagesSection({ slug, experience, packages }
                 priceBlock={
                   <div>
                     <p
-                      className="m-0 text-[12px] leading-[1.5] text-[#676767] lg:text-[14px] lg:leading-[22px]"
+                      className="m-0 text-[12px] leading-[1.5] text-[#676767] min-[992px]:text-[14px] min-[992px]:leading-[22px]"
                       data-editable={`find-trips-${slug}-package-${cardNum}-price-label`}
                     >
                       Start from
                     </p>
                     <div className="flex items-end gap-[4px]">
                       <p
-                        className="m-0 text-[16px] font-bold leading-[1.1] text-ink-secondary sm:text-[17px] lg:text-[18px]"
+                        className="m-0 text-[16px] font-bold leading-[1.1] text-ink-secondary min-[576px]:text-[17px] min-[992px]:text-[18px]"
                         data-editable={`find-trips-${slug}-package-${cardNum}-price`}
                       >
                         {pkg.price}
                       </p>
                       <p
-                        className="mb-[4px] mt-0 text-[10px] leading-[1.2] text-[#808080] lg:text-[12px]"
+                        className="mb-[4px] mt-0 text-[10px] leading-[1.2] text-[#808080] min-[992px]:text-[12px]"
                         data-editable={`find-trips-${slug}-package-${cardNum}-per-person`}
                       >
                         Per Person

@@ -6,20 +6,20 @@ import PillButton from '../../ui/PillButton';
  */
 function TravelStyleRow({ image, title, description, cta, reverseOnDesktop = false }) {
   return (
-    <div className="reveal-card grid w-full grid-cols-1 gap-[20px] lg:grid-cols-2">
+    <div className="reveal-card grid w-full grid-cols-1 gap-[20px] min-[992px]:grid-cols-2">
       <div
         className={`aspect-[3/2] w-full overflow-hidden rounded-[20px] bg-surface-alt ${
-          reverseOnDesktop ? 'lg:order-2' : ''
+          reverseOnDesktop ? 'min-[992px]:order-2' : ''
         }`.trim()}
       >
         {image}
       </div>
       <div
-        className={`flex flex-col items-start justify-center gap-y-[16px] sm:gap-y-[20px] lg:gap-y-[24px] lg:pl-[20px] ${
-          reverseOnDesktop ? 'lg:order-1' : ''
+        className={`flex flex-col items-start justify-center gap-y-[16px] min-[576px]:gap-y-[20px] min-[992px]:gap-y-[24px] min-[992px]:pl-[20px] ${
+          reverseOnDesktop ? 'min-[992px]:order-1' : ''
         }`.trim()}
       >
-        <div className="flex flex-col items-start gap-y-[8px] sm:gap-y-[16px]">
+        <div className="flex flex-col items-start gap-y-[8px] min-[576px]:gap-y-[16px]">
           {title}
           {description}
         </div>
@@ -36,14 +36,14 @@ export default function TravelStylesSection() {
   return (
     <section
       id="travel-styles"
-      className="reveal-section py-[48px] sm:py-[64px] lg:py-[80px]"
+      className="reveal-section py-[48px] min-[576px]:py-[64px] min-[992px]:py-[80px]"
       data-page-id="experiences"
       data-section-id="experiences-styles"
     >
       <Container>
-        <div className="mx-auto mb-[40px] flex max-w-[700px] flex-col items-center justify-center text-center sm:mb-[48px] lg:mb-[64px]">
+        <div className="mx-auto mb-[40px] flex max-w-[700px] flex-col items-center justify-center text-center min-[576px]:mb-[48px] min-[992px]:mb-[64px]">
           <h2
-            className="m-0 font-display text-[40px] font-medium leading-[1.14] tracking-[0px] text-ink sm:text-[48px] lg:text-[56px]"
+            className="m-0 font-display text-[40px] font-medium leading-[1.14] tracking-[0px] text-ink min-[576px]:text-[48px] min-[992px]:text-[56px]"
             data-editable="experiences-styles-title"
           >
             Travel the Way You Love
@@ -56,7 +56,7 @@ export default function TravelStylesSection() {
           </p>
         </div>
 
-        <div className="flex flex-col items-start gap-y-[40px] sm:gap-y-[64px] lg:gap-y-[20px]">
+        <div className="flex flex-col items-start gap-y-[40px] min-[576px]:gap-y-[64px] min-[992px]:gap-y-[20px]">
           <TravelStyleRow
             image={
               <img
@@ -70,7 +70,7 @@ export default function TravelStylesSection() {
             }
             title={
               <h3
-                className="m-0 text-[28px] font-medium leading-[1.1] text-ink sm:text-[32px] lg:text-[40px]"
+                className="m-0 text-[28px] font-medium leading-[1.1] text-ink min-[576px]:text-[32px] min-[992px]:text-[40px]"
                 data-editable="experiences-style-1-title"
               >
                 Adventure Awaits
@@ -78,7 +78,7 @@ export default function TravelStylesSection() {
             }
             description={
               <p
-                className="m-0 w-full max-w-none text-[15px] leading-[1.5] text-muted sm:text-[16px] lg:max-w-[500px]"
+                className="m-0 w-full max-w-none text-[15px] leading-[1.5] text-muted min-[576px]:text-[16px] min-[992px]:max-w-[500px]"
                 data-editable="experiences-style-1-description"
               >
                 Push your limits with trekking, safaris, and adrenaline-fueled escapes. Whether it’s hiking through mountains, diving into deep blue oceans, or exploring hidden trails, every journey is designed for thrill-seekers who crave excitement.
@@ -105,7 +105,7 @@ export default function TravelStylesSection() {
             }
             title={
               <h3
-                className="m-0 text-[28px] font-medium leading-[1.1] text-ink sm:text-[32px] lg:text-[40px]"
+                className="m-0 text-[28px] font-medium leading-[1.1] text-ink min-[576px]:text-[32px] min-[992px]:text-[40px]"
                 data-editable="experiences-style-2-title"
               >
                 Romantic Escapes
@@ -113,7 +113,7 @@ export default function TravelStylesSection() {
             }
             description={
               <p
-                className="m-0 w-full max-w-none text-[15px] leading-[1.5] text-muted sm:text-[16px] lg:max-w-[500px]"
+                className="m-0 w-full max-w-none text-[15px] leading-[1.5] text-muted min-[576px]:text-[16px] min-[992px]:max-w-[500px]"
                 data-editable="experiences-style-2-description"
               >
                 Celebrate love in the most breathtaking destinations. From luxury beach resorts and candlelit dinners to cultural getaways filled with charm, these journeys are made for couples who want memories that last a lifetime.
@@ -139,7 +139,7 @@ export default function TravelStylesSection() {
             }
             title={
               <h3
-                className="m-0 text-[28px] font-medium leading-[1.1] text-ink sm:text-[32px] lg:text-[40px]"
+                className="m-0 text-[28px] font-medium leading-[1.1] text-ink min-[576px]:text-[32px] min-[992px]:text-[40px]"
                 data-editable="experiences-style-3-title"
               >
                 Family Journeys
@@ -147,7 +147,7 @@ export default function TravelStylesSection() {
             }
             description={
               <p
-                className="m-0 w-full max-w-none text-[15px] leading-[1.5] text-muted sm:text-[16px] lg:max-w-[500px]"
+                className="m-0 w-full max-w-none text-[15px] leading-[1.5] text-muted min-[576px]:text-[16px] min-[992px]:max-w-[500px]"
                 data-editable="experiences-style-3-description"
               >
                 Travel made simple, safe, and fun for all ages. With kid-friendly activities, comfortable stays, and enriching adventures, our family trips ensure parents can relax while children create memories they’ll never forget.

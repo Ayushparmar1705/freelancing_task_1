@@ -880,5 +880,131 @@
       "Traditional South African Cooking Class",
       "Exploring Cape Town's Markets and Beaches"
     ]
+  },
+  "cairo-a-cultural-adventure-awaits": {
+    "experiences": [
+      "Cultural",
+      "Adventures"
+    ],
+    "overview": "Cairo, a city rich in history, offers a captivating mix of ancient wonders, vibrant markets, and diverse culture. This 7-day itinerary is crafted for adventurers, families, or anyone eager for an unforgettable journey. From the majestic Pyramids of Giza to the lively streets of Khan El Khalili, each day reveals a new layer of this mesmerizing city.",
+    "itinerary": [
+      {
+        "day": "Day 1",
+        "title": "Arrival in Cairo",
+        "description": "Arrive at Cairo International Airport, enjoy a private transfer to your luxurious hotel, and indulge in a traditional Egyptian dinner."
+      },
+      {
+        "day": "Day 2",
+        "title": "Cultural Heritage Tour",
+        "description": "Visit the awe-inspiring Pyramids of Giza, the Sphinx, and explore the fascinating Egyptian Museum."
+      },
+      {
+        "day": "Day 3",
+        "title": "Nature & Adventure Day",
+        "description": "Wander through the lush Al-Azhar Park, followed by a thrilling felucca ride on the Nile."
+      },
+      {
+        "day": "Day 4",
+        "title": "Day Trip to Alexandria",
+        "description": "Discover the historic sites of Alexandria, including the stunning Bibliotheca Alexandrina and the ancient Catacombs."
+      },
+      {
+        "day": "Day 5",
+        "title": "Wellness & Relaxation Day",
+        "description": "Treat yourself to a soothing spa experience followed by a peaceful evening stroll along the Nile."
+      },
+      {
+        "day": "Day 6",
+        "title": "Leisure Day + Shopping in Cairo",
+        "description": "Spend the day exploring local bazaars, savoring street food, and experiencing Cairo's vibrant nightlife."
+      },
+      {
+        "day": "Day 7",
+        "title": "Departure",
+        "description": "Enjoy breakfast at your hotel, transfer to the airport, and say goodbye to Cairo."
+      }
+    ],
+    "included": [
+      "6 Nights at a 5★ Luxury Hotel",
+      "Daily Breakfast + 2 Gourmet Dinners",
+      "Private Airport Transfers",
+      "Guided Cultural Tours",
+      "Entrance Fees to Attractions"
+    ],
+    "notIncluded": [
+      "International Flights",
+      "Travel Insurance",
+      "Personal Expenses (shopping, extra meals)"
+    ],
+    "highlights": [
+      "Optional Sunrise at the Pyramids",
+      "Evening Views from the Citadel",
+      "Cultural Experiences in Islamic Cairo",
+      "Traditional Egyptian Cooking Class",
+      "Exploring Cairo's Historic Sites and Markets"
+    ]
+  },
+  "masai-mara-a-wildlife-wonderland": {
+    "experiences": [
+      "Wildlife",
+      "Family"
+    ],
+    "overview": "Masai Mara, renowned for its incredible wildlife and stunning landscapes, offers an unforgettable 7-day family adventure. Perfect for nature lovers and families, this journey takes you from the vibrant savanna to thrilling wildlife encounters. Each day unveils new experiences, from witnessing the Great Migration to exploring the rich culture of the Maasai people.",
+    "itinerary": [
+      {
+        "day": "Day 1",
+        "title": "Arrival in Masai Mara",
+        "description": "Arrive at Masai Mara Airport, enjoy a private transfer to your lodge, and indulge in a traditional Kenyan dinner."
+      },
+      {
+        "day": "Day 2",
+        "title": "Wildlife Safari Day",
+        "description": "Embark on an exciting safari to spot the Big Five and enjoy a picnic lunch in the heart of the reserve."
+      },
+      {
+        "day": "Day 3",
+        "title": "Nature & Culture Day",
+        "description": "Explore the breathtaking landscapes of the Mara and visit a local Maasai village to learn about their traditions."
+      },
+      {
+        "day": "Day 4",
+        "title": "Excursion to Lake Nakuru",
+        "description": "Discover the stunning Lake Nakuru, famous for its flamingos and diverse wildlife, and enjoy a guided tour."
+      },
+      {
+        "day": "Day 5",
+        "title": "Family Fun Day",
+        "description": "Participate in a family-friendly nature walk and enjoy a sunset game drive."
+      },
+      {
+        "day": "Day 6",
+        "title": "Leisure Day + Cultural Experiences",
+        "description": "Spend the day relaxing at your lodge or exploring local markets and crafts."
+      },
+      {
+        "day": "Day 7",
+        "title": "Departure",
+        "description": "Enjoy breakfast at your lodge, transfer to the airport, and say goodbye to the Masai Mara."
+      }
+    ],
+    "included": [
+      "6 Nights at a Luxury Safari Lodge",
+      "Daily Breakfast + 2 Special Dinners",
+      "Private Airport Transfers",
+      "Guided Wildlife Tours",
+      "Entrance Fees to National Parks"
+    ],
+    "notIncluded": [
+      "International Flights",
+      "Travel Insurance",
+      "Personal Expenses (shopping, extra meals)"
+    ],
+    "highlights": [
+      "Optional Hot Air Balloon Ride at Sunrise",
+      "Evening Views of the Mara Sunset",
+      "Cultural Experiences with the Maasai",
+      "Traditional Moroccan Cooking Class",
+      "Exploring Marrakech's Historic Sites and Markets"
+    ]
   }
 }

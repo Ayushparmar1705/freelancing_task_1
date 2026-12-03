@@ -77,29 +77,29 @@ const termsSections = [
 export default function TermsPage() {
   return (
     <SiteLayout pageId="terms">
-      <section className="bg-[#FFFDF5] pb-[80px] pt-[130px] md:pt-[140px] lg:pt-[178px]" data-section-id="terms-and-conditions">
+      <section className="bg-[#FFFDF5] pb-[80px] pt-[130px] min-[576px]:pt-[140px] min-[992px]:pt-[178px]" data-section-id="terms-and-conditions">
         <Container>
           <header className="mx-auto flex max-w-[720px] flex-col items-center text-center">
-            <h1 className="m-0 font-sans text-[40px] font-semibold leading-[1.1] tracking-[-0.5px] text-[#1A1A1A] md:text-[48px] lg:text-[56px]">
+            <h1 className="m-0 font-sans text-[40px] font-semibold leading-[1.1] tracking-[-0.5px] text-[#1A1A1A] min-[576px]:text-[48px] min-[992px]:text-[56px]">
               Terms &amp; Conditions
             </h1>
-            <p className="mb-0 mt-[16px] text-[16px] font-semibold leading-[24px] text-[#3D4721] md:text-[18px]">
+            <p className="mb-0 mt-[16px] text-[16px] font-semibold leading-[24px] text-[#3D4721] min-[576px]:text-[18px]">
               Last Updated: September 15, 2025
             </p>
-            <p className="mb-0 mt-[16px] max-w-[640px] text-[15px] font-normal leading-[24px] text-[#4D4D4D] md:text-[16px]">
+            <p className="mb-0 mt-[16px] max-w-[640px] text-[15px] font-normal leading-[24px] text-[#4D4D4D] min-[576px]:text-[16px]">
               Welcome to Trippoo. By booking a trip or using our website, you agree to the following
               Terms &amp; Conditions. Please read them carefully before making a reservation.
             </p>
           </header>
 
-          <article className="mx-auto mt-[56px] w-full rounded-[20px] border border-[#E7E2D8] bg-[#FFFDF5] px-[24px] py-[40px] sm:px-[40px] sm:py-[56px] lg:mt-[64px] lg:px-[80px] lg:py-[80px]">
-            <div className="flex flex-col gap-y-[36px] lg:gap-y-[40px]">
+          <article className="mx-auto mt-[56px] w-full rounded-[20px] border border-[#E7E2D8] bg-[#FFFDF5] px-[24px] py-[40px] min-[576px]:px-[40px] min-[576px]:py-[56px] min-[992px]:mt-[64px] min-[992px]:px-[80px] min-[992px]:py-[80px]">
+            <div className="flex flex-col gap-y-[36px] min-[992px]:gap-y-[40px]">
               {termsSections.map((section) => (
                 <section key={section.title}>
-                  <h2 className="m-0 font-sans text-[22px] font-semibold leading-[1.25] text-[#1A1A1A] md:text-[24px] lg:text-[28px]">
+                  <h2 className="m-0 font-sans text-[22px] font-semibold leading-[1.25] text-[#1A1A1A] min-[576px]:text-[24px] min-[992px]:text-[28px]">
                     {section.title}
                   </h2>
-                  <ul className="mb-0 mt-[24px] list-disc space-y-[4px] pl-[20px] text-[15px] font-normal leading-[24px] text-[#4D4D4D] md:text-[16px]">
+                  <ul className="mb-0 mt-[24px] list-disc space-y-[4px] pl-[20px] text-[15px] font-normal leading-[24px] text-[#4D4D4D] min-[576px]:text-[16px]">
                     {section.items.map((item) => (
                       <li key={item} className="pl-0">
                         {item}

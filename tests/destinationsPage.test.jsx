@@ -32,10 +32,14 @@ describe('DestinationsPage', () => {
       screen.getByRole('heading', { level: 1, name: /discover the world, beyond the ordinary/i })
     ).toBeInTheDocument();
 
-    expect(screen.getByRole('heading', { level: 2, name: 'Asia' })).toBeInTheDocument();
-    expect(screen.getByRole('heading', { level: 2, name: 'Europe' })).toBeInTheDocument();
-    expect(screen.getByRole('heading', { level: 2, name: 'America' })).toBeInTheDocument();
-    expect(screen.getByRole('heading', { level: 2, name: 'Africa' })).toBeInTheDocument();
+    expect(
+      screen.getByRole('img', { name: /3d travel collage/i })
+    ).toHaveAttribute('src', '/images/dest-hero-collage.jpg');
+
+    expect(screen.getByRole('heading', { level: 3, name: 'Asia' })).toBeInTheDocument();
+    expect(screen.getByRole('heading', { level: 3, name: 'Europe' })).toBeInTheDocument();
+    expect(screen.getByRole('heading', { level: 3, name: 'America' })).toBeInTheDocument();
+    expect(screen.getByRole('heading', { level: 3, name: 'Africa' })).toBeInTheDocument();
 
     expect(screen.getByText('Japan')).toBeInTheDocument();
     expect(screen.getByText('Switzerland')).toBeInTheDocument();

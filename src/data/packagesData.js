@@ -331,7 +331,7 @@ const DESTINATION_ITINERARY_DETAILS = {
     d3: ['High Atlas Mountains & Berber Villages', 'Drive through the scenic Tizi n’Tichka pass and share mint tea in traditional hillside Berber villages.'],
     d4: ['Agafay Desert Camp & Sunset', 'Ride camels across golden desert dunes and dine beneath a canopy of stars with Berber music.'],
   },
-  'maasai-mara-safari-expedition': {
+  'masai-mara-a-wildlife-wonderland': {
     d2: ['Morning & Sunset Game Drives', 'Track lions, elephants, and giraffes across the sweeping Maasai Mara savanna with your expert safari guide.'],
     d3: ['Mara River & Wildlife Conservation', 'Explore the banks of the Mara River spotting hippos and crocodiles, followed by a bush picnic.'],
     d4: ['Hot Air Balloon & Maasai Village', 'Float above the plains at sunrise and visit a local Maasai community to learn traditional crafts.'],
@@ -341,7 +341,7 @@ const DESTINATION_ITINERARY_DETAILS = {
     d3: ['Cape Peninsula & Boulders Beach', 'Drive Chapman’s Peak to Cape Point and meet the African penguins at Boulders Beach.'],
     d4: ['Cape Winelands & Kirstenbosch', 'Stroll Kirstenbosch National Botanical Garden and enjoy curated tastings in Stellenbosch vineyards.'],
   },
-  'cairo-nile-timeless-wonders': {
+  'cairo-a-cultural-adventure-awaits': {
     d2: ['Pyramids of Giza & Great Sphinx', 'Stand before the Great Pyramids of Giza and the Sphinx, followed by the Grand Egyptian Museum.'],
     d3: ['Nile Felucca Sail & Old Cairo', 'Explore Islamic Cairo’s Khan el-Khalili bazaar and glide along the Nile on a traditional wooden felucca.'],
     d4: ['Luxor Valley of the Kings', 'Discover the monumental Karnak Temple complex and the royal tombs of the Valley of the Kings.'],
@@ -450,9 +450,9 @@ const PACKAGE_REGION_MAP = {
   'norwegian-fjords-nordic-horizon': 'alpine',
   'banff-a-mountain-wonderland': 'alpine',
   'marrakech-a-cultural-oasis': 'safariDesert',
-  'maasai-mara-safari-expedition': 'safariDesert',
+  'masai-mara-a-wildlife-wonderland': 'safariDesert',
   'cape-town-a-luxurious-wildlife-escape': 'safariDesert',
-  'cairo-nile-timeless-wonders': 'safariDesert',
+  'cairo-a-cultural-adventure-awaits': 'safariDesert',
 };
 
 function buildRegionalGallery(slug, baseImage) {

@@ -115,13 +115,13 @@ export default function DestinationsSection() {
           />
 
           <DestinationCard
-            href="/destination/greece"
+            href="/destination/thailand"
             image={
               <img
                 data-editable="home-destination-2-image"
                 className="block h-full w-full object-cover transition-transform duration-[400ms] ease-[cubic-bezier(0.25,0.1,0.25,1)] group-hover:scale-[1.1]"
-                src="/images/dest-greece.jpg"
-                alt="Coastal cliffside architecture overlooking blue waters in Greece"
+                src="/images/dest-thailand.jpg"
+                alt="Limestone karsts and longtail boat in Thailand"
               loading="lazy"
               decoding="async"
               />
@@ -131,7 +131,7 @@ export default function DestinationsSection() {
                 className="m-0 text-[16px] font-bold leading-[1.1] text-ink-secondary min-[576px]:text-[17px] min-[992px]:text-[18px]"
                 data-editable="home-destination-2-name"
               >
-                Greece
+                Thailand
               </h3>
             }
           />
@@ -159,13 +159,13 @@ export default function DestinationsSection() {
           />
 
           <DestinationCard
-            href="/destination/canada"
+            href="/destination/china"
             image={
               <img
                 data-editable="home-destination-4-image"
                 className="block h-full w-full object-cover transition-transform duration-[400ms] ease-[cubic-bezier(0.25,0.1,0.25,1)] group-hover:scale-[1.1]"
-                src="/images/dest-canada.jpg"
-                alt="Mountain lake reflecting evergreen forests in Canada"
+                src="/images/dest-china.jpg"
+                alt="Zhangjiajie sandstone peaks rising above a misty valley in China"
               loading="lazy"
               decoding="async"
               />
@@ -175,7 +175,7 @@ export default function DestinationsSection() {
                 className="m-0 text-[16px] font-bold leading-[1.1] text-ink-secondary min-[576px]:text-[17px] min-[992px]:text-[18px]"
                 data-editable="home-destination-4-name"
               >
-                Canada
+                China
               </h3>
             }
           />
@@ -269,13 +269,13 @@ export default function DestinationsSection() {
           />
 
           <DestinationCard
-            href="/destination/thailand"
+            href="/destination/brazil"
             image={
               <img
                 data-editable="home-destination-9-image"
                 className="block h-full w-full object-cover transition-transform duration-[400ms] ease-[cubic-bezier(0.25,0.1,0.25,1)] group-hover:scale-[1.1]"
-                src="/images/dest-thailand.jpg"
-                alt="Limestone karsts and longtail boat in Thailand"
+                src="/images/dest-brazil.jpg"
+                alt="Coastal mountains and bay in Rio de Janeiro, Brazil"
               loading="lazy"
               decoding="async"
               />
@@ -285,19 +285,19 @@ export default function DestinationsSection() {
                 className="m-0 text-[16px] font-bold leading-[1.1] text-ink-secondary min-[576px]:text-[17px] min-[992px]:text-[18px]"
                 data-editable="home-destination-9-name"
               >
-                Thailand
+                Brazil
               </h3>
             }
           />
 
           <DestinationCard
-            href="/destination/norway"
+            href="/destination/canada"
             image={
               <img
                 data-editable="home-destination-10-image"
                 className="block h-full w-full object-cover transition-transform duration-[400ms] ease-[cubic-bezier(0.25,0.1,0.25,1)] group-hover:scale-[1.1]"
-                src="/images/dest-norway.jpg"
-                alt="Dramatic fjord cliffs and calm water in Norway"
+                src="/images/dest-canada.jpg"
+                alt="Mountain lake reflecting evergreen forests in Canada"
               loading="lazy"
               decoding="async"
               />
@@ -307,7 +307,7 @@ export default function DestinationsSection() {
                 className="m-0 text-[16px] font-bold leading-[1.1] text-ink-secondary min-[576px]:text-[17px] min-[992px]:text-[18px]"
                 data-editable="home-destination-10-name"
               >
-                Norway
+                Canada
               </h3>
             }
           />

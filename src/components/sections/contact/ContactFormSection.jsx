@@ -54,7 +54,7 @@ export default function ContactFormSection() {
             <div className="flex flex-col gap-[8px]">
               <label
                 htmlFor="contact-name"
-                className="m-0 font-sans text-[14px] font-medium leading-[1.5em] text-[#4D4D4D] md:text-[15px] lg:text-[16px]"
+                className="m-0 font-sans text-[14px] font-medium leading-[1.5em] text-[#4D4D4D] min-[576px]:text-[15px] min-[992px]:text-[16px]"
                 data-editable="contact-form-name-label"
               >
                 Name
@@ -67,14 +67,14 @@ export default function ContactFormSection() {
                 value={formState.name}
                 onChange={handleChange}
                 placeholder="Enter your name"
-                className="w-full rounded-[8px] border border-transparent bg-[#F0F2E8] p-[16px] font-sans text-[14px] font-normal leading-[1.5em] text-[#4D4D4D] outline-none transition-colors placeholder:text-[#4D4D4D] focus:border-[#687B28] md:text-[15px] lg:text-[16px]"
+                className="w-full rounded-[8px] border border-transparent bg-[#F0F2E8] p-[16px] font-sans text-[14px] font-normal leading-[1.5em] text-[#4D4D4D] outline-none transition-colors placeholder:text-[#4D4D4D] focus:border-[#687B28] min-[576px]:text-[15px] min-[992px]:text-[16px]"
               />
             </div>
 
             <div className="flex flex-col gap-[8px]">
               <label
                 htmlFor="contact-email"
-                className="m-0 font-sans text-[14px] font-medium leading-[1.5em] text-[#4D4D4D] md:text-[15px] lg:text-[16px]"
+                className="m-0 font-sans text-[14px] font-medium leading-[1.5em] text-[#4D4D4D] min-[576px]:text-[15px] min-[992px]:text-[16px]"
                 data-editable="contact-form-email-label"
               >
                 Email
@@ -87,14 +87,14 @@ export default function ContactFormSection() {
                 value={formState.email}
                 onChange={handleChange}
                 placeholder="Enter your email"
-                className="w-full rounded-[8px] border border-transparent bg-[#F0F2E8] p-[16px] font-sans text-[14px] font-normal leading-[1.5em] text-[#4D4D4D] outline-none transition-colors placeholder:text-[#4D4D4D] focus:border-[#687B28] md:text-[15px] lg:text-[16px]"
+                className="w-full rounded-[8px] border border-transparent bg-[#F0F2E8] p-[16px] font-sans text-[14px] font-normal leading-[1.5em] text-[#4D4D4D] outline-none transition-colors placeholder:text-[#4D4D4D] focus:border-[#687B28] min-[576px]:text-[15px] min-[992px]:text-[16px]"
               />
             </div>
 
             <div className="flex flex-col gap-[8px]">
               <label
                 htmlFor="contact-phone"
-                className="m-0 font-sans text-[14px] font-medium leading-[1.5em] text-[#4D4D4D] md:text-[15px] lg:text-[16px]"
+                className="m-0 font-sans text-[14px] font-medium leading-[1.5em] text-[#4D4D4D] min-[576px]:text-[15px] min-[992px]:text-[16px]"
                 data-editable="contact-form-phone-label"
               >
                 Phone
@@ -107,14 +107,14 @@ export default function ContactFormSection() {
                 value={formState.phone}
                 onChange={handleChange}
                 placeholder="Enter your phone number"
-                className="w-full rounded-[8px] border border-transparent bg-[#F0F2E8] p-[16px] font-sans text-[14px] font-normal leading-[1.5em] text-[#4D4D4D] outline-none transition-colors placeholder:text-[#4D4D4D] focus:border-[#687B28] md:text-[15px] lg:text-[16px]"
+                className="w-full rounded-[8px] border border-transparent bg-[#F0F2E8] p-[16px] font-sans text-[14px] font-normal leading-[1.5em] text-[#4D4D4D] outline-none transition-colors placeholder:text-[#4D4D4D] focus:border-[#687B28] min-[576px]:text-[15px] min-[992px]:text-[16px]"
               />
             </div>
 
             <div className="flex flex-col gap-[8px]">
               <label
                 htmlFor="contact-message"
-                className="m-0 font-sans text-[14px] font-medium leading-[1.5em] text-[#4D4D4D] md:text-[15px] lg:text-[16px]"
+                className="m-0 font-sans text-[14px] font-medium leading-[1.5em] text-[#4D4D4D] min-[576px]:text-[15px] min-[992px]:text-[16px]"
                 data-editable="contact-form-message-label"
               >
                 Message
@@ -125,13 +125,13 @@ export default function ContactFormSection() {
                 value={formState.message}
                 onChange={handleChange}
                 placeholder="Start writing here"
-                className="min-h-[192px] w-full resize-y rounded-[8px] border border-transparent bg-[#F0F2E8] p-[16px] font-sans text-[14px] font-normal leading-[1.5em] text-[#4D4D4D] outline-none transition-colors placeholder:text-[#4D4D4D] focus:border-[#687B28] md:text-[15px] lg:text-[16px]"
+                className="min-h-[192px] w-full resize-y rounded-[8px] border border-transparent bg-[#F0F2E8] p-[16px] font-sans text-[14px] font-normal leading-[1.5em] text-[#4D4D4D] outline-none transition-colors placeholder:text-[#4D4D4D] focus:border-[#687B28] min-[576px]:text-[15px] min-[992px]:text-[16px]"
               />
             </div>
 
             <button
               type="submit"
-              className="inline-flex w-full cursor-pointer items-center justify-center gap-[12px] rounded-full border-0 bg-[#3D4721] px-[24px] py-[12px] font-sans text-[15px] font-normal leading-[1.2em] text-white transition-colors duration-300 hover:bg-[#323b1a] sm:text-[17px] lg:text-[18px] lg:leading-[1.44em]"
+              className="inline-flex w-full cursor-pointer items-center justify-center gap-[12px] rounded-full border-0 bg-[#3D4721] px-[24px] py-[12px] font-sans text-[15px] font-normal leading-[1.2em] text-white transition-colors duration-300 hover:bg-[#323b1a] min-[576px]:text-[17px] min-[992px]:text-[18px] min-[992px]:leading-[1.44em]"
             >
               <span data-editable="contact-form-submit">Submit</span>
             </button>
@@ -139,7 +139,7 @@ export default function ContactFormSection() {
             {submitted && (
               <p
                 role="status"
-                className="m-0 text-center font-sans text-[14px] font-medium leading-[1.5em] text-[#3D4721] md:text-[15px] lg:text-[16px]"
+                className="m-0 text-center font-sans text-[14px] font-medium leading-[1.5em] text-[#3D4721] min-[576px]:text-[15px] min-[992px]:text-[16px]"
                 data-editable="contact-form-success"
               >
                 Successfully submitted

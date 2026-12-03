@@ -31,7 +31,7 @@ export default function PackageCard({ href, image, title, location, duration, pr
           <div>
             {title}
             <div className="my-[20px] flex items-center justify-between gap-[16px] border-y border-border py-[20px]">
-              <div className="inline-flex items-center gap-[4px] text-[14px] font-medium leading-[1.5] text-muted min-[576px]:text-[15px] min-[992px]:text-[16px]">
+              <div className="inline-flex items-center gap-[4px] text-[16px] font-medium leading-[1.5] text-muted">
                 <svg
                   className="h-[20px] w-[20px] shrink-0 text-muted"
                   viewBox="0 0 20 20"
@@ -48,7 +48,7 @@ export default function PackageCard({ href, image, title, location, duration, pr
                 </svg>
                 {location}
               </div>
-              <div className="text-[14px] font-medium leading-[1.5] text-[#676767] min-[576px]:text-[15px] min-[992px]:text-[16px]">
+              <div className="text-[16px] font-medium leading-[1.5] text-[#676767]">
                 {duration}
               </div>
             </div>

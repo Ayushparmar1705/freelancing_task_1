@@ -7,7 +7,7 @@ const EXPERIENCES_DATA = {
     iconKey: 'adventure',
     packageSlugs: [
       'marrakech-a-cultural-oasis',
-      'cairo-nile-timeless-wonders',
+      'cairo-a-cultural-adventure-awaits',
       'cancun-an-adventurous-family-getaway',
       'interlaken-a-mountain-paradise',
     ],
@@ -39,7 +39,7 @@ const EXPERIENCES_DATA = {
     name: 'Family',
     iconKey: 'family',
     packageSlugs: [
-      'maasai-mara-safari-expedition',
+      'masai-mara-a-wildlife-wonderland',
       'cancun-an-adventurous-family-getaway',
       'kyoto-a-tranquil-escape',
     ],
@@ -49,7 +49,7 @@ const EXPERIENCES_DATA = {
     iconKey: 'cultural',
     packageSlugs: [
       'marrakech-a-cultural-oasis',
-      'cairo-nile-timeless-wonders',
+      'cairo-a-cultural-adventure-awaits',
       'rio-de-janeiro-a-cultural-paradise',
       'barcelona-a-cultural-haven',
     ],
@@ -67,7 +67,7 @@ const EXPERIENCES_DATA = {
     name: 'Wildlife',
     iconKey: 'wildlife',
     packageSlugs: [
-      'maasai-mara-safari-expedition',
+      'masai-mara-a-wildlife-wonderland',
       'cape-town-a-luxurious-wildlife-escape',
       'banff-a-mountain-wonderland',
       'zhangjiajie-a-majestic-getaway',

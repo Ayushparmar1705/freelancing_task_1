@@ -103,32 +103,6 @@ const DESTINATIONS_DATA = {
       },
     ],
   },
-  greece: {
-    name: 'Greece',
-    packages: [
-      {
-        title: 'Santorini – Aegean Sunset Retreat',
-        location: 'Santorini, Greece',
-        duration: '6 Day 5 Night',
-        price: '$1199',
-        image: '/images/dest-greece.jpg',
-        alt: 'Coastal cliffside architecture overlooking blue waters in Greece',
-      },
-    ],
-  },
-  norway: {
-    name: 'Norway',
-    packages: [
-      {
-        title: 'Norwegian Fjords – Nordic Horizon',
-        location: 'Bergen, Norway',
-        duration: '7 Day 6 Night',
-        price: '$1599',
-        image: '/images/dest-norway.jpg',
-        alt: 'Dramatic fjord cliffs and calm water in Norway',
-      },
-    ],
-  },
   brazil: {
     name: 'Brazil',
     packages: [
@@ -198,10 +172,10 @@ const DESTINATIONS_DATA = {
     name: 'Kenya',
     packages: [
       {
-        title: 'Maasai Mara – Safari Expedition',
-        location: 'Maasai Mara, Kenya',
+        title: 'Masai Mara – A Wildlife Wonderland',
+        location: 'Masai Mara, Kenya',
         duration: '7 Day 6 Night',
-        price: '$1799',
+        price: '$859',
         image: '/images/dest-kenya.jpg',
         alt: 'Golden savanna acacia trees at sunrise in Kenya',
       },
@@ -224,10 +198,10 @@ const DESTINATIONS_DATA = {
     name: 'Egypt',
     packages: [
       {
-        title: 'Cairo & Nile – Timeless Wonders',
+        title: 'Cairo – A Cultural Adventure Awaits',
         location: 'Cairo, Egypt',
         duration: '7 Day 6 Night',
-        price: '$1149',
+        price: '$839',
         image: '/images/dest-egypt.jpg',
         alt: 'Ancient stone pyramids rising above desert sands in Egypt',
       },

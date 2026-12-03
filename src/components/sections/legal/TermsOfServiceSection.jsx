@@ -122,9 +122,8 @@ export default function TermsOfServiceSection() {
           {TERMS_SECTIONS.map(({ key, title, items }) => (
             <div
               key={key}
-              className={`reveal-card m-0 flex flex-col items-start gap-y-[12px]${
-                key === 'cancellations' ? ' min-[992px]:mb-[40px]' : ''
-              }`}
+              className={`reveal-card m-0 flex flex-col items-start gap-y-[12px]${key === 'cancellations' ? ' min-[992px]:mb-[40px]' : ''
+                }`}
             >
               <h3
                 className="m-0 font-sans text-[20px] font-medium leading-[1.28em] tracking-[0px] text-[#1A1A1A] min-[576px]:text-[24px] min-[992px]:text-[28px]"

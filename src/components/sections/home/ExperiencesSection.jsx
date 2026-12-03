@@ -60,9 +60,9 @@ export default function ExperiencesSection() {
     >
       <Container>
         <div className="rounded-[20px] bg-surface-tint px-[16px] pb-[100px] pt-[64px] min-[576px]:px-[40px] min-[576px]:pb-[150px]">
-          <div className="mb-[40px] flex flex-col items-center justify-center text-center min-[576px]:mb-[48px] min-[992px]:mb-[64px]">
+          <div className="mb-[64px] flex flex-col items-center justify-center text-center">
             <h2
-              className="m-0 font-display text-[40px] font-medium leading-[1.14em] tracking-[0px] text-[#1A1A1A] min-[576px]:text-[48px] min-[576px]:leading-[1.16em] min-[992px]:text-[56px] min-[992px]:leading-[1.14em]"
+              className="m-0 font-display text-[40px] font-medium leading-[1.14em] tracking-[0px] text-[#1A1A1A] min-[576px]:text-[48px] min-[992px]:text-[56px]"
               data-editable="home-experiences-title"
             >
               Find Trips by Experience

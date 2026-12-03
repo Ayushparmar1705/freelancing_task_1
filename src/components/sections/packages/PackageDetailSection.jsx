@@ -109,23 +109,23 @@ function BookingSummaryCard({ pkg, prefix }) {
   ];
 
   return (
-    <div className="rounded-[16px] border border-[#9A9A9A] bg-[#FFFDF5] p-[24px] lg:rounded-[20px] lg:px-[24px] lg:py-[32px]">
+    <div className="rounded-[16px] border border-[#9A9A9A] bg-[#FFFDF5] p-[24px] min-[992px]:rounded-[20px] min-[992px]:px-[24px] min-[992px]:py-[32px]">
       <div className="mb-[28px] flex flex-col items-start gap-[4px]">
         <span
-          className="text-[14px] font-normal leading-[1.5em] text-[#4D4D4D] md:text-[15px] lg:text-[16px]"
+          className="text-[14px] font-normal leading-[1.5em] text-[#4D4D4D] min-[576px]:text-[15px] min-[992px]:text-[16px]"
           data-editable={`package-${pkg.slug}-${prefix}price-label`}
         >
           Start from
         </span>
         <div className="flex items-end gap-[4px]">
           <span
-            className="text-[24px] font-medium leading-[1.28em] tracking-normal text-[#4D4D4D] md:text-[28px] lg:text-[32px]"
+            className="text-[24px] font-medium leading-[1.28em] tracking-normal text-[#4D4D4D] min-[576px]:text-[28px] min-[992px]:text-[32px]"
             data-editable={`package-${pkg.slug}-${prefix}price`}
           >
             {pkg.price}
           </span>
           <span
-            className="mb-[3px] text-[14px] font-normal leading-[1.5em] text-[#4D4D4D] md:text-[15px] lg:text-[16px]"
+            className="mb-[3px] text-[14px] font-normal leading-[1.5em] text-[#4D4D4D] min-[576px]:text-[15px] min-[992px]:text-[16px]"
             data-editable={`package-${pkg.slug}-${prefix}per-person`}
           >
             Per Person
@@ -135,8 +135,8 @@ function BookingSummaryCard({ pkg, prefix }) {
 
       <div className="flex flex-col items-start gap-[24px]">
         <a
-          href="#footer"
-          className="inline-flex w-full items-center justify-center gap-[12px] rounded-full bg-[#3D4721] py-[8px] pl-[24px] pr-[8px] text-[15px] font-normal leading-[1.2em] text-white no-underline transition-colors duration-300 hover:bg-[#323b1a] sm:text-[17px] lg:text-[18px] lg:leading-[1.44em]"
+          href="/contact/"
+          className="inline-flex w-full items-center justify-center gap-[12px] rounded-full bg-[#3D4721] py-[8px] pl-[24px] pr-[8px] text-[15px] font-normal leading-[1.2em] text-white no-underline transition-colors duration-300 hover:bg-[#323b1a] min-[576px]:text-[17px] min-[992px]:text-[18px] min-[992px]:leading-[1.44em]"
         >
           <span data-editable={`package-${pkg.slug}-${prefix}enquire-cta`}>Enquire Now</span>
           <span className="inline-flex h-[32px] w-[32px] shrink-0 items-center justify-center rounded-full bg-[#F0F2E8]">
@@ -150,7 +150,7 @@ function BookingSummaryCard({ pkg, prefix }) {
           {trustItems.map(({ key, label, Icon }) => (
             <li
               key={key}
-              className="flex items-center gap-[8px] text-[14px] font-normal leading-[1.5em] text-[#4D4D4D] md:text-[15px] lg:text-[16px]"
+              className="flex items-center gap-[8px] text-[14px] font-normal leading-[1.5em] text-[#4D4D4D] min-[576px]:text-[15px] min-[992px]:text-[16px]"
             >
               <Icon />
               <span data-editable={`package-${pkg.slug}-${prefix}trust-${key}`}>
@@ -202,21 +202,21 @@ export default function PackageDetailSection({ pkg }) {
     <section
       id="section"
       data-section-id={`package-detail-${pkg.slug}`}
-      className="bg-[#FFFDF5] pb-12 pt-28 md:pb-16 md:pt-[120px] lg:pb-20 lg:pt-[167px]"
+      className="bg-[#FFFDF5] pb-12 pt-28 min-[576px]:pb-16 min-[576px]:pt-[120px] min-[992px]:pb-20 min-[992px]:pt-[167px]"
     >
       <Container>
         <h1
-          className="mb-[32px] text-[32px] font-medium leading-[1.25em] tracking-normal text-[#1A1A1A] md:mb-[40px] md:text-[40px] md:leading-[1.16em] lg:mb-[56px] lg:text-[48px] lg:leading-[1.14em]"
+          className="mb-[32px] text-[32px] font-medium leading-[1.25em] tracking-normal text-[#1A1A1A] min-[576px]:mb-[40px] min-[576px]:text-[40px] min-[576px]:leading-[1.16em] min-[992px]:mb-[56px] min-[992px]:text-[48px] min-[992px]:leading-[1.14em]"
           data-editable={`package-${pkg.slug}-title`}
         >
           {pkg.title}
         </h1>
 
-        <div className="grid grid-cols-1 items-start gap-5 lg:grid-cols-[8fr_4fr]">
+        <div className="grid grid-cols-1 items-start gap-5 min-[992px]:grid-cols-[8fr_4fr]">
           {/* Left main column */}
-          <div className="flex flex-col gap-[16px] sm:gap-[20px]">
+          <div className="flex flex-col gap-[16px] min-[576px]:gap-[20px]">
             {/* Main Hero Image */}
-            <div className="overflow-hidden rounded-[16px] sm:rounded-[20px]">
+            <div className="overflow-hidden rounded-[16px] min-[576px]:rounded-[20px]">
               <img
                 src={pkg.image}
                 alt={pkg.alt}
@@ -226,11 +226,11 @@ export default function PackageDetailSection({ pkg }) {
             </div>
 
             {/* 3x2 Gallery Grid */}
-            <div className="grid grid-cols-2 gap-[16px] md:grid-cols-3 md:gap-[20px]">
+            <div className="grid grid-cols-2 gap-[16px] min-[576px]:grid-cols-3 min-[576px]:gap-[20px]">
               {gallery.map((imgSrc, idx) => (
                 <div
                   key={`${imgSrc}-${idx}`}
-                  className="overflow-hidden rounded-[16px] sm:rounded-[20px]"
+                  className="overflow-hidden rounded-[16px] min-[576px]:rounded-[20px]"
                 >
                   <img
                     src={imgSrc}
@@ -245,26 +245,26 @@ export default function PackageDetailSection({ pkg }) {
             </div>
 
             {/* Mobile/Tablet Booking Card */}
-            <div className="lg:hidden">
+            <div className="min-[992px]:hidden">
               <BookingSummaryCard pkg={pkg} prefix="mobile-" />
             </div>
 
             {/* Quick Facts */}
-            <div className="reveal-card rounded-[16px] bg-[#F0F2E8] p-[24px] sm:rounded-[20px] sm:p-[40px]">
-              <div className="grid grid-cols-1 gap-[24px] sm:gap-[32px] lg:grid-cols-3 lg:gap-[16px]">
+            <div className="reveal-card rounded-[16px] bg-[#F0F2E8] p-[24px] min-[576px]:rounded-[20px] min-[576px]:p-[40px]">
+              <div className="grid grid-cols-1 gap-[24px] min-[576px]:gap-[32px] min-[992px]:grid-cols-3 min-[992px]:gap-[16px]">
                 <div className="flex items-center gap-[8px]">
                   <div className="flex h-[44px] w-[44px] shrink-0 items-center justify-center rounded-full bg-[#FFFDF5]">
                     <MapPinIcon />
                   </div>
                   <div className="flex flex-col items-start gap-[4px]">
                     <span
-                      className="text-[10px] leading-[1em] text-[#4D4D4D] sm:text-[12px] sm:leading-[1.16em]"
+                      className="text-[10px] leading-[1em] text-[#4D4D4D] min-[576px]:text-[12px] min-[576px]:leading-[1.16em]"
                       data-editable={`package-${pkg.slug}-facts-dest-label`}
                     >
                       Destinations
                     </span>
                     <span
-                      className="text-[14px] font-medium leading-[1.5em] text-[#1A1A1A] sm:text-[15px] lg:text-[16px]"
+                      className="text-[14px] font-medium leading-[1.5em] text-[#1A1A1A] min-[576px]:text-[15px] min-[992px]:text-[16px]"
                       data-editable={`package-${pkg.slug}-facts-dest-value`}
                     >
                       {pkg.location}
@@ -278,13 +278,13 @@ export default function PackageDetailSection({ pkg }) {
                   </div>
                   <div className="flex flex-col items-start gap-[4px]">
                     <span
-                      className="text-[10px] leading-[1em] text-[#4D4D4D] sm:text-[12px] sm:leading-[1.16em]"
+                      className="text-[10px] leading-[1em] text-[#4D4D4D] min-[576px]:text-[12px] min-[576px]:leading-[1.16em]"
                       data-editable={`package-${pkg.slug}-facts-duration-label`}
                     >
                       Trip Duration
                     </span>
                     <span
-                      className="text-[14px] font-medium leading-[1.5em] text-[#1A1A1A] sm:text-[15px] lg:text-[16px]"
+                      className="text-[14px] font-medium leading-[1.5em] text-[#1A1A1A] min-[576px]:text-[15px] min-[992px]:text-[16px]"
                       data-editable={`package-${pkg.slug}-facts-duration-value`}
                     >
                       {pkg.duration}
@@ -298,7 +298,7 @@ export default function PackageDetailSection({ pkg }) {
                   </div>
                   <div className="flex flex-col items-start gap-[4px]">
                     <span
-                      className="text-[10px] leading-[1em] text-[#4D4D4D] sm:text-[12px] sm:leading-[1.16em]"
+                      className="text-[10px] leading-[1em] text-[#4D4D4D] min-[576px]:text-[12px] min-[576px]:leading-[1.16em]"
                       data-editable={`package-${pkg.slug}-facts-exp-label`}
                     >
                       Experiences
@@ -307,7 +307,7 @@ export default function PackageDetailSection({ pkg }) {
                       {pkg.experiences.map((exp, idx) => (
                         <span
                           key={exp}
-                          className="rounded-[4px] bg-[#C7D581] px-[8px] py-[4px] text-[10px] font-normal leading-[1em] text-[#3D4721] sm:text-[12px] sm:leading-[1.16em]"
+                          className="rounded-[4px] bg-[#C7D581] px-[8px] py-[4px] text-[10px] font-normal leading-[1em] text-[#3D4721] min-[576px]:text-[12px] min-[576px]:leading-[1.16em]"
                           data-editable={`package-${pkg.slug}-facts-exp-${idx + 1}`}
                         >
                           {exp}
@@ -320,16 +320,16 @@ export default function PackageDetailSection({ pkg }) {
             </div>
 
             {/* Overview */}
-            <div className="reveal-card flex flex-col items-start gap-[16px] rounded-[16px] bg-[#F0F2E8] p-[24px] sm:gap-[24px] sm:rounded-[20px] sm:p-[40px]">
+            <div className="reveal-card flex flex-col items-start gap-[16px] rounded-[16px] bg-[#F0F2E8] p-[24px] min-[576px]:gap-[24px] min-[576px]:rounded-[20px] min-[576px]:p-[40px]">
               <h2
-                className="m-0 text-[20px] font-medium leading-[1.2em] text-[#1A1A1A] sm:text-[24px] lg:text-[28px]"
+                className="m-0 text-[20px] font-medium leading-[1.2em] text-[#1A1A1A] min-[576px]:text-[24px] min-[992px]:text-[28px]"
                 data-editable={`package-${pkg.slug}-overview-heading`}
               >
                 Overview
               </h2>
               <SectionDivider />
               <p
-                className="m-0 text-[14px] font-normal leading-[1.5em] text-[#4D4D4D] sm:text-[15px] lg:text-[16px]"
+                className="m-0 text-[14px] font-normal leading-[1.5em] text-[#4D4D4D] min-[576px]:text-[15px] min-[992px]:text-[16px]"
                 data-editable={`package-${pkg.slug}-overview-text`}
               >
                 {pkg.overview}
@@ -337,9 +337,9 @@ export default function PackageDetailSection({ pkg }) {
             </div>
 
             {/* Itinerary */}
-            <div className="reveal-card flex flex-col gap-[16px] rounded-[16px] bg-[#F0F2E8] p-[24px] lg:gap-[24px] lg:rounded-[20px] lg:p-[40px]">
+            <div className="reveal-card flex flex-col gap-[16px] rounded-[16px] bg-[#F0F2E8] p-[24px] min-[992px]:gap-[24px] min-[992px]:rounded-[20px] min-[992px]:p-[40px]">
               <h2
-                className="m-0 text-[20px] font-medium leading-[1.28em] tracking-normal text-[#1A1A1A] md:text-[24px] lg:text-[28px]"
+                className="m-0 text-[20px] font-medium leading-[1.28em] tracking-normal text-[#1A1A1A] min-[576px]:text-[24px] min-[992px]:text-[28px]"
                 data-editable={`package-${pkg.slug}-itinerary-heading`}
               >
                 Itinerary
@@ -348,15 +348,15 @@ export default function PackageDetailSection({ pkg }) {
               <div className="relative block">
                 <div
                   aria-hidden="true"
-                  className="pointer-events-none absolute left-[69px] top-0 h-full w-px bg-[#687B28] sm:left-[95px]"
+                  className="pointer-events-none absolute left-[69px] top-0 h-full w-px bg-[#687B28] min-[576px]:left-[95px]"
                 />
                 {pkg.itinerary.map((item, idx) => (
                   <div
                     key={item.day}
-                    className="flex items-start gap-[18px] py-[20px] sm:gap-[26px]"
+                    className="flex items-start gap-[18px] py-[20px] min-[576px]:gap-[26px]"
                   >
                     <p
-                      className="m-0 w-[46px] shrink-0 text-[16px] font-bold leading-[1.5em] text-[#3D4721] md:text-[17px] lg:w-[64px] lg:text-[18px] lg:leading-[1.44em] sm:w-[64px]"
+                      className="m-0 w-[46px] shrink-0 text-[16px] font-bold leading-[1.5em] text-[#3D4721] min-[576px]:text-[17px] min-[992px]:w-[64px] min-[992px]:text-[18px] min-[992px]:leading-[1.44em] min-[576px]:w-[64px]"
                       data-editable={`package-${pkg.slug}-day-${idx + 1}-label`}
                     >
                       {item.day}
@@ -367,13 +367,13 @@ export default function PackageDetailSection({ pkg }) {
                     />
                     <div className="flex flex-col items-start gap-[4px]">
                       <h3
-                        className="m-0 text-[14px] font-bold leading-[1.5em] text-[#4D4D4D] md:text-[15px] lg:text-[16px]"
+                        className="m-0 text-[14px] font-bold leading-[1.5em] text-[#4D4D4D] min-[576px]:text-[15px] min-[992px]:text-[16px]"
                         data-editable={`package-${pkg.slug}-day-${idx + 1}-title`}
                       >
                         {item.title}
                       </h3>
                       <p
-                        className="m-0 text-[14px] font-normal leading-[1.5em] text-[#4D4D4D] md:text-[15px] lg:text-[16px]"
+                        className="m-0 text-[14px] font-normal leading-[1.5em] text-[#4D4D4D] min-[576px]:text-[15px] min-[992px]:text-[16px]"
                         data-editable={`package-${pkg.slug}-day-${idx + 1}-desc`}
                       >
                         {item.description}
@@ -385,10 +385,10 @@ export default function PackageDetailSection({ pkg }) {
             </div>
 
             {/* What's Included / Not Included */}
-            <div className="reveal-card flex flex-col items-start gap-[40px] rounded-[16px] bg-[#F0F2E8] p-[24px] sm:rounded-[20px] sm:p-[40px]">
+            <div className="reveal-card flex flex-col items-start gap-[40px] rounded-[16px] bg-[#F0F2E8] p-[24px] min-[576px]:rounded-[20px] min-[576px]:p-[40px]">
               <div className="flex w-fit max-w-full flex-col gap-[16px]">
                 <h2
-                  className="m-0 text-[20px] font-medium leading-[1.28em] text-[#343434] sm:text-[24px] lg:text-[28px]"
+                  className="m-0 text-[20px] font-medium leading-[1.28em] text-[#343434] min-[576px]:text-[24px] min-[992px]:text-[28px]"
                   data-editable={`package-${pkg.slug}-included-heading`}
                 >
                   What’s Included
@@ -398,7 +398,7 @@ export default function PackageDetailSection({ pkg }) {
                   {pkg.included.map((item, idx) => (
                     <li
                       key={item}
-                      className="flex items-center gap-[4px] text-[14px] font-normal leading-[1.5em] text-[#4D4D4D] sm:text-[15px] lg:text-[16px]"
+                      className="flex items-center gap-[4px] text-[14px] font-normal leading-[1.5em] text-[#4D4D4D] min-[576px]:text-[15px] min-[992px]:text-[16px]"
                     >
                       <CheckIcon className="text-[#687B28]" />
                       <span data-editable={`package-${pkg.slug}-included-${idx + 1}`}>
@@ -411,7 +411,7 @@ export default function PackageDetailSection({ pkg }) {
 
               <div className="flex w-fit max-w-full flex-col gap-[16px]">
                 <h2
-                  className="m-0 text-[20px] font-medium leading-[1.28em] text-[#343434] sm:text-[24px] lg:text-[28px]"
+                  className="m-0 text-[20px] font-medium leading-[1.28em] text-[#343434] min-[576px]:text-[24px] min-[992px]:text-[28px]"
                   data-editable={`package-${pkg.slug}-not-included-heading`}
                 >
                   What’s Not Included
@@ -421,7 +421,7 @@ export default function PackageDetailSection({ pkg }) {
                   {pkg.notIncluded.map((item, idx) => (
                     <li
                       key={item}
-                      className="flex items-center gap-[4px] text-[14px] font-normal leading-[1.5em] text-[#4D4D4D] sm:text-[15px] lg:text-[16px]"
+                      className="flex items-center gap-[4px] text-[14px] font-normal leading-[1.5em] text-[#4D4D4D] min-[576px]:text-[15px] min-[992px]:text-[16px]"
                     >
                       <CrossIcon />
                       <span data-editable={`package-${pkg.slug}-not-included-${idx + 1}`}>
@@ -434,9 +434,9 @@ export default function PackageDetailSection({ pkg }) {
             </div>
 
             {/* Highlights */}
-            <div className="reveal-card flex flex-col items-start gap-[16px] rounded-[16px] bg-[#F0F2E8] p-[24px] sm:gap-[24px] sm:rounded-[20px] sm:p-[40px]">
+            <div className="reveal-card flex flex-col items-start gap-[16px] rounded-[16px] bg-[#F0F2E8] p-[24px] min-[576px]:gap-[24px] min-[576px]:rounded-[20px] min-[576px]:p-[40px]">
               <h2
-                className="m-0 text-[20px] font-medium leading-[1.28em] text-[#1A1A1A] sm:text-[24px] lg:text-[28px]"
+                className="m-0 text-[20px] font-medium leading-[1.28em] text-[#1A1A1A] min-[576px]:text-[24px] min-[992px]:text-[28px]"
                 data-editable={`package-${pkg.slug}-highlights-heading`}
               >
                 Highlights
@@ -446,7 +446,7 @@ export default function PackageDetailSection({ pkg }) {
                 {pkg.highlights.map((item, idx) => (
                   <li
                     key={item}
-                    className="flex items-center gap-[12px] text-[14px] font-normal leading-[1.5em] text-[#4D4D4D] sm:text-[15px] lg:text-[16px]"
+                    className="flex items-center gap-[12px] text-[14px] font-normal leading-[1.5em] text-[#4D4D4D] min-[576px]:text-[15px] min-[992px]:text-[16px]"
                   >
                     <span
                       aria-hidden="true"
@@ -461,19 +461,19 @@ export default function PackageDetailSection({ pkg }) {
             </div>
 
             {/* Traveler Reviews */}
-            <div className="reveal-card flex flex-col items-start gap-[16px] rounded-[16px] bg-[#F0F2E8] p-[24px] sm:gap-[24px] sm:rounded-[20px] sm:p-[40px]">
+            <div className="reveal-card flex flex-col items-start gap-[16px] rounded-[16px] bg-[#F0F2E8] p-[24px] min-[576px]:gap-[24px] min-[576px]:rounded-[20px] min-[576px]:p-[40px]">
               <h2
-                className="m-0 text-[20px] font-medium leading-[1.28em] text-[#4D4D4D] sm:text-[24px] lg:text-[28px]"
+                className="m-0 text-[20px] font-medium leading-[1.28em] text-[#4D4D4D] min-[576px]:text-[24px] min-[992px]:text-[28px]"
                 data-editable={`package-${pkg.slug}-reviews-heading`}
               >
                 Traveler Reviews
               </h2>
               <SectionDivider className="bg-[#687B28]/55" />
-              <div className="grid w-full auto-rows-fr grid-cols-1 gap-[16px] sm:grid-cols-2">
+              <div className="grid w-full auto-rows-fr grid-cols-1 gap-[16px] min-[576px]:grid-cols-2">
                 {pkg.reviews.map((review, idx) => (
                   <article
                     key={`${review.name}-${idx}`}
-                    className="flex h-full flex-col gap-[20px] rounded-[8px] bg-[#FFFDF5] p-[24px] sm:min-h-[265px] sm:p-[32px]"
+                    className="flex h-full flex-col gap-[20px] rounded-[8px] bg-[#FFFDF5] p-[24px] min-[576px]:min-h-[265px] min-[576px]:p-[32px]"
                   >
                     <div className="flex items-start justify-between gap-3">
                       <div className="flex items-center gap-[8px]">
@@ -487,13 +487,13 @@ export default function PackageDetailSection({ pkg }) {
                         />
                         <div className="flex flex-col items-start">
                           <span
-                            className="text-[16px] font-medium leading-[1.5em] text-[#3D4721] sm:text-[17px] lg:text-[18px] lg:leading-[1.44em]"
+                            className="text-[16px] font-medium leading-[1.5em] text-[#3D4721] min-[576px]:text-[17px] min-[992px]:text-[18px] min-[992px]:leading-[1.44em]"
                             data-editable={`package-${pkg.slug}-review-${idx + 1}-name`}
                           >
                             {review.name}
                           </span>
                           <span
-                            className="text-[10px] font-normal uppercase leading-[1em] text-[#676767] sm:text-[12px] sm:leading-[1.16em]"
+                            className="text-[10px] font-normal uppercase leading-[1em] text-[#676767] min-[576px]:text-[12px] min-[576px]:leading-[1.16em]"
                             data-editable={`package-${pkg.slug}-review-${idx + 1}-country`}
                           >
                             {review.country}
@@ -504,7 +504,7 @@ export default function PackageDetailSection({ pkg }) {
                     </div>
                     <SectionDivider className="bg-[#687B28]/55" />
                     <p
-                      className="m-0 text-[14px] font-normal leading-[1.5em] text-[#4D4D4D] sm:text-[15px] lg:text-[16px]"
+                      className="m-0 text-[14px] font-normal leading-[1.5em] text-[#4D4D4D] min-[576px]:text-[15px] min-[992px]:text-[16px]"
                       data-editable={`package-${pkg.slug}-review-${idx + 1}-quote`}
                     >
                       {review.quote.startsWith('"') || review.quote.startsWith('“')
@@ -518,7 +518,7 @@ export default function PackageDetailSection({ pkg }) {
           </div>
 
           {/* Right sticky sidebar (Desktop) */}
-          <aside className="hidden lg:sticky lg:top-[112px] lg:block">
+          <aside className="hidden min-[992px]:sticky min-[992px]:top-[112px] min-[992px]:block">
             <BookingSummaryCard pkg={pkg} prefix="sidebar-" />
           </aside>
         </div>

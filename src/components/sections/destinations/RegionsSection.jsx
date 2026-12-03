@@ -1,14 +1,83 @@
-import { useState } from 'react';
-import { ChevronLeft, ChevronRight } from 'lucide-react';
+import { useEffect, useRef, useState } from 'react';
 import Container from '../../ui/Container';
 import DestinationCard from '../../ui/DestinationCard';
+
+const ChevronLeftIcon = () => (
+  <svg
+    width="56"
+    height="56"
+    viewBox="0 0 56 56"
+    fill="none"
+    xmlns="http://www.w3.org/2000/svg"
+    className="h-full w-full"
+    aria-hidden="true"
+  >
+    <path
+      stroke="currentColor"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      strokeWidth="2"
+      d="m30 36-8-8 8-8"
+    />
+  </svg>
+);
+
+const ChevronRightIcon = () => (
+  <svg
+    width="56"
+    height="56"
+    viewBox="0 0 56 56"
+    fill="none"
+    xmlns="http://www.w3.org/2000/svg"
+    className="h-full w-full"
+    aria-hidden="true"
+  >
+    <path
+      stroke="currentColor"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      strokeWidth="2"
+      d="m26 20 8 8-8 8"
+    />
+  </svg>
+);
 
 /**
  * Reusable regional destination carousel row with bottom-right chevron controls.
  */
 function RegionCarousel({ title, titleEditableId, children, totalCards }) {
   const [slideIndex, setSlideIndex] = useState(0);
-  const maxIndex = Math.max(1, totalCards - 2);
+  const [maxIndex, setMaxIndex] = useState(Math.max(0, totalCards - 1));
+  const [shift, setShift] = useState(0);
+  const viewportRef = useRef(null);
+  const trackRef = useRef(null);
+
+  useEffect(() => {
+    const measure = () => {
+      const viewport = viewportRef.current;
+      const track = trackRef.current;
+      if (!viewport || !track || !track.firstElementChild) return;
+
+      const cardWidth = track.firstElementChild.offsetWidth;
+      const gap = parseFloat(window.getComputedStyle(track).columnGap) || 0;
+      const visibleCards = Math.max(
+        1,
+        Math.round((viewport.clientWidth + gap) / (cardWidth + gap))
+      );
+      const nextMaxIndex = Math.max(0, totalCards - visibleCards);
+      const contentWidth = totalCards * cardWidth + (totalCards - 1) * gap;
+      const endShift = Math.min(0, viewport.clientWidth - contentWidth);
+      const index = Math.min(slideIndex, nextMaxIndex);
+
+      setMaxIndex(nextMaxIndex);
+      if (index !== slideIndex) setSlideIndex(index);
+      setShift(index >= nextMaxIndex ? endShift : -index * (cardWidth + gap));
+    };
+
+    measure();
+    window.addEventListener('resize', measure);
+    return () => window.removeEventListener('resize', measure);
+  }, [slideIndex, totalCards]);
 
   const handlePrev = () => {
     setSlideIndex((prev) => (prev <= 0 ? maxIndex : prev - 1));
@@ -19,13 +88,13 @@ function RegionCarousel({ title, titleEditableId, children, totalCards }) {
   };
 
   return (
-    <div className="w-full pb-[96px] sm:pb-[104px] lg:pb-[134px]">
-      <h2
-        className="m-0 mb-[40px] text-[28px] font-medium leading-[1.1] text-ink sm:text-[32px] lg:text-[48px]"
+    <div className="w-full pb-[96.4px] last:pb-[56.4px]">
+      <h3
+        className="m-0 mb-[40px] text-[28px] font-medium leading-[1.1] text-ink min-[576px]:text-[32px] min-[992px]:text-[48px]"
         data-editable={titleEditableId}
       >
         {title}
-      </h2>
+      </h3>
 
       <div
         className="relative"
@@ -33,28 +102,34 @@ function RegionCarousel({ title, titleEditableId, children, totalCards }) {
         aria-roledescription="carousel"
         aria-label={`${title} destinations`}
       >
-        <div
-          className="destinations-track flex gap-[20px] transition-transform duration-[400ms] ease-[cubic-bezier(0.25,0.1,0.25,1)]"
-          style={{ '--dest-slide-index': slideIndex }}
-        >
-          {children}
+        <div ref={viewportRef} className="w-full overflow-hidden">
+          <div
+            ref={trackRef}
+            className="flex gap-[20px] transition-transform duration-[400ms] ease-[cubic-bezier(0.25,0.1,0.25,1)]"
+            style={{
+              '--dest-shift': `${shift}px`,
+              transform: 'translateX(var(--dest-shift, 0px))',
+            }}
+          >
+            {children}
+          </div>
         </div>
 
         <button
           type="button"
-          className="absolute bottom-[-56px] right-[52px] inline-flex h-[40px] w-[40px] cursor-pointer items-center justify-center rounded-full border-0 bg-surface-alt text-accent transition-colors duration-300 hover:bg-accent hover:text-on-accent focus-visible:bg-accent focus-visible:text-on-accent lg:bottom-[-84px] lg:right-[70px] lg:h-[56px] lg:w-[56px]"
+          className="absolute bottom-[-63px] right-[52px] inline-flex h-[40px] w-[40px] cursor-pointer items-center justify-center rounded-full border-0 bg-surface-alt text-accent transition-colors duration-300 hover:bg-accent hover:text-on-accent focus-visible:bg-accent focus-visible:text-on-accent min-[576px]:bottom-[-90px] min-[576px]:h-[56px] min-[576px]:w-[56px] min-[992px]:right-[70px]"
           aria-label={`Previous ${title} destination`}
           onClick={handlePrev}
         >
-          <ChevronLeft className="h-[20px] w-[20px] lg:h-[24px] lg:w-[24px]" strokeWidth={2} aria-hidden="true" />
+          <ChevronLeftIcon />
         </button>
         <button
           type="button"
-          className="absolute bottom-[-56px] right-0 inline-flex h-[40px] w-[40px] cursor-pointer items-center justify-center rounded-full border-0 bg-surface-alt text-accent transition-colors duration-300 hover:bg-accent hover:text-on-accent focus-visible:bg-accent focus-visible:text-on-accent lg:bottom-[-84px] lg:h-[56px] lg:w-[56px]"
+          className="absolute bottom-[-63px] right-0 inline-flex h-[40px] w-[40px] cursor-pointer items-center justify-center rounded-full border-0 bg-surface-alt text-accent transition-colors duration-300 hover:bg-accent hover:text-on-accent focus-visible:bg-accent focus-visible:text-on-accent min-[576px]:bottom-[-90px] min-[576px]:h-[56px] min-[576px]:w-[56px]"
           aria-label={`Next ${title} destination`}
           onClick={handleNext}
         >
-          <ChevronRight className="h-[20px] w-[20px] lg:h-[24px] lg:w-[24px]" strokeWidth={2} aria-hidden="true" />
+          <ChevronRightIcon />
         </button>
       </div>
     </div>
@@ -68,12 +143,12 @@ export default function RegionsSection() {
   return (
     <section
       id="regions"
-      className="reveal-section overflow-x-clip py-[48px] sm:py-[64px] lg:py-[80px]"
+      className="reveal-section overflow-x-clip py-[48px] min-[576px]:py-[64px] min-[992px]:py-[80px]"
       data-page-id="destinations"
       data-section-id="destinations-regions"
     >
       <Container>
-        <div className="flex flex-col items-start gap-y-[20px]">
+        <div className="flex flex-col items-start">
           <RegionCarousel title="Asia" titleEditableId="destinations-region-1-title" totalCards={4}>
             <DestinationCard
               href="/destination/japan"
@@ -89,7 +164,7 @@ export default function RegionsSection() {
               }
               title={
                 <h3
-                  className="m-0 text-[16px] font-bold leading-[1.1] text-ink-secondary sm:text-[17px] lg:text-[18px]"
+                  className="m-0 text-[16px] font-bold leading-[1.1] text-ink-secondary min-[576px]:text-[17px] min-[992px]:text-[18px]"
                   data-editable="destinations-asia-1-name"
                 >
                   Japan
@@ -110,7 +185,7 @@ export default function RegionsSection() {
               }
               title={
                 <h3
-                  className="m-0 text-[16px] font-bold leading-[1.1] text-ink-secondary sm:text-[17px] lg:text-[18px]"
+                  className="m-0 text-[16px] font-bold leading-[1.1] text-ink-secondary min-[576px]:text-[17px] min-[992px]:text-[18px]"
                   data-editable="destinations-asia-2-name"
                 >
                   Thailand
@@ -131,7 +206,7 @@ export default function RegionsSection() {
               }
               title={
                 <h3
-                  className="m-0 text-[16px] font-bold leading-[1.1] text-ink-secondary sm:text-[17px] lg:text-[18px]"
+                  className="m-0 text-[16px] font-bold leading-[1.1] text-ink-secondary min-[576px]:text-[17px] min-[992px]:text-[18px]"
                   data-editable="destinations-asia-3-name"
                 >
                   Indonesia
@@ -152,7 +227,7 @@ export default function RegionsSection() {
               }
               title={
                 <h3
-                  className="m-0 text-[16px] font-bold leading-[1.1] text-ink-secondary sm:text-[17px] lg:text-[18px]"
+                  className="m-0 text-[16px] font-bold leading-[1.1] text-ink-secondary min-[576px]:text-[17px] min-[992px]:text-[18px]"
                   data-editable="destinations-asia-4-name"
                 >
                   China
@@ -176,7 +251,7 @@ export default function RegionsSection() {
               }
               title={
                 <h3
-                  className="m-0 text-[16px] font-bold leading-[1.1] text-ink-secondary sm:text-[17px] lg:text-[18px]"
+                  className="m-0 text-[16px] font-bold leading-[1.1] text-ink-secondary min-[576px]:text-[17px] min-[992px]:text-[18px]"
                   data-editable="destinations-europe-1-name"
                 >
                   Spain
@@ -197,7 +272,7 @@ export default function RegionsSection() {
               }
               title={
                 <h3
-                  className="m-0 text-[16px] font-bold leading-[1.1] text-ink-secondary sm:text-[17px] lg:text-[18px]"
+                  className="m-0 text-[16px] font-bold leading-[1.1] text-ink-secondary min-[576px]:text-[17px] min-[992px]:text-[18px]"
                   data-editable="destinations-europe-2-name"
                 >
                   Switzerland
@@ -218,7 +293,7 @@ export default function RegionsSection() {
               }
               title={
                 <h3
-                  className="m-0 text-[16px] font-bold leading-[1.1] text-ink-secondary sm:text-[17px] lg:text-[18px]"
+                  className="m-0 text-[16px] font-bold leading-[1.1] text-ink-secondary min-[576px]:text-[17px] min-[992px]:text-[18px]"
                   data-editable="destinations-europe-3-name"
                 >
                   Italy
@@ -239,7 +314,7 @@ export default function RegionsSection() {
               }
               title={
                 <h3
-                  className="m-0 text-[16px] font-bold leading-[1.1] text-ink-secondary sm:text-[17px] lg:text-[18px]"
+                  className="m-0 text-[16px] font-bold leading-[1.1] text-ink-secondary min-[576px]:text-[17px] min-[992px]:text-[18px]"
                   data-editable="destinations-europe-4-name"
                 >
                   France
@@ -263,7 +338,7 @@ export default function RegionsSection() {
               }
               title={
                 <h3
-                  className="m-0 text-[16px] font-bold leading-[1.1] text-ink-secondary sm:text-[17px] lg:text-[18px]"
+                  className="m-0 text-[16px] font-bold leading-[1.1] text-ink-secondary min-[576px]:text-[17px] min-[992px]:text-[18px]"
                   data-editable="destinations-america-1-name"
                 >
                   Brazil
@@ -284,7 +359,7 @@ export default function RegionsSection() {
               }
               title={
                 <h3
-                  className="m-0 text-[16px] font-bold leading-[1.1] text-ink-secondary sm:text-[17px] lg:text-[18px]"
+                  className="m-0 text-[16px] font-bold leading-[1.1] text-ink-secondary min-[576px]:text-[17px] min-[992px]:text-[18px]"
                   data-editable="destinations-america-2-name"
                 >
                   Canada
@@ -305,7 +380,7 @@ export default function RegionsSection() {
               }
               title={
                 <h3
-                  className="m-0 text-[16px] font-bold leading-[1.1] text-ink-secondary sm:text-[17px] lg:text-[18px]"
+                  className="m-0 text-[16px] font-bold leading-[1.1] text-ink-secondary min-[576px]:text-[17px] min-[992px]:text-[18px]"
                   data-editable="destinations-america-3-name"
                 >
                   Mexico
@@ -326,7 +401,7 @@ export default function RegionsSection() {
               }
               title={
                 <h3
-                  className="m-0 text-[16px] font-bold leading-[1.1] text-ink-secondary sm:text-[17px] lg:text-[18px]"
+                  className="m-0 text-[16px] font-bold leading-[1.1] text-ink-secondary min-[576px]:text-[17px] min-[992px]:text-[18px]"
                   data-editable="destinations-america-4-name"
                 >
                   USA
@@ -350,7 +425,7 @@ export default function RegionsSection() {
               }
               title={
                 <h3
-                  className="m-0 text-[16px] font-bold leading-[1.1] text-ink-secondary sm:text-[17px] lg:text-[18px]"
+                  className="m-0 text-[16px] font-bold leading-[1.1] text-ink-secondary min-[576px]:text-[17px] min-[992px]:text-[18px]"
                   data-editable="destinations-africa-1-name"
                 >
                   Morocco
@@ -371,7 +446,7 @@ export default function RegionsSection() {
               }
               title={
                 <h3
-                  className="m-0 text-[16px] font-bold leading-[1.1] text-ink-secondary sm:text-[17px] lg:text-[18px]"
+                  className="m-0 text-[16px] font-bold leading-[1.1] text-ink-secondary min-[576px]:text-[17px] min-[992px]:text-[18px]"
                   data-editable="destinations-africa-2-name"
                 >
                   Kenya
@@ -392,7 +467,7 @@ export default function RegionsSection() {
               }
               title={
                 <h3
-                  className="m-0 text-[16px] font-bold leading-[1.1] text-ink-secondary sm:text-[17px] lg:text-[18px]"
+                  className="m-0 text-[16px] font-bold leading-[1.1] text-ink-secondary min-[576px]:text-[17px] min-[992px]:text-[18px]"
                   data-editable="destinations-africa-3-name"
                 >
                   South Africa
@@ -413,7 +488,7 @@ export default function RegionsSection() {
               }
               title={
                 <h3
-                  className="m-0 text-[16px] font-bold leading-[1.1] text-ink-secondary sm:text-[17px] lg:text-[18px]"
+                  className="m-0 text-[16px] font-bold leading-[1.1] text-ink-secondary min-[576px]:text-[17px] min-[992px]:text-[18px]"
                   data-editable="destinations-africa-4-name"
                 >
                   Egypt

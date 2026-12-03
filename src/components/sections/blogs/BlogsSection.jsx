@@ -12,25 +12,25 @@ export default function BlogsSection() {
       id="section-blog"
       data-page-id="blogs"
       data-section-id="blogs-grid"
-      className="bg-[#FFFDF5] pb-[48px] pt-[130px] md:pb-[64px] md:pt-[140px] lg:pb-[80px] lg:pt-[178px]"
+      className="bg-[#FFFDF5] pb-[48px] pt-[130px] min-[576px]:pb-[64px] min-[576px]:pt-[140px] min-[992px]:pb-[80px] min-[992px]:pt-[178px]"
     >
       <Container>
-        <div className="mx-auto mb-[40px] flex max-w-[600px] flex-col items-center justify-center text-center md:mb-[48px] lg:mb-[64px]">
+        <div className="mx-auto mb-[40px] flex max-w-[600px] flex-col items-center justify-center text-center min-[576px]:mb-[48px] min-[992px]:mb-[64px]">
           <h1
-            className="m-0 text-[40px] font-medium leading-[1.14em] tracking-normal text-[#1A1A1A] md:text-[48px] md:leading-[1.16em] lg:text-[56px] lg:leading-[1.14em]"
+            className="m-0 text-[40px] font-medium leading-[1.14em] tracking-normal text-[#1A1A1A] min-[576px]:text-[48px] min-[576px]:leading-[1.16em] min-[992px]:text-[56px] min-[992px]:leading-[1.14em]"
             data-editable="blogs-hero-title"
           >
             Travel Stories &amp; Guides
           </h1>
           <p
-            className="mb-0 mt-[8px] text-[14px] font-normal leading-[1.5em] text-[#4D4D4D] md:mt-[12px] md:text-[15px] lg:mt-[16px] lg:text-[16px] lg:leading-[24px]"
+            className="mb-0 mt-[8px] text-[14px] font-normal leading-[1.5em] text-[#4D4D4D] min-[576px]:mt-[12px] min-[576px]:text-[15px] min-[992px]:mt-[16px] min-[992px]:text-[16px] min-[992px]:leading-[24px]"
             data-editable="blogs-hero-subtitle"
           >
             Get inspired with tips, guides, and stories from around the world.
           </p>
         </div>
 
-        <div className="grid grid-cols-1 gap-[20px] lg:grid-cols-2">
+        <div className="grid grid-cols-1 gap-[20px] min-[992px]:grid-cols-2">
           {BLOGS_DATA.map((post, idx) => {
             const cardNum = idx + 1;
             return (
@@ -49,9 +49,9 @@ export default function BlogsSection() {
                   decoding="async"
                   />
                 </div>
-                <div className="flex-1 rounded-[12px] bg-[#FFFDF5] p-[24px] md:p-[28px] lg:p-[32px]">
+                <div className="flex-1 rounded-[12px] bg-[#FFFDF5] p-[24px] min-[576px]:p-[28px] min-[992px]:p-[32px]">
                   <h3
-                    className="m-0 text-[20px] font-medium leading-[1.28em] tracking-normal text-[#1A1A1A] md:text-[24px] lg:text-[28px]"
+                    className="m-0 text-[20px] font-medium leading-[1.28em] tracking-normal text-[#1A1A1A] min-[576px]:text-[24px] min-[992px]:text-[28px]"
                     data-editable={`blogs-card-${cardNum}-title`}
                   >
                     {post.title}

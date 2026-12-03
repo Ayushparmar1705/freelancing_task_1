@@ -1,5 +1,5 @@
 import '@testing-library/jest-dom';
-import { render, screen, fireEvent, waitFor } from '@testing-library/react';
+import { render, screen, fireEvent, waitFor, within } from '@testing-library/react';
 import App from '../src/App';
 
 beforeAll(() => {
@@ -66,5 +66,25 @@ describe('HomePage', () => {
     expect(dot3).toHaveAttribute('aria-pressed', 'false');
     fireEvent.click(dot3);
     expect(dot3).toHaveAttribute('aria-pressed', 'true');
+  });
+
+  test('highlights active nav tab only on matching top-level routes like live site', () => {
+    window.history.pushState({}, '', '/experiences/');
+    const { unmount } = render(<App />);
+    const primaryNav = screen.getByRole('navigation', { name: 'Primary navigation' });
+    const expLink = within(primaryNav).getByRole('link', { name: 'Experiences' });
+    expect(expLink).toHaveAttribute('aria-current', 'page');
+    expect(expLink).toHaveClass('bg-background');
+    unmount();
+
+    window.history.pushState({}, '', '/packages/kyoto-a-tranquil-escape');
+    render(<App />);
+    const headerLinks = screen
+      .getByRole('navigation', { name: 'Primary navigation' })
+      .querySelectorAll('a');
+    headerLinks.forEach((link) => {
+      expect(link).not.toHaveAttribute('aria-current');
+      expect(link).toHaveClass('bg-transparent');
+    });
   });
 });

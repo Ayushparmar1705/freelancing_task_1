@@ -8,19 +8,19 @@ export default function BlogDetailSection({ post }) {
       id="section"
       data-page-id={`blog-${post.slug}`}
       data-section-id={`blog-detail-${post.slug}`}
-      className="bg-[#FFFDF5] pb-[48px] pt-[130px] md:pb-[64px] md:pt-[140px] lg:pb-[80px] lg:pt-[178px]"
+      className="bg-[#FFFDF5] pb-[48px] pt-[130px] min-[576px]:pb-[64px] min-[576px]:pt-[140px] min-[992px]:pb-[80px] min-[992px]:pt-[178px]"
     >
-      <div className="mx-auto w-full max-w-[880px] px-[16px] sm:px-[40px]">
-        <div className="mb-[40px] flex flex-col items-start gap-[16px] md:mb-[48px] md:gap-[20px] lg:mb-[56px] lg:gap-[24px]">
+      <div className="mx-auto w-full max-w-[880px] px-[16px] min-[576px]:px-[40px]">
+        <div className="mb-[40px] flex flex-col items-start gap-[16px] min-[576px]:mb-[48px] min-[576px]:gap-[20px] min-[992px]:mb-[56px] min-[992px]:gap-[24px]">
           <h1
-            className="m-0 text-[40px] font-medium leading-[1.14em] tracking-normal text-[#1A1A1A] md:text-[48px] md:leading-[1.16em] lg:text-[56px] lg:leading-[1.14em]"
+            className="m-0 text-[40px] font-medium leading-[1.14em] tracking-normal text-[#1A1A1A] min-[576px]:text-[48px] min-[576px]:leading-[1.16em] min-[992px]:text-[56px] min-[992px]:leading-[1.14em]"
             data-editable={`blog-${post.slug}-title`}
           >
             {post.title}
           </h1>
 
-          <div className="flex w-full items-center justify-between gap-[16px] rounded-[16px] bg-[#F0F2E8] p-[16px] md:p-[20px] lg:rounded-[20px] lg:p-[24px]">
-            <div className="flex items-center gap-[8px] sm:gap-[12px]">
+          <div className="flex w-full items-center justify-between gap-[16px] rounded-[16px] bg-[#F0F2E8] p-[16px] min-[576px]:p-[20px] min-[992px]:rounded-[20px] min-[992px]:p-[24px]">
+            <div className="flex items-center gap-[8px] min-[576px]:gap-[12px]">
               <img
                 src={post.authorAvatar}
                 alt={post.author}
@@ -30,14 +30,14 @@ export default function BlogDetailSection({ post }) {
               decoding="async"
               />
               <p
-                className="m-0 text-[16px] font-bold leading-[1.5em] text-[#343434] md:text-[17px] lg:text-[18px] lg:leading-[1.44em]"
+                className="m-0 text-[16px] font-bold leading-[1.5em] text-[#343434] min-[576px]:text-[17px] min-[992px]:text-[18px] min-[992px]:leading-[1.44em]"
                 data-editable={`blog-${post.slug}-author-name`}
               >
                 {post.author}
               </p>
             </div>
             <p
-              className="m-0 text-[12px] font-normal leading-[1.5em] text-[#4D4D4D] sm:text-[14px]"
+              className="m-0 text-[12px] font-normal leading-[1.5em] text-[#4D4D4D] min-[576px]:text-[14px]"
               data-editable={`blog-${post.slug}-date`}
             >
               {post.date}
@@ -63,7 +63,7 @@ export default function BlogDetailSection({ post }) {
               return (
                 <h2
                   key={key}
-                  className="mb-[16px] mt-0 text-[32px] font-medium leading-[1.2em] text-[#343434] md:text-[40px]"
+                  className="mb-[16px] mt-0 text-[32px] font-medium leading-[1.2em] text-[#343434] min-[576px]:text-[40px]"
                   data-editable={key}
                 >
                   {block.text}
@@ -74,7 +74,7 @@ export default function BlogDetailSection({ post }) {
               return (
                 <h3
                   key={key}
-                  className="mb-[16px] mt-0 text-[24px] font-medium leading-[1.2em] text-[#343434] md:text-[28px] lg:text-[32px]"
+                  className="mb-[16px] mt-0 text-[24px] font-medium leading-[1.2em] text-[#343434] min-[576px]:text-[28px] min-[992px]:text-[32px]"
                   data-editable={key}
                 >
                   {block.text}
@@ -85,7 +85,7 @@ export default function BlogDetailSection({ post }) {
               return (
                 <h4
                   key={key}
-                  className="mb-[16px] mt-0 text-[20px] font-medium leading-[1.2em] text-[#343434] md:text-[24px]"
+                  className="mb-[16px] mt-0 text-[20px] font-medium leading-[1.2em] text-[#343434] min-[576px]:text-[24px]"
                   data-editable={key}
                 >
                   {block.text}

@@ -13,15 +13,10 @@ export default function HeroSection() {
 
   useEffect(() => {
     if (isPaused) return undefined;
-    const prefersReduced =
-      typeof window !== 'undefined' &&
-      window.matchMedia &&
-      window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    if (prefersReduced) return undefined;
 
     const timer = window.setInterval(() => {
       setActiveSlide((prev) => (prev + 1) % SLIDE_COUNT);
-    }, 5000);
+    }, 2400);
     return () => window.clearInterval(timer);
   }, [isPaused]);
 
@@ -37,7 +32,7 @@ export default function HeroSection() {
           <div className="relative flex flex-col items-start justify-between gap-y-[24px] pt-[32px] min-[576px]:pt-[40px] min-[992px]:max-w-[516px] min-[992px]:gap-y-[16px] min-[992px]:pt-[146px]">
             <div className="min-[576px]:max-w-[400px] min-[992px]:max-w-none">
               <h1
-                className="m-0 font-display text-[44px] font-medium leading-[1.2em] tracking-normal text-ink min-[576px]:text-[56px] min-[992px]:text-[72px] min-[992px]:leading-[72px] min-[992px]:tracking-[-2px]"
+                className="m-0 font-display text-[44px] font-medium leading-[1.2em] tracking-[-2px] text-ink min-[576px]:text-[56px] min-[992px]:text-[72px] min-[992px]:leading-[72px]"
                 data-editable="home-hero-title"
               >
                 Discover Your Next Adventure
@@ -48,7 +43,7 @@ export default function HeroSection() {
               >
                 Exclusive tours, handpicked stays, and unforgettable experiences crafted with care.
               </p>
-              <PillButton href="#packages">
+              <PillButton href="/packages/">
                 <span data-editable="home-hero-cta-label">Find Your Escape</span>
               </PillButton>
             </div>
@@ -68,7 +63,7 @@ export default function HeroSection() {
                 />
               </div>
               <a
-                href="#packages"
+                href="/find-trips/beach/"
                 className="flex items-center justify-between gap-[12px] rounded-[8px] bg-background p-[16px] text-[16px] font-medium leading-[24px] text-ink-secondary no-underline transition-colors duration-300 hover:bg-surface focus-visible:bg-surface"
               >
                 <span data-editable="home-hero-ocean-label">Explore Ocean Packages</span>
@@ -110,8 +105,8 @@ export default function HeroSection() {
               aria-label="Featured travel destinations"
             >
               <div
-                className="flex h-full w-full transition-transform duration-[400ms] ease-[cubic-bezier(0.25,0.1,0.25,1)]"
-                style={{ transform: `translateX(-${activeSlide * 100}%)` }}
+                className="flex h-full w-full gap-x-[16px] transition-transform duration-[1200ms] ease-out"
+                style={{ transform: `translate3d(calc(-${activeSlide} * (100% + 16px)), 0, 0)` }}
               >
                 <div className="h-full w-full shrink-0 grow-0 basis-full">
                   <img
@@ -156,7 +151,7 @@ export default function HeroSection() {
               </div>
 
               <div
-                className="absolute bottom-[16px] left-1/2 z-[2] m-0 flex h-[14px] w-[90px] -translate-x-1/2 items-center justify-center gap-x-[4px] rounded-full bg-ink-secondary"
+                className="absolute bottom-[8px] left-1/2 z-[2] m-0 flex h-[14px] w-[90px] -translate-x-1/2 items-center justify-center gap-x-[4px] rounded-full bg-ink-secondary"
                 role="group"
                 aria-label="Slide controls"
               >
@@ -164,8 +159,8 @@ export default function HeroSection() {
                   type="button"
                   className={
                     activeSlide === 0
-                      ? 'h-[8px] w-[32px] cursor-pointer rounded-full border-0 bg-surface p-0 transition-[width] duration-300'
-                      : 'h-[8px] w-[8px] cursor-pointer rounded-full border-0 bg-surface p-0 transition-[width] duration-300'
+                      ? 'h-[8px] w-[32px] cursor-pointer rounded-full border-0 bg-surface p-0 transition-[width] duration-300 ease-linear'
+                      : 'h-[8px] w-[8px] cursor-pointer rounded-full border-0 bg-surface p-0 transition-[width] duration-300 ease-linear'
                   }
                   aria-label="Go to slide 1"
                   aria-pressed={activeSlide === 0}
@@ -175,8 +170,8 @@ export default function HeroSection() {
                   type="button"
                   className={
                     activeSlide === 1
-                      ? 'h-[8px] w-[32px] cursor-pointer rounded-full border-0 bg-surface p-0 transition-[width] duration-300'
-                      : 'h-[8px] w-[8px] cursor-pointer rounded-full border-0 bg-surface p-0 transition-[width] duration-300'
+                      ? 'h-[8px] w-[32px] cursor-pointer rounded-full border-0 bg-surface p-0 transition-[width] duration-300 ease-linear'
+                      : 'h-[8px] w-[8px] cursor-pointer rounded-full border-0 bg-surface p-0 transition-[width] duration-300 ease-linear'
                   }
                   aria-label="Go to slide 2"
                   aria-pressed={activeSlide === 1}
@@ -186,8 +181,8 @@ export default function HeroSection() {
                   type="button"
                   className={
                     activeSlide === 2
-                      ? 'h-[8px] w-[32px] cursor-pointer rounded-full border-0 bg-surface p-0 transition-[width] duration-300'
-                      : 'h-[8px] w-[8px] cursor-pointer rounded-full border-0 bg-surface p-0 transition-[width] duration-300'
+                      ? 'h-[8px] w-[32px] cursor-pointer rounded-full border-0 bg-surface p-0 transition-[width] duration-300 ease-linear'
+                      : 'h-[8px] w-[8px] cursor-pointer rounded-full border-0 bg-surface p-0 transition-[width] duration-300 ease-linear'
                   }
                   aria-label="Go to slide 3"
                   aria-pressed={activeSlide === 2}
@@ -197,8 +192,8 @@ export default function HeroSection() {
                   type="button"
                   className={
                     activeSlide === 3
-                      ? 'h-[8px] w-[32px] cursor-pointer rounded-full border-0 bg-surface p-0 transition-[width] duration-300'
-                      : 'h-[8px] w-[8px] cursor-pointer rounded-full border-0 bg-surface p-0 transition-[width] duration-300'
+                      ? 'h-[8px] w-[32px] cursor-pointer rounded-full border-0 bg-surface p-0 transition-[width] duration-300 ease-linear'
+                      : 'h-[8px] w-[8px] cursor-pointer rounded-full border-0 bg-surface p-0 transition-[width] duration-300 ease-linear'
                   }
                   aria-label="Go to slide 4"
                   aria-pressed={activeSlide === 3}
@@ -208,8 +203,8 @@ export default function HeroSection() {
                   type="button"
                   className={
                     activeSlide === 4
-                      ? 'h-[8px] w-[32px] cursor-pointer rounded-full border-0 bg-surface p-0 transition-[width] duration-300'
-                      : 'h-[8px] w-[8px] cursor-pointer rounded-full border-0 bg-surface p-0 transition-[width] duration-300'
+                      ? 'h-[8px] w-[32px] cursor-pointer rounded-full border-0 bg-surface p-0 transition-[width] duration-300 ease-linear'
+                      : 'h-[8px] w-[8px] cursor-pointer rounded-full border-0 bg-surface p-0 transition-[width] duration-300 ease-linear'
                   }
                   aria-label="Go to slide 5"
                   aria-pressed={activeSlide === 4}
