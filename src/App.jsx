@@ -1,4 +1,6 @@
-import { BrowserRouter, Route, Routes } from 'react-router-dom';
+import { useLayoutEffect } from 'react';
+import { BrowserRouter, Route, Routes, useLocation } from 'react-router-dom';
+import { resetScrollToTop } from './hooks/useSmoothScroll';
 import HomePage from './pages/HomePage';
 import ExperiencesPage from './pages/ExperiencesPage';
 import DestinationsPage from './pages/DestinationsPage';
@@ -14,11 +16,26 @@ import TermsOfServicePage from './pages/TermsOfServicePage';
 import NotFoundPage from './pages/NotFoundPage';
 
 /**
+ * Scrolls to the top of the page on route pathname changes.
+ */
+function ScrollToTop() {
+  const { pathname, hash } = useLocation();
+
+  useLayoutEffect(() => {
+    if (hash) return;
+    resetScrollToTop();
+  }, [pathname, hash]);
+
+  return null;
+}
+
+/**
  * Root application component with React Router composition.
  */
 export default function App() {
   return (
     <BrowserRouter>
+      <ScrollToTop />
       <Routes>
         <Route path="/" element={<HomePage />} />
         <Route path="/experiences/" element={<ExperiencesPage />} />

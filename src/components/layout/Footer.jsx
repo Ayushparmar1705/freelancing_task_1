@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import { resetScrollToTop } from '../../hooks/useSmoothScroll';
 import Container from '../ui/Container';
 import PillButton from '../ui/PillButton';
 import BrandLogo from '../ui/BrandLogo';
@@ -175,36 +176,42 @@ export default function Footer({ pageId }) {
             >
               <Link
                 to="/"
+                onClick={resetScrollToTop}
                 className="text-[16px] font-medium leading-[1.5] text-[#4D4D4D] no-underline transition-colors duration-200 hover:text-[#1A1A1A]"
               >
                 <span data-editable="shared-footer-nav-home">Home</span>
               </Link>
               <Link
                 to="/experiences/"
+                onClick={resetScrollToTop}
                 className="text-[16px] font-medium leading-[1.5] text-[#4D4D4D] no-underline transition-colors duration-200 hover:text-[#1A1A1A]"
               >
                 <span data-editable="shared-footer-nav-experiences">Experiences</span>
               </Link>
               <Link
                 to="/destinations/"
+                onClick={resetScrollToTop}
                 className="text-[16px] font-medium leading-[1.5] text-[#4D4D4D] no-underline transition-colors duration-200 hover:text-[#1A1A1A]"
               >
                 <span data-editable="shared-footer-nav-destinations">Destinations</span>
               </Link>
               <Link
                 to="/packages/"
+                onClick={resetScrollToTop}
                 className="text-[16px] font-medium leading-[1.5] text-[#4D4D4D] no-underline transition-colors duration-200 hover:text-[#1A1A1A]"
               >
                 <span data-editable="shared-footer-nav-packages">Packages</span>
               </Link>
               <Link
                 to="/blogs/"
+                onClick={resetScrollToTop}
                 className="text-[16px] font-medium leading-[1.5] text-[#4D4D4D] no-underline transition-colors duration-200 hover:text-[#1A1A1A]"
               >
                 <span data-editable="shared-footer-nav-blogs">Blogs</span>
               </Link>
               <Link
                 to="/contact/"
+                onClick={resetScrollToTop}
                 className="text-[16px] font-medium leading-[1.5] text-[#4D4D4D] no-underline transition-colors duration-200 hover:text-[#1A1A1A]"
               >
                 <span data-editable="shared-footer-nav-testimonials">Contact</span>

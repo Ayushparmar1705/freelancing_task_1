@@ -1,5 +1,5 @@
 import '@testing-library/jest-dom';
-import { render, screen } from '@testing-library/react';
+import { fireEvent, render, screen, within } from '@testing-library/react';
 import App from '../src/App';
 
 beforeAll(() => {
@@ -59,5 +59,18 @@ describe('ExperiencesPage', () => {
     const uniqueIds = new Set(ids);
     expect(ids.length).toBeGreaterThan(20);
     expect(uniqueIds.size).toBe(ids.length);
+  });
+
+  test('scrolls to top when clicking Experiences in the footer', () => {
+    window.history.pushState({}, '', '/');
+    window.scrollTo = jest.fn();
+    render(<App />);
+
+    window.scrollTo.mockClear();
+    const footer = screen.getByRole('contentinfo');
+    fireEvent.click(within(footer).getByRole('link', { name: 'Experiences' }));
+
+    expect(window.location.pathname).toBe('/experiences/');
+    expect(window.scrollTo).toHaveBeenCalledWith(0, 0);
   });
 });
