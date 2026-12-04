@@ -103,7 +103,7 @@ export default function Footer({ pageId }) {
 
               <div className="flex items-center gap-[12px]" aria-label="Social media links">
                 <a
-                  href="#footer"
+                  href="/blogs/"
                   aria-label="Facebook"
                   className="inline-flex h-[24px] w-[24px] items-center justify-center text-ink transition-opacity duration-200 hover:opacity-75"
                 >
@@ -115,7 +115,7 @@ export default function Footer({ pageId }) {
                   </svg>
                 </a>
                 <a
-                  href="#footer"
+                  href="/blogs/"
                   aria-label="Instagram"
                   className="inline-flex h-[24px] w-[24px] items-center justify-center text-ink transition-opacity duration-200 hover:opacity-75"
                 >
@@ -129,7 +129,7 @@ export default function Footer({ pageId }) {
                   </svg>
                 </a>
                 <a
-                  href="#footer"
+                  href="/blogs/"
                   aria-label="X"
                   className="inline-flex h-[24px] w-[24px] items-center justify-center text-ink transition-opacity duration-200 hover:opacity-75"
                 >
@@ -141,7 +141,7 @@ export default function Footer({ pageId }) {
                   </svg>
                 </a>
                 <a
-                  href="#footer"
+                  href="/blogs/"
                   aria-label="LinkedIn"
                   className="inline-flex h-[24px] w-[24px] items-center justify-center text-ink transition-opacity duration-200 hover:opacity-75"
                 >
@@ -155,7 +155,7 @@ export default function Footer({ pageId }) {
                   </svg>
                 </a>
                 <a
-                  href="#footer"
+                  href="/blogs/"
                   aria-label="YouTube"
                   className="inline-flex h-[24px] w-[24px] items-center justify-center text-ink transition-opacity duration-200 hover:opacity-75"
                 >
