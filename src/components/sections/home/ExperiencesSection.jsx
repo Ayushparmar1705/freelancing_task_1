@@ -86,10 +86,10 @@ export default function ExperiencesSection() {
             aria-roledescription="carousel"
             aria-label="Travel experiences"
           >
-            <div ref={viewportRef} className="w-full overflow-hidden">
+            <div ref={viewportRef} className="w-full overflow-x-clip overflow-y-visible">
               <div
                 ref={trackRef}
-                className="experiences-track flex gap-[20px] transition-transform duration-[400ms] ease-[cubic-bezier(0.25,0.1,0.25,1)]"
+                className="experiences-track flex gap-[20px] transition-transform duration-[500ms] ease-[cubic-bezier(0.25,0.1,0.25,1)]"
                 data-at-end={slideIndex === maxIndex ? 'true' : 'false'}
                 style={{ '--exp-shift': `${shift}px` }}
               >

@@ -89,8 +89,8 @@ export default function AllPackagesSection() {
                     alt={pkg.alt}
                     className="block h-full w-full object-cover transition-transform duration-[400ms] ease-[cubic-bezier(0.25,0.1,0.25,1)] group-hover:scale-[1.1]"
                     data-editable={`packages-card-${cardNum}-image`}
-                  loading="lazy"
-                  decoding="async"
+                    loading="lazy"
+                    decoding="async"
                   />
                 }
                 title={
@@ -162,11 +162,7 @@ export default function AllPackagesSection() {
                   onClick={() => handlePageChange(page)}
                   aria-label={`Page ${page}`}
                   aria-current={isActive ? 'page' : undefined}
-                  className={`flex h-[40px] w-[40px] cursor-pointer items-center justify-center rounded-[8px] border-0 px-[14px] py-[6px] font-sans text-[16px] font-normal ${
-                    isActive
-                      ? 'bg-[#687B28] text-white'
-                      : 'bg-[#DFE7D1] text-[#1A1A1A] active:bg-[#F0F2E8]'
-                  }`}
+                  className="flex h-[40px] w-[40px] cursor-pointer items-center justify-center rounded-[8px] border-0 bg-[#687B28] px-[14px] py-[6px] font-sans text-[16px] font-normal text-white"
                 >
                   {page}
                 </button>
