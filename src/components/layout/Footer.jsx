@@ -85,14 +85,14 @@ export default function Footer({ pageId }) {
                   <div className="flex flex-col items-start gap-y-[2px]">
                     <a
                       href="tel:1800 123 4567"
-                      className="m-0 text-[16px] leading-[1.5] text-[#4D4D4D] no-underline hover:underline"
+                      className="m-0 cursor-pointer text-[16px] leading-[1.5] text-[#4D4D4D] no-underline transition-colors duration-200 hover:text-[#1A1A1A]"
                       data-editable="shared-footer-phone"
                     >
                       1800 123 4567
                     </a>
                     <a
                       href="mailto:email@example.com?subject=hello%20there"
-                      className="m-0 text-[16px] leading-[1.5] text-[#4D4D4D] no-underline hover:underline"
+                      className="m-0 cursor-pointer text-[16px] leading-[1.5] text-[#4D4D4D] no-underline transition-colors duration-200 hover:text-[#1A1A1A]"
                       data-editable="shared-footer-email"
                     >
                       email@example.com
@@ -175,37 +175,37 @@ export default function Footer({ pageId }) {
             >
               <Link
                 to="/"
-                className="text-[16px] font-medium leading-[1.5] text-[#4D4D4D] no-underline hover:underline"
+                className="text-[16px] font-medium leading-[1.5] text-[#4D4D4D] no-underline transition-colors duration-200 hover:text-[#1A1A1A]"
               >
                 <span data-editable="shared-footer-nav-home">Home</span>
               </Link>
               <Link
                 to="/experiences/"
-                className="text-[16px] font-medium leading-[1.5] text-[#4D4D4D] no-underline hover:underline"
+                className="text-[16px] font-medium leading-[1.5] text-[#4D4D4D] no-underline transition-colors duration-200 hover:text-[#1A1A1A]"
               >
                 <span data-editable="shared-footer-nav-experiences">Experiences</span>
               </Link>
               <Link
                 to="/destinations/"
-                className="text-[16px] font-medium leading-[1.5] text-[#4D4D4D] no-underline hover:underline"
+                className="text-[16px] font-medium leading-[1.5] text-[#4D4D4D] no-underline transition-colors duration-200 hover:text-[#1A1A1A]"
               >
                 <span data-editable="shared-footer-nav-destinations">Destinations</span>
               </Link>
               <Link
                 to="/packages/"
-                className="text-[16px] font-medium leading-[1.5] text-[#4D4D4D] no-underline hover:underline"
+                className="text-[16px] font-medium leading-[1.5] text-[#4D4D4D] no-underline transition-colors duration-200 hover:text-[#1A1A1A]"
               >
                 <span data-editable="shared-footer-nav-packages">Packages</span>
               </Link>
               <Link
                 to="/blogs/"
-                className="text-[16px] font-medium leading-[1.5] text-[#4D4D4D] no-underline hover:underline"
+                className="text-[16px] font-medium leading-[1.5] text-[#4D4D4D] no-underline transition-colors duration-200 hover:text-[#1A1A1A]"
               >
                 <span data-editable="shared-footer-nav-blogs">Blogs</span>
               </Link>
               <Link
                 to="/contact/"
-                className="text-[16px] font-medium leading-[1.5] text-[#4D4D4D] no-underline hover:underline"
+                className="text-[16px] font-medium leading-[1.5] text-[#4D4D4D] no-underline transition-colors duration-200 hover:text-[#1A1A1A]"
               >
                 <span data-editable="shared-footer-nav-testimonials">Contact</span>
               </Link>

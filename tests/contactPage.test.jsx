@@ -40,9 +40,9 @@ describe('ContactPage', () => {
     expect(
       screen.getByRole('heading', { level: 2, name: 'Direct Contact Info' })
     ).toBeInTheDocument();
-    expect(screen.getAllByText('1800 555 0199').length).toBeGreaterThanOrEqual(1);
-    expect(screen.getByText('example@email.com')).toBeInTheDocument();
-    expect(screen.getByText('Landmark Studio, 123 Design Avenue')).toBeInTheDocument();
+    expect(screen.getAllByText('+61 2 8412 3900').length).toBeGreaterThanOrEqual(1);
+    expect(screen.getByText('hello@solaratravels.com')).toBeInTheDocument();
+    expect(screen.getByText('Suite 402, 85 George Street, Sydney NSW 2000')).toBeInTheDocument();
     expect(screen.getByText('Mon – Fri, 9:00 AM – 6:00 PM')).toBeInTheDocument();
 
     fireEvent.change(screen.getByLabelText('Name'), { target: { value: 'Alex' } });

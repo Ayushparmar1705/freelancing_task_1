@@ -107,7 +107,7 @@ export default function ContactFormSection() {
                 value={formState.phone}
                 onChange={handleChange}
                 placeholder="Enter your phone number"
-                className="w-full rounded-[8px] border border-transparent bg-[#F0F2E8] p-[16px] font-sans text-[14px] font-normal leading-[1.5em] text-[#4D4D4D] outline-none transition-colors placeholder:text-[#4D4D4D] focus:border-[#687B28] min-[576px]:text-[15px] min-[992px]:text-[16px]"
+                className="w-full rounded-[8px] border border-transparent bg-[#F0F2E8] p-[16px] font-sans text-[14px] font-normal leading-[1.5em] text-[#4D4D4D] outline-none transition-colors placeholder:text-[#4D4D4D]  min-[576px]:text-[15px] min-[992px]:text-[16px]"
               />
             </div>
 

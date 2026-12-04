@@ -54,21 +54,21 @@ const CONTACT_ITEMS = [
   {
     key: 'phone',
     label: 'Phone',
-    value: '1800 555 0199',
-    href: 'tel:18005550199',
+    value: '+61 2 8412 3900',
+    href: 'tel:+61284123900',
     Icon: PhoneIcon,
   },
   {
     key: 'email',
     label: 'Email',
-    value: 'example@email.com',
-    href: 'mailto:example@email.com',
+    value: 'hello@solaratravels.com',
+    href: 'mailto:hello@solaratravels.com',
     Icon: EmailIcon,
   },
   {
     key: 'address',
     label: 'Address',
-    value: 'Landmark Studio, 123 Design Avenue',
+    value: 'Suite 402, 85 George Street, Sydney NSW 2000',
     href: null,
     Icon: AddressIcon,
   },
@@ -107,12 +107,12 @@ export default function DirectContactSection() {
           {CONTACT_ITEMS.map(({ key, label, value, href, Icon }) => (
             <div
               key={key}
-              className="reveal-card flex flex-col justify-between gap-[54px] rounded-[20px] bg-[#F0F2E8] p-[32px] min-[576px]:gap-[78px] min-[576px]:p-[40px] min-[992px]:gap-[116px]"
+              className="reveal-card flex cursor-pointer flex-col justify-between gap-[54px] rounded-[20px] bg-[#F0F2E8] p-[32px] min-[576px]:gap-[78px] min-[576px]:p-[40px] min-[992px]:gap-[116px]"
             >
               <div className="flex items-center gap-[8px]">
                 <Icon className="h-[28px] w-[28px] shrink-0 min-[992px]:h-[24px] min-[992px]:w-[24px]" />
                 <p
-                  className="m-0 font-sans text-[18px] font-medium italic leading-[1.3em] text-[#3D4721]"
+                  className="m-0 cursor-pointer font-sans text-[18px] font-medium italic leading-[1.3em] text-[#3D4721]"
                   data-editable={`contact-info-${key}-label`}
                 >
                   {label}
@@ -122,13 +122,13 @@ export default function DirectContactSection() {
               {href ? (
                 <a
                   href={href}
-                  className="m-0 font-sans text-[20px] font-medium leading-[1.28em] text-[#343434] no-underline hover:underline min-[576px]:text-[24px] min-[992px]:text-[16px]"
+                  className="m-0 cursor-pointer font-sans text-[20px] font-medium leading-[1.28em] text-[#343434] no-underline min-[576px]:text-[24px] min-[992px]:text-[16px]"
                 >
                   <span data-editable={`contact-info-${key}-value`}>{value}</span>
                 </a>
               ) : (
                 <p
-                  className="m-0 font-sans text-[20px] font-medium leading-[1.28em] text-[#343434] min-[576px]:text-[24px] min-[992px]:text-[16px]"
+                  className="m-0 cursor-pointer font-sans text-[20px] font-medium leading-[1.28em] text-[#343434] min-[576px]:text-[24px] min-[992px]:text-[16px]"
                   data-editable={`contact-info-${key}-value`}
                 >
                   {value}
