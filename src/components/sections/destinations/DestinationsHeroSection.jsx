@@ -12,28 +12,30 @@ export default function DestinationsHeroSection() {
       data-section-id="destinations-hero"
     >
       <Container>
-        <div className="grid grid-cols-1 gap-x-[64px] gap-y-[40px] min-[576px]:gap-y-[64px] min-[992px]:grid-cols-2 min-[992px]:gap-y-[16px]">
-          <div className="flex flex-col items-start justify-center min-[992px]:pl-[48px]">
+        <div className="grid grid-cols-1 gap-x-[64px] gap-y-[40px] min-[576px]:gap-y-[64px] min-[992px]:grid-cols-2 min-[992px]:grid-rows-[minmax(75px,1fr)] min-[992px]:gap-y-[16px]">
+          <div className="flex flex-col items-start justify-center min-[992px]:items-center min-[992px]:pl-[48px]">
             <h1
-              className="m-0 font-display text-[32px] font-medium leading-[1.1] tracking-[0px] text-ink min-[576px]:text-[48px] min-[992px]:text-[56px]"
+              className="m-0 w-full font-display text-[32px] font-medium leading-[1.1] tracking-[0px] text-ink min-[576px]:text-[48px] min-[992px]:text-[56px]"
               data-editable="destinations-hero-title"
             >
               Discover the World, Beyond the Ordinary
             </h1>
             <p
-              className="mt-[8px] text-[16px] leading-[24px] text-muted min-[576px]:mt-[12px] min-[992px]:mt-[16px]"
+              className="mt-[8px] w-full text-[16px] font-normal leading-[24px] text-muted min-[576px]:mt-[12px] min-[992px]:mt-[16px]"
               data-editable="destinations-hero-subtitle"
             >
               Browse our curated collection of countries and cities, each with unique experiences and handpicked packages.
             </p>
           </div>
 
-          <div className="flex items-center justify-center min-[992px]:block">
+          <div className="flex items-center justify-center">
             <img
               data-editable="destinations-hero-image"
-              className="block h-auto w-full max-w-full object-fill"
+              width={1296}
+              height={975}
+              className="block h-auto w-full max-w-[1296px]"
               src="/images/dest-hero-collage.jpg"
-              alt="3D travel collage with vintage suitcase, globe, tropical beach, mountains, hot air balloon, and airplane"
+              alt="3D travel collage with olive suitcase, fedora hat, vintage camera, Chrysler Building, Alps, Mayan pyramid, Tokyo Tower, Colosseum, pagoda, beach, and airplane"
             />
           </div>
         </div>
